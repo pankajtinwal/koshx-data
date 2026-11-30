@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T19:55:32.821439Z",
+  "updated_at": "2026-11-30T03:32:02.885717Z",
   "timeframes": [
     "1D",
     "1W",
@@ -18,13 +18,13 @@
       "index_id": "mtf_sector_financial_services",
       "constituents_count": 53,
       "returns": {
-        "1d": -0.77,
-        "1w": -1.12,
-        "1m": 12.85,
-        "3m": -0.29,
-        "6m": 4.41,
-        "1y": 0.68,
-        "3y": 51.75
+        "1d": -0.62,
+        "1w": -0.97,
+        "1m": 13.02,
+        "3m": -0.15,
+        "6m": 4.55,
+        "1y": 0.82,
+        "3y": 51.89
       },
       "stocks": [
         {
@@ -302,17 +302,17 @@
           "name": "ICICI Prudential Life Insurance Company Ltd",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 431.0,
-          "change_pct": -8.0,
+          "latest_close": 468.0,
+          "change_pct": -0.11,
           "weight_pct": 1.89,
           "returns": {
-            "1d": -8.0,
-            "1w": -6.71,
-            "1m": 4.61,
-            "3m": -14.82,
-            "6m": -13.31,
-            "1y": -13.31,
-            "3y": -13.31
+            "1d": -0.11,
+            "1w": 1.3,
+            "1m": 13.59,
+            "3m": -7.51,
+            "6m": -5.86,
+            "1y": -5.86,
+            "3y": -5.86
           }
         },
         {
@@ -2691,7 +2691,7 @@
           "name": "Tech Mahindra Ltd",
           "exchange": "NSE",
           "sector": "IT & Tech Services",
-          "latest_close": 1813.9,
+          "latest_close": 906.95,
           "change_pct": -2.2,
           "weight_pct": 7.14,
           "returns": {
