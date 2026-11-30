@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T15:17:16.453551Z",
+  "updated_at": "2026-11-30T23:21:23.450601Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -8960,7 +8960,7 @@
           "y": -1.66,
           "half_life_days": 4.5,
           "spread_zscore": -1.66,
-          "ar1_b": 0.8577,
+          "ar1_b": 0.8576,
           "is_high_elasticity": false
         },
         {
@@ -9860,7 +9860,7 @@
           "y": 0.08,
           "half_life_days": 4.5,
           "spread_zscore": 0.08,
-          "ar1_b": 0.8575,
+          "ar1_b": 0.8576,
           "is_high_elasticity": false
         },
         {
@@ -10240,9 +10240,9 @@
           "name": "FSN E-Commerce Ventures Ltd (Nykaa)",
           "sector": "Consumer Goods & Retail",
           "price": 361.95,
-          "x": 12.6,
+          "x": 12.7,
           "y": 0.91,
-          "half_life_days": 12.6,
+          "half_life_days": 12.7,
           "spread_zscore": 0.91,
           "ar1_b": 0.9467,
           "is_high_elasticity": false
@@ -10852,9 +10852,9 @@
           "name": "Petronet LNG Ltd",
           "sector": "Oil, Gas & Energy",
           "price": 335.0,
-          "x": 228.1,
+          "x": 228.2,
           "y": 1.98,
-          "half_life_days": 228.1,
+          "half_life_days": 228.2,
           "spread_zscore": 1.98,
           "ar1_b": 0.997,
           "is_high_elasticity": false
@@ -10948,9 +10948,9 @@
           "name": "HDFC Bank Ltd",
           "sector": "Financial Services",
           "price": 874.3,
-          "x": 72.6,
+          "x": 72.5,
           "y": 2.2,
-          "half_life_days": 72.6,
+          "half_life_days": 72.5,
           "spread_zscore": 2.2,
           "ar1_b": 0.9905,
           "is_high_elasticity": false
