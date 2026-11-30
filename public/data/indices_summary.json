@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T10:16:06.664964Z",
+  "updated_at": "2026-11-30T14:28:18.077192Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -8,9 +8,9 @@
       "name": "Master Composite Index",
       "type": "master",
       "file": "data/master_index.json",
-      "current_value": 1949.0,
+      "current_value": 1949.03,
       "prev_close": 1930.7,
-      "change_pts": 18.3,
+      "change_pts": 18.33,
       "change_pct": 0.95,
       "day_open": 1948.68,
       "day_high": 1991.98,
@@ -20,9 +20,9 @@
       "all_time_return_pct": 94.9,
       "returns": {
         "1d": 0.95,
-        "1w": 1.91,
+        "1w": 1.92,
         "1m": 5.59,
-        "3m": -3.92,
+        "3m": -3.91,
         "6m": 8.09,
         "1y": 12.9,
         "3y": 94.02
@@ -372,6 +372,24 @@
           }
         },
         {
+          "ticker": "KPGEL",
+          "name": "KP Green Engineering",
+          "exchange": "BSE",
+          "sector": "Capital Goods & Engineering",
+          "latest_close": 237.5,
+          "change_pct": 3.01,
+          "weight_pct": 0.76,
+          "returns": {
+            "1d": 3.01,
+            "1w": 3.96,
+            "1m": -10.61,
+            "3m": -14.25,
+            "6m": -38.18,
+            "1y": -49.95,
+            "3y": 13.35
+          }
+        },
+        {
           "ticker": "BLISSGVS",
           "name": "Bliss GVS Pharma",
           "exchange": "NSE",
@@ -423,24 +441,6 @@
             "6m": 39.78,
             "1y": 56.58,
             "3y": 183.95
-          }
-        },
-        {
-          "ticker": "KPGEL",
-          "name": "KP Green Engineering",
-          "exchange": "BSE",
-          "sector": "Capital Goods & Engineering",
-          "latest_close": 237.05,
-          "change_pct": 2.82,
-          "weight_pct": 0.76,
-          "returns": {
-            "1d": 2.82,
-            "1w": 3.76,
-            "1m": -10.78,
-            "3m": -14.41,
-            "6m": -38.3,
-            "1y": -50.04,
-            "3y": 13.13
           }
         },
         {
@@ -1447,7 +1447,7 @@
             "1m": -10.92,
             "3m": 20.28,
             "6m": 58.05,
-            "1y": 31.0,
+            "1y": 30.99,
             "3y": 12.4
           }
         },
@@ -2710,24 +2710,24 @@
       "name": "Capital Goods & Engineering",
       "type": "sector",
       "file": "data/sector_capital_goods_engineering.json",
-      "current_value": 2536.34,
+      "current_value": 2536.64,
       "prev_close": 2499.17,
-      "change_pts": 37.17,
-      "change_pct": 1.49,
+      "change_pts": 37.47,
+      "change_pct": 1.5,
       "day_open": 2517.35,
       "day_high": 2589.83,
       "day_low": 2474.08,
       "high_52w": 2776.22,
       "low_52w": 1708.12,
-      "all_time_return_pct": 153.63,
+      "all_time_return_pct": 153.66,
       "returns": {
-        "1d": 1.49,
-        "1w": 4.13,
-        "1m": 6.88,
-        "3m": -1.62,
-        "6m": 11.0,
-        "1y": 24.85,
-        "3y": 152.55
+        "1d": 1.5,
+        "1w": 4.15,
+        "1m": 6.89,
+        "3m": -1.61,
+        "6m": 11.01,
+        "1y": 24.87,
+        "3y": 152.58
       },
       "constituents_count": 16,
       "constituents": [
@@ -2826,17 +2826,17 @@
           "name": "KP Green Engineering",
           "exchange": "BSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 237.05,
-          "change_pct": 2.82,
+          "latest_close": 237.5,
+          "change_pct": 3.01,
           "weight_pct": 6.25,
           "returns": {
-            "1d": 2.82,
-            "1w": 3.76,
-            "1m": -10.78,
-            "3m": -14.41,
-            "6m": -38.3,
-            "1y": -50.04,
-            "3y": 13.13
+            "1d": 3.01,
+            "1w": 3.96,
+            "1m": -10.61,
+            "3m": -14.25,
+            "6m": -38.18,
+            "1y": -49.95,
+            "3y": 13.35
           }
         },
         {
@@ -3026,13 +3026,13 @@
       "name": "Chemicals & Materials",
       "type": "sector",
       "file": "data/sector_chemicals_materials.json",
-      "current_value": 2607.49,
+      "current_value": 2607.48,
       "prev_close": 2610.31,
-      "change_pts": -2.82,
+      "change_pts": -2.83,
       "change_pct": -0.11,
       "day_open": 2618.31,
       "day_high": 2706.3,
-      "day_low": 2544.58,
+      "day_low": 2544.57,
       "high_52w": 3003.14,
       "low_52w": 1804.04,
       "all_time_return_pct": 160.75,
@@ -3790,7 +3790,7 @@
       "prev_close": 1724.57,
       "change_pts": -5.44,
       "change_pct": -0.32,
-      "day_open": 1731.92,
+      "day_open": 1731.91,
       "day_high": 1767.14,
       "day_low": 1705.79,
       "high_52w": 1888.27,
@@ -4048,11 +4048,11 @@
       "name": "IT & Tech Services",
       "type": "sector",
       "file": "data/sector_it_tech_services.json",
-      "current_value": 1760.9,
+      "current_value": 1760.91,
       "prev_close": 1767.3,
-      "change_pts": -6.4,
+      "change_pts": -6.39,
       "change_pct": -0.36,
-      "day_open": 1772.52,
+      "day_open": 1772.53,
       "day_high": 1798.03,
       "day_low": 1739.55,
       "high_52w": 1868.45,
@@ -4061,7 +4061,7 @@
       "returns": {
         "1d": -0.36,
         "1w": 0.32,
-        "1m": 1.64,
+        "1m": 1.65,
         "3m": -2.41,
         "6m": 11.72,
         "1y": 0.26,
@@ -4969,7 +4969,7 @@
             "1m": -10.92,
             "3m": 20.28,
             "6m": 58.05,
-            "1y": 31.0,
+            "1y": 30.99,
             "3y": 12.4
           }
         },

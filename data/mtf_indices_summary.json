@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T10:16:51.897107Z",
+  "updated_at": "2026-11-30T14:29:02.362325Z",
   "total_stocks": 216,
   "total_indices": 14,
   "indices": [
@@ -7778,15 +7778,15 @@
       "name": "Real Estate & Realty",
       "type": "sector",
       "file": "data/mtf_sector_real_estate_realty.json",
-      "current_value": 1608.93,
+      "current_value": 1608.92,
       "prev_close": 1561.97,
-      "change_pts": 46.96,
+      "change_pts": 46.95,
       "change_pct": 3.01,
       "day_open": 1570.5,
-      "day_high": 1624.21,
+      "day_high": 1624.2,
       "day_low": 1564.58,
-      "high_52w": 1624.21,
-      "low_52w": 987.01,
+      "high_52w": 1624.2,
+      "low_52w": 987.0,
       "all_time_return_pct": 60.89,
       "returns": {
         "1d": 3.01,
