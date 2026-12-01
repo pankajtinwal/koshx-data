@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:58:25.108201Z",
+  "updated_at": "2026-12-01T22:32:32.583082Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -4881,8 +4881,8 @@
       "type": "sector",
       "file": "data/sector_real_estate_realty.json",
       "current_value": 1524.31,
-      "prev_close": 1477.49,
-      "change_pts": 46.82,
+      "prev_close": 1477.48,
+      "change_pts": 46.83,
       "change_pct": 3.17,
       "day_open": 1524.31,
       "day_high": 1524.31,
