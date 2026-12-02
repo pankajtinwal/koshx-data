@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:33:57.796698Z",
+  "updated_at": "2026-12-02T03:32:27.678522Z",
   "market_date": "01-Dec-2026",
   "today": {
     "date": "01-Dec-2026",
@@ -30,7 +30,7 @@
     "total_fii_net_cr": -210772.18,
     "total_dii_net_cr": 815113.96,
     "cumulative_absorption_ratio": 386.7,
-    "nifty_3y_return_pct": 29.5,
+    "nifty_3y_return_pct": 28.2,
     "avg_daily_fii_flow": -285.2,
     "avg_daily_dii_flow": 1103.0
   },
@@ -11845,12 +11845,12 @@
     },
     {
       "date": "2026-12-01",
-      "nifty_open": 25785.7,
-      "nifty_high": 26150.55,
-      "nifty_low": 25729.65,
-      "nifty_close": 26150.55,
-      "nifty_change": 543.35,
-      "nifty_change_pct": 2.12,
+      "nifty_open": 26032.95,
+      "nifty_high": 26077.15,
+      "nifty_low": 25864.35,
+      "nifty_close": 25893.25,
+      "nifty_change": -257.3,
+      "nifty_change_pct": -0.98,
       "fii_net": 604.06,
       "dii_net": -119.36,
       "combined_net": 484.7,
@@ -12280,7 +12280,7 @@
       "Dec": {
         "fii": 604,
         "dii": -119,
-        "nifty_ret": 1.41
+        "nifty_ret": -0.54
       }
     }
   }
