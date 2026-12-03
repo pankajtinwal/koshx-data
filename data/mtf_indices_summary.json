@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T10:16:55.882748Z",
+  "updated_at": "2026-12-03T12:32:15.116797Z",
   "total_stocks": 216,
   "total_indices": 14,
   "indices": [
@@ -3068,7 +3068,7 @@
             "3m": -12.6,
             "6m": -33.47,
             "1y": -59.05,
-            "3y": -65.21
+            "3y": -65.2
           }
         },
         {
@@ -6296,9 +6296,9 @@
       "name": "IT & Tech Services",
       "type": "sector",
       "file": "data/mtf_sector_it_tech_services.json",
-      "current_value": 1103.52,
+      "current_value": 1103.53,
       "prev_close": 1114.7,
-      "change_pts": -11.18,
+      "change_pts": -11.17,
       "change_pct": -1.0,
       "day_open": 1121.42,
       "day_high": 1130.01,
@@ -6458,7 +6458,7 @@
             "3m": -12.6,
             "6m": -33.47,
             "1y": -59.05,
-            "3y": -65.21
+            "3y": -65.2
           }
         },
         {
@@ -7128,14 +7128,14 @@
       "name": "Oil, Gas & Energy",
       "type": "sector",
       "file": "data/mtf_sector_oil_gas_energy.json",
-      "current_value": 1633.88,
+      "current_value": 1633.89,
       "prev_close": 1628.97,
-      "change_pts": 4.91,
+      "change_pts": 4.92,
       "change_pct": 0.3,
       "day_open": 1635.11,
       "day_high": 1643.96,
-      "day_low": 1618.31,
-      "high_52w": 1784.86,
+      "day_low": 1618.32,
+      "high_52w": 1784.87,
       "low_52w": 1443.88,
       "all_time_return_pct": 63.39,
       "returns": {

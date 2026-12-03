@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T10:16:56.253528Z",
+  "updated_at": "2026-12-03T12:32:15.644999Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -10064,7 +10064,7 @@
           "y": 0.53,
           "half_life_days": 9.9,
           "spread_zscore": 0.53,
-          "ar1_b": 0.9326,
+          "ar1_b": 0.9325,
           "is_high_elasticity": false
         },
         {
@@ -10376,7 +10376,7 @@
           "y": 1.02,
           "half_life_days": 2.4,
           "spread_zscore": 1.02,
-          "ar1_b": 0.7484,
+          "ar1_b": 0.7485,
           "is_high_elasticity": false
         },
         {
@@ -10876,11 +10876,11 @@
           "name": "State Bank of India",
           "sector": "Financial Services",
           "price": 1116.0,
-          "x": 20.2,
+          "x": 20.3,
           "y": 1.91,
-          "half_life_days": 20.2,
+          "half_life_days": 20.3,
           "spread_zscore": 1.91,
-          "ar1_b": 0.9663,
+          "ar1_b": 0.9664,
           "is_high_elasticity": false
         },
         {
