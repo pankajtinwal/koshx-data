@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:31:25.847261Z",
+  "updated_at": "2026-12-03T12:52:57.442610Z",
   "total_stocks": 132,
   "models": {
     "ema": {
@@ -5272,9 +5272,9 @@
           "name": "Newgen Software Technologies",
           "sector": "IT & Tech Services",
           "price": 411.7,
-          "x": 24.3,
+          "x": 24.2,
           "y": -2.04,
-          "half_life_days": 24.3,
+          "half_life_days": 24.2,
           "spread_zscore": -2.04,
           "ar1_b": 0.9718,
           "is_high_elasticity": false
@@ -5464,9 +5464,9 @@
           "name": "Apcotex Industries",
           "sector": "Chemicals & Materials",
           "price": 488.55,
-          "x": 24.6,
+          "x": 24.5,
           "y": -1.57,
-          "half_life_days": 24.6,
+          "half_life_days": 24.5,
           "spread_zscore": -1.57,
           "ar1_b": 0.9722,
           "is_high_elasticity": false
@@ -6440,7 +6440,7 @@
           "y": 0.98,
           "half_life_days": 10.6,
           "spread_zscore": 0.98,
-          "ar1_b": 0.9368,
+          "ar1_b": 0.9367,
           "is_high_elasticity": false
         },
         {
@@ -6728,7 +6728,7 @@
           "y": 2.19,
           "half_life_days": 12.3,
           "spread_zscore": 2.19,
-          "ar1_b": 0.9451,
+          "ar1_b": 0.9452,
           "is_high_elasticity": false
         },
         {

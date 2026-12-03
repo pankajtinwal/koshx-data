@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:32:15.644999Z",
+  "updated_at": "2026-12-03T12:53:39.233489Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -8992,9 +8992,9 @@
           "name": "Bayer CropScience Ltd",
           "sector": "Chemicals & Materials",
           "price": 3375.6,
-          "x": 73.4,
+          "x": 73.3,
           "y": -1.61,
-          "half_life_days": 73.4,
+          "half_life_days": 73.3,
           "spread_zscore": -1.61,
           "ar1_b": 0.9906,
           "is_high_elasticity": false
@@ -10880,7 +10880,7 @@
           "y": 1.91,
           "half_life_days": 20.3,
           "spread_zscore": 1.91,
-          "ar1_b": 0.9664,
+          "ar1_b": 0.9663,
           "is_high_elasticity": false
         },
         {

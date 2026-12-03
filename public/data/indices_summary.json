@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:31:25.526679Z",
+  "updated_at": "2026-12-03T12:52:57.207407Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -3031,9 +3031,9 @@
       "change_pts": -19.43,
       "change_pct": -0.75,
       "day_open": 2616.96,
-      "day_high": 2656.97,
+      "day_high": 2656.98,
       "day_low": 2561.21,
-      "high_52w": 2938.5,
+      "high_52w": 2938.51,
       "low_52w": 1765.21,
       "all_time_return_pct": 158.78,
       "returns": {
@@ -4881,8 +4881,8 @@
       "type": "sector",
       "file": "data/sector_real_estate_realty.json",
       "current_value": 1503.33,
-      "prev_close": 1477.83,
-      "change_pts": 25.5,
+      "prev_close": 1477.82,
+      "change_pts": 25.51,
       "change_pct": 1.73,
       "day_open": 1498.19,
       "day_high": 1527.88,
