@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T10:16:51.424694Z",
+  "updated_at": "2026-12-03T03:09:53.677359Z",
   "timeframes": [
     "1D",
     "1W",
@@ -18,13 +18,13 @@
       "index_id": "mtf_sector_financial_services",
       "constituents_count": 53,
       "returns": {
-        "1d": -1.31,
-        "1w": -1.06,
-        "1m": 11.28,
-        "3m": 0.7,
-        "6m": 6.25,
-        "1y": 0.86,
-        "3y": 44.3
+        "1d": -1.09,
+        "1w": -0.83,
+        "1m": 11.55,
+        "3m": 0.92,
+        "6m": 6.47,
+        "1y": 1.08,
+        "3y": 44.52
       },
       "stocks": [
         {
@@ -302,17 +302,17 @@
           "name": "ICICI Prudential Life Insurance Company Ltd",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 431.0,
-          "change_pct": -12.43,
+          "latest_close": 488.9,
+          "change_pct": -0.67,
           "weight_pct": 1.89,
           "returns": {
-            "1d": -12.43,
-            "1w": -9.07,
-            "1m": 5.9,
-            "3m": -13.71,
-            "6m": -13.31,
-            "1y": -13.31,
-            "3y": -13.31
+            "1d": -0.67,
+            "1w": 3.14,
+            "1m": 20.12,
+            "3m": -2.12,
+            "6m": -1.66,
+            "1y": -1.66,
+            "3y": -1.66
           }
         },
         {
