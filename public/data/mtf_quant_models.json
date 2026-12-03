@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:53:39.233489Z",
+  "updated_at": "2026-12-03T13:19:13.600768Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -8992,9 +8992,9 @@
           "name": "Bayer CropScience Ltd",
           "sector": "Chemicals & Materials",
           "price": 3375.6,
-          "x": 73.3,
+          "x": 73.4,
           "y": -1.61,
-          "half_life_days": 73.3,
+          "half_life_days": 73.4,
           "spread_zscore": -1.61,
           "ar1_b": 0.9906,
           "is_high_elasticity": false
@@ -9992,7 +9992,7 @@
           "y": 0.3,
           "half_life_days": 6.6,
           "spread_zscore": 0.3,
-          "ar1_b": 0.9007,
+          "ar1_b": 0.9006,
           "is_high_elasticity": false
         },
         {
@@ -10136,7 +10136,7 @@
           "y": 0.67,
           "half_life_days": 20.6,
           "spread_zscore": 0.67,
-          "ar1_b": 0.9668,
+          "ar1_b": 0.9669,
           "is_high_elasticity": false
         },
         {
@@ -10876,9 +10876,9 @@
           "name": "State Bank of India",
           "sector": "Financial Services",
           "price": 1116.0,
-          "x": 20.3,
+          "x": 20.2,
           "y": 1.91,
-          "half_life_days": 20.3,
+          "half_life_days": 20.2,
           "spread_zscore": 1.91,
           "ar1_b": 0.9663,
           "is_high_elasticity": false
