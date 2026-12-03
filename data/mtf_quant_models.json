@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T10:02:09.511727Z",
+  "updated_at": "2026-12-03T10:16:56.253528Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -9992,7 +9992,7 @@
           "y": 0.3,
           "half_life_days": 6.6,
           "spread_zscore": 0.3,
-          "ar1_b": 0.9006,
+          "ar1_b": 0.9007,
           "is_high_elasticity": false
         },
         {
@@ -10064,7 +10064,7 @@
           "y": 0.53,
           "half_life_days": 9.9,
           "spread_zscore": 0.53,
-          "ar1_b": 0.9325,
+          "ar1_b": 0.9326,
           "is_high_elasticity": false
         },
         {
@@ -10136,7 +10136,7 @@
           "y": 0.67,
           "half_life_days": 20.6,
           "spread_zscore": 0.67,
-          "ar1_b": 0.9669,
+          "ar1_b": 0.9668,
           "is_high_elasticity": false
         },
         {
@@ -10376,7 +10376,7 @@
           "y": 1.02,
           "half_life_days": 2.4,
           "spread_zscore": 1.02,
-          "ar1_b": 0.7485,
+          "ar1_b": 0.7484,
           "is_high_elasticity": false
         },
         {
