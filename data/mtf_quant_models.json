@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T03:09:53.952292Z",
+  "updated_at": "2026-12-03T03:32:23.989364Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -8644,9 +8644,9 @@
           "name": "NMDC Ltd",
           "sector": "Metals & Mining",
           "price": 68.25,
-          "x": 193.6,
+          "x": 193.7,
           "y": -2.03,
-          "half_life_days": 193.6,
+          "half_life_days": 193.7,
           "spread_zscore": -2.03,
           "ar1_b": 0.9964,
           "is_high_elasticity": false
@@ -9356,7 +9356,7 @@
           "y": -1.04,
           "half_life_days": 5.6,
           "spread_zscore": -1.04,
-          "ar1_b": 0.8842,
+          "ar1_b": 0.8841,
           "is_high_elasticity": false
         },
         {
@@ -10616,7 +10616,7 @@
           "y": 1.4,
           "half_life_days": 11.5,
           "spread_zscore": 1.4,
-          "ar1_b": 0.9415,
+          "ar1_b": 0.9414,
           "is_high_elasticity": false
         },
         {
