@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:28:32.867134Z",
+  "updated_at": "2026-12-04T19:43:09.562656Z",
   "total_stocks": 216,
   "total_indices": 14,
   "indices": [
@@ -5321,7 +5321,7 @@
       "day_open": 1584.09,
       "day_high": 1584.09,
       "day_low": 1584.09,
-      "high_52w": 1633.2,
+      "high_52w": 1633.21,
       "low_52w": 1330.38,
       "all_time_return_pct": 58.41,
       "returns": {
@@ -7129,13 +7129,13 @@
       "type": "sector",
       "file": "data/mtf_sector_oil_gas_energy.json",
       "current_value": 1645.09,
-      "prev_close": 1633.88,
-      "change_pts": 11.21,
+      "prev_close": 1633.89,
+      "change_pts": 11.2,
       "change_pct": 0.69,
       "day_open": 1645.09,
       "day_high": 1645.09,
       "day_low": 1645.09,
-      "high_52w": 1784.86,
+      "high_52w": 1784.87,
       "low_52w": 1443.88,
       "all_time_return_pct": 64.51,
       "returns": {
@@ -7927,7 +7927,7 @@
       "returns": {
         "1d": -0.97,
         "1w": 0.21,
-        "1m": -4.35,
+        "1m": -4.34,
         "3m": -8.96,
         "6m": -15.08,
         "1y": -5.0,
