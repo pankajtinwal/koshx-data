@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:19:21.397969Z",
+  "updated_at": "2026-12-04T03:32:21.735014Z",
   "market_date": "02-Dec-2026",
   "today": {
     "date": "02-Dec-2026",
@@ -17,12 +17,12 @@
     "absorption_ratio_pct": 200.0,
     "active_regime": "Double Inflow (Maximum Liquidity)",
     "regime_description": "Both foreign and domestic institutions are net buyers. Strongest historical trend continuation win rate (72.4%).",
-    "fii_index_futures_long_pct": 22.8,
-    "fii_index_futures_short_pct": 77.2,
+    "fii_index_futures_long_pct": 22.2,
+    "fii_index_futures_short_pct": 77.8,
     "fii_fno_sentiment": "Bearish Leaning / Moderate Short Bias",
-    "client_retail_long_pct": 68.5,
-    "pro_desk_long_pct": 37.7,
-    "dii_fno_long_pct": 59.4,
+    "client_retail_long_pct": 68.0,
+    "pro_desk_long_pct": 42.6,
+    "dii_fno_long_pct": 60.7,
     "z_score_fii": 1.04,
     "flow_classification": "ELEVATED FLOW"
   },
@@ -11856,7 +11856,7 @@
       "combined_net": 3556.43,
       "cum_fii": -394536.32,
       "cum_dii": 1200768.9,
-      "fii_long_ratio": 22.8,
+      "fii_long_ratio": 22.2,
       "absorption_ratio": 200.0
     }
   ],
