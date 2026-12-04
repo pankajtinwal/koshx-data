@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T18:58:38.405781Z",
+  "updated_at": "2026-12-04T19:27:13.456540Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -2413,8 +2413,8 @@
       "type": "sector",
       "file": "data/sector_auto_ancillaries.json",
       "current_value": 2377.65,
-      "prev_close": 2371.02,
-      "change_pts": 6.63,
+      "prev_close": 2371.03,
+      "change_pts": 6.62,
       "change_pct": 0.28,
       "day_open": 2377.65,
       "day_high": 2377.65,
