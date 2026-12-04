@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:02:20.067401Z",
+  "updated_at": "2026-12-04T10:17:00.780691Z",
   "total_stocks": 216,
   "total_indices": 14,
   "indices": [
@@ -7135,7 +7135,7 @@
       "day_open": 1637.21,
       "day_high": 1654.38,
       "day_low": 1621.59,
-      "high_52w": 1784.87,
+      "high_52w": 1784.86,
       "low_52w": 1443.88,
       "all_time_return_pct": 64.51,
       "returns": {
@@ -7920,14 +7920,14 @@
       "change_pct": -0.97,
       "day_open": 1387.38,
       "day_high": 1392.38,
-      "day_low": 1361.85,
+      "day_low": 1361.86,
       "high_52w": 1740.33,
       "low_52w": 1303.56,
       "all_time_return_pct": 37.2,
       "returns": {
         "1d": -0.97,
         "1w": 0.21,
-        "1m": -4.34,
+        "1m": -4.35,
         "3m": -8.96,
         "6m": -15.08,
         "1y": -5.0,

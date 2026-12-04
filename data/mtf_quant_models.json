@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:02:20.597393Z",
+  "updated_at": "2026-12-04T10:17:01.306543Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -10388,7 +10388,7 @@
           "y": 1.06,
           "half_life_days": 9.9,
           "spread_zscore": 1.06,
-          "ar1_b": 0.9325,
+          "ar1_b": 0.9326,
           "is_high_elasticity": false
         },
         {
@@ -10816,9 +10816,9 @@
           "name": "HDFC Bank Ltd",
           "sector": "Financial Services",
           "price": 862.1,
-          "x": 70.0,
+          "x": 70.1,
           "y": 1.97,
-          "half_life_days": 70.0,
+          "half_life_days": 70.1,
           "spread_zscore": 1.97,
           "ar1_b": 0.9902,
           "is_high_elasticity": false
