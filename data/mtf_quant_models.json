@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:17:08.380648Z",
+  "updated_at": "2026-12-07T14:15:13.131943Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -9392,7 +9392,7 @@
           "y": -0.99,
           "half_life_days": 4.8,
           "spread_zscore": -0.99,
-          "ar1_b": 0.8653,
+          "ar1_b": 0.8652,
           "is_high_elasticity": false
         },
         {
@@ -10004,7 +10004,7 @@
           "y": 0.4,
           "half_life_days": 4.0,
           "spread_zscore": 0.4,
-          "ar1_b": 0.8413,
+          "ar1_b": 0.8412,
           "is_high_elasticity": false
         },
         {
@@ -10448,7 +10448,7 @@
           "y": 1.25,
           "half_life_days": 4.8,
           "spread_zscore": 1.25,
-          "ar1_b": 0.8652,
+          "ar1_b": 0.8651,
           "is_high_elasticity": false
         },
         {
@@ -11044,9 +11044,9 @@
           "name": "Corona Remedies Ltd",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 2575.4,
-          "x": 13.7,
+          "x": 13.8,
           "y": 2.64,
-          "half_life_days": 13.7,
+          "half_life_days": 13.8,
           "spread_zscore": 2.64,
           "ar1_b": 0.9508,
           "is_high_elasticity": false
