@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:54:54.793046Z",
+  "updated_at": "2026-12-08T15:26:18.250113Z",
   "total_stocks": 132,
   "models": {
     "ema": {
@@ -5320,9 +5320,9 @@
           "name": "Monte Carlo Fashions",
           "sector": "Consumer Goods & Retail",
           "price": 481.35,
-          "x": 8.2,
+          "x": 8.3,
           "y": -1.87,
-          "half_life_days": 8.2,
+          "half_life_days": 8.3,
           "spread_zscore": -1.87,
           "ar1_b": 0.9194,
           "is_high_elasticity": false
@@ -5728,9 +5728,9 @@
           "name": "SRM Contractors Limited",
           "sector": "Infrastructure & Construction",
           "price": 406.6,
-          "x": 25.8,
+          "x": 25.9,
           "y": -0.98,
-          "half_life_days": 25.8,
+          "half_life_days": 25.9,
           "spread_zscore": -0.98,
           "ar1_b": 0.9735,
           "is_high_elasticity": false
@@ -6620,7 +6620,7 @@
           "y": 1.58,
           "half_life_days": 10.5,
           "spread_zscore": 1.58,
-          "ar1_b": 0.9363,
+          "ar1_b": 0.9364,
           "is_high_elasticity": false
         },
         {
