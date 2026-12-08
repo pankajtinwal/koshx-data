@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T23:46:43.972451Z",
+  "updated_at": "2026-12-08T00:03:10.134454Z",
   "total_stocks": 132,
   "models": {
     "ema": {
@@ -5212,9 +5212,9 @@
           "name": "Home First Finance Company",
           "sector": "Financial Services",
           "price": 949.4,
-          "x": 162.5,
+          "x": 162.6,
           "y": -3.03,
-          "half_life_days": 162.5,
+          "half_life_days": 162.6,
           "spread_zscore": -3.03,
           "ar1_b": 0.9957,
           "is_high_elasticity": false
