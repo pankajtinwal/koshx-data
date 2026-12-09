@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T17:22:28.409413Z",
+  "updated_at": "2026-12-09T17:51:20.184766Z",
   "timeframes": [
     "1D",
     "1W",
@@ -1399,7 +1399,7 @@
       "index_id": "sector_it_tech_services",
       "constituents_count": 11,
       "returns": {
-        "1d": 0.56,
+        "1d": 0.55,
         "1w": 3.2,
         "1m": 3.3,
         "3m": 3.57,
