@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T10:16:17.464512Z",
+  "updated_at": "2026-12-09T17:22:28.626636Z",
   "total_stocks": 132,
   "models": {
     "ema": {
@@ -1850,11 +1850,11 @@
           "ticker": "KPGEL",
           "name": "KP Green Engineering",
           "sector": "Capital Goods & Engineering",
-          "price": 216.0,
-          "x": -16.43,
-          "y": -9.25,
-          "ema_20": 238.0,
-          "ema_50": 258.47,
+          "price": 215.85,
+          "x": -16.49,
+          "y": -9.3,
+          "ema_20": 237.99,
+          "ema_50": 258.46,
           "ema_200": 325.48,
           "is_bull": false,
           "quadrant": 3,
@@ -1869,13 +1869,13 @@
       "regression": {
         "alpha": 0.0195,
         "beta": 0.1396,
-        "r_squared": 0.1328,
+        "r_squared": 0.1329,
         "std_err": 0.0554,
         "n": 132,
         "x_min": -0.3918,
         "x_max": 0.3589,
         "x_mean": -0.0443,
-        "ss_xx": 3.136269
+        "ss_xx": 3.13651
       },
       "stats": {
         "outlier_count": 2
@@ -1888,7 +1888,7 @@
           "price": 280.8,
           "x": 26.1,
           "y": 48.9,
-          "expected_y": 5.59,
+          "expected_y": 5.6,
           "residual": 43.3,
           "studentized_residual": 7.97,
           "is_outlier": true
@@ -2153,7 +2153,7 @@
           "x": -20.14,
           "y": 2.53,
           "expected_y": -0.86,
-          "residual": 3.39,
+          "residual": 3.4,
           "studentized_residual": 0.62,
           "is_outlier": false
         },
@@ -2224,7 +2224,7 @@
           "price": 2249.0,
           "x": -7.35,
           "y": 3.18,
-          "expected_y": 0.93,
+          "expected_y": 0.92,
           "residual": 2.26,
           "studentized_residual": 0.41,
           "is_outlier": false
@@ -2692,7 +2692,7 @@
           "price": 174.81,
           "x": -34.28,
           "y": -3.77,
-          "expected_y": -2.83,
+          "expected_y": -2.84,
           "residual": -0.93,
           "studentized_residual": -0.17,
           "is_outlier": false
@@ -2885,7 +2885,7 @@
           "x": -24.17,
           "y": -3.16,
           "expected_y": -1.42,
-          "residual": -1.74,
+          "residual": -1.73,
           "studentized_residual": -0.32,
           "is_outlier": false
         },
@@ -3065,7 +3065,7 @@
           "x": 21.91,
           "y": 2.22,
           "expected_y": 5.01,
-          "residual": -2.78,
+          "residual": -2.79,
           "studentized_residual": -0.51,
           "is_outlier": false
         },
@@ -3077,7 +3077,7 @@
           "x": -4.94,
           "y": -1.65,
           "expected_y": 1.26,
-          "residual": -2.92,
+          "residual": -2.91,
           "studentized_residual": -0.53,
           "is_outlier": false
         },
@@ -3221,7 +3221,7 @@
           "x": -28.58,
           "y": -5.94,
           "expected_y": -2.04,
-          "residual": -3.9,
+          "residual": -3.89,
           "studentized_residual": -0.71,
           "is_outlier": false
         },
@@ -3269,7 +3269,7 @@
           "x": -13.55,
           "y": -4.18,
           "expected_y": 0.06,
-          "residual": -4.25,
+          "residual": -4.24,
           "studentized_residual": -0.77,
           "is_outlier": false
         },
@@ -3292,7 +3292,7 @@
           "price": 222.66,
           "x": -7.21,
           "y": -4.05,
-          "expected_y": 0.95,
+          "expected_y": 0.94,
           "residual": -4.99,
           "studentized_residual": -0.9,
           "is_outlier": false
@@ -3304,7 +3304,7 @@
           "price": 669.1,
           "x": 29.54,
           "y": 1.01,
-          "expected_y": 6.07,
+          "expected_y": 6.08,
           "residual": -5.07,
           "studentized_residual": -0.94,
           "is_outlier": false
@@ -3334,18 +3334,6 @@
           "is_outlier": false
         },
         {
-          "ticker": "KPGEL",
-          "name": "KP Green Engineering",
-          "sector": "Capital Goods & Engineering",
-          "price": 216.0,
-          "x": -21.73,
-          "y": -6.63,
-          "expected_y": -1.08,
-          "residual": -5.55,
-          "studentized_residual": -1.01,
-          "is_outlier": false
-        },
-        {
           "ticker": "BELRISE",
           "name": "Belrise Industries",
           "sector": "Auto & Ancillaries",
@@ -3355,6 +3343,18 @@
           "expected_y": 2.42,
           "residual": -5.56,
           "studentized_residual": -1.01,
+          "is_outlier": false
+        },
+        {
+          "ticker": "KPGEL",
+          "name": "KP Green Engineering",
+          "sector": "Capital Goods & Engineering",
+          "price": 215.85,
+          "x": -21.8,
+          "y": -6.7,
+          "expected_y": -1.09,
+          "residual": -5.6,
+          "studentized_residual": -1.02,
           "is_outlier": false
         },
         {
@@ -3376,7 +3376,7 @@
           "price": 164.29,
           "x": -24.69,
           "y": -7.76,
-          "expected_y": -1.49,
+          "expected_y": -1.5,
           "residual": -6.26,
           "studentized_residual": -1.14,
           "is_outlier": false
@@ -3400,7 +3400,7 @@
           "price": 272.05,
           "x": -8.07,
           "y": -5.84,
-          "expected_y": 0.83,
+          "expected_y": 0.82,
           "residual": -6.66,
           "studentized_residual": -1.21,
           "is_outlier": false
@@ -3486,7 +3486,7 @@
           "sector": "Infrastructure & Construction",
           "price": 280.8,
           "x": 6.29,
-          "y": 10.21,
+          "y": 10.2,
           "raw_v": 29.89,
           "raw_a": 33.17,
           "mahalanobis_dist": 10.24,
@@ -3731,11 +3731,11 @@
           "ticker": "KPGEL",
           "name": "KP Green Engineering",
           "sector": "Capital Goods & Engineering",
-          "price": 216.0,
-          "x": -1.47,
-          "y": -0.38,
-          "raw_v": -5.55,
-          "raw_a": -0.86,
+          "price": 215.85,
+          "x": -1.48,
+          "y": -0.39,
+          "raw_v": -5.59,
+          "raw_a": -0.89,
           "mahalanobis_dist": 1.56,
           "quadrant": 3,
           "is_inflection": false
@@ -3966,7 +3966,7 @@
           "name": "Windlas Biotech",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 941.4,
-          "x": -0.28,
+          "x": -0.27,
           "y": -0.99,
           "raw_v": -0.1,
           "raw_a": -2.8,
@@ -5319,12 +5319,12 @@
           "ticker": "KPGEL",
           "name": "KP Green Engineering",
           "sector": "Capital Goods & Engineering",
-          "price": 216.0,
-          "x": 29.3,
-          "y": -1.99,
-          "half_life_days": 29.3,
-          "spread_zscore": -1.99,
-          "ar1_b": 0.9766,
+          "price": 215.85,
+          "x": 29.4,
+          "y": -2.0,
+          "half_life_days": 29.4,
+          "spread_zscore": -2.0,
+          "ar1_b": 0.9767,
           "is_high_elasticity": false
         },
         {
@@ -5460,18 +5460,6 @@
           "is_high_elasticity": false
         },
         {
-          "ticker": "EMS",
-          "name": "EMS",
-          "sector": "Infrastructure & Construction",
-          "price": 292.75,
-          "x": 37.2,
-          "y": -1.57,
-          "half_life_days": 37.2,
-          "spread_zscore": -1.57,
-          "ar1_b": 0.9815,
-          "is_high_elasticity": false
-        },
-        {
           "ticker": "RPTECH",
           "name": "Rashi Peripherals",
           "sector": "Electronics & Consumer Durables",
@@ -5481,6 +5469,18 @@
           "half_life_days": 16.9,
           "spread_zscore": -1.56,
           "ar1_b": 0.9599,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "EMS",
+          "name": "EMS",
+          "sector": "Infrastructure & Construction",
+          "price": 292.75,
+          "x": 37.2,
+          "y": -1.56,
+          "half_life_days": 37.2,
+          "spread_zscore": -1.56,
+          "ar1_b": 0.9815,
           "is_high_elasticity": false
         },
         {
@@ -5924,7 +5924,7 @@
           "y": -0.51,
           "half_life_days": 13.2,
           "spread_zscore": -0.51,
-          "ar1_b": 0.949,
+          "ar1_b": 0.9489,
           "is_high_elasticity": false
         },
         {
@@ -6664,9 +6664,9 @@
           "name": "Indegene",
           "sector": "IT & Tech Services",
           "price": 691.4,
-          "x": 195.2,
+          "x": 195.3,
           "y": 1.79,
-          "half_life_days": 195.2,
+          "half_life_days": 195.3,
           "spread_zscore": 1.79,
           "ar1_b": 0.9965,
           "is_high_elasticity": false
@@ -7015,11 +7015,11 @@
           "ticker": "KPGEL",
           "name": "KP Green Engineering",
           "sector": "Capital Goods & Engineering",
-          "price": 216.0,
+          "price": 215.85,
           "x": 0.689,
-          "y": -18.23,
+          "y": -18.29,
           "hurst_exponent": 0.689,
-          "dist_50_sma": -18.23,
+          "dist_50_sma": -18.29,
           "regime": "trending",
           "is_anti_fade": false,
           "is_persist_breakout": false
