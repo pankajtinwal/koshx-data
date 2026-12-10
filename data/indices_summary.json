@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:56:41.053199Z",
+  "updated_at": "2026-12-10T19:33:25.532705Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -3026,14 +3026,14 @@
       "name": "Chemicals & Materials",
       "type": "sector",
       "file": "data/sector_chemicals_materials.json",
-      "current_value": 2561.7,
-      "prev_close": 2570.97,
+      "current_value": 2561.71,
+      "prev_close": 2570.98,
       "change_pts": -9.27,
       "change_pct": -0.36,
-      "day_open": 2561.7,
-      "day_high": 2561.7,
-      "day_low": 2561.7,
-      "high_52w": 2888.81,
+      "day_open": 2561.71,
+      "day_high": 2561.71,
+      "day_low": 2561.71,
+      "high_52w": 2888.82,
       "low_52w": 1735.36,
       "all_time_return_pct": 156.17,
       "returns": {
