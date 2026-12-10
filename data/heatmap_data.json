@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:16:08.036233Z",
+  "updated_at": "2026-12-10T18:56:41.059059Z",
   "timeframes": [
     "1D",
     "1W",
@@ -18,13 +18,13 @@
       "index_id": "sector_capital_goods_engineering",
       "constituents_count": 16,
       "returns": {
-        "1d": -0.9,
-        "1w": -1.42,
-        "1m": 1.54,
-        "3m": -3.19,
-        "6m": 11.24,
-        "1y": 32.61,
-        "3y": 147.82
+        "1d": -0.92,
+        "1w": -1.44,
+        "1m": 1.52,
+        "3m": -3.21,
+        "6m": 11.22,
+        "1y": 32.58,
+        "3y": 147.77
       },
       "stocks": [
         {
@@ -176,17 +176,17 @@
           "name": "KP Green Engineering",
           "exchange": "BSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 223.35,
-          "change_pct": 3.47,
+          "latest_close": 222.7,
+          "change_pct": 3.17,
           "weight_pct": 6.25,
           "returns": {
-            "1d": 3.47,
-            "1w": -2.4,
-            "1m": -28.97,
-            "3m": -16.75,
-            "6m": -36.7,
-            "1y": -46.98,
-            "3y": 6.6
+            "1d": 3.17,
+            "1w": -2.69,
+            "1m": -29.18,
+            "3m": -16.99,
+            "6m": -36.88,
+            "1y": -47.13,
+            "3y": 6.29
           }
         },
         {
