@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:20:12.138213Z",
+  "updated_at": "2026-12-11T03:32:26.997325Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -8852,7 +8852,7 @@
           "y": -1.86,
           "half_life_days": 10.2,
           "spread_zscore": -1.86,
-          "ar1_b": 0.9342,
+          "ar1_b": 0.9341,
           "is_high_elasticity": false
         },
         {
@@ -9164,7 +9164,7 @@
           "y": -1.47,
           "half_life_days": 7.3,
           "spread_zscore": -1.47,
-          "ar1_b": 0.9091,
+          "ar1_b": 0.9092,
           "is_high_elasticity": false
         },
         {
@@ -9668,7 +9668,7 @@
           "y": -0.46,
           "half_life_days": 10.0,
           "spread_zscore": -0.46,
-          "ar1_b": 0.933,
+          "ar1_b": 0.9331,
           "is_high_elasticity": false
         },
         {
@@ -9980,7 +9980,7 @@
           "y": 0.24,
           "half_life_days": 16.5,
           "spread_zscore": 0.24,
-          "ar1_b": 0.9588,
+          "ar1_b": 0.9589,
           "is_high_elasticity": false
         },
         {
@@ -10064,7 +10064,7 @@
           "y": 0.35,
           "half_life_days": 4.8,
           "spread_zscore": 0.35,
-          "ar1_b": 0.8662,
+          "ar1_b": 0.8663,
           "is_high_elasticity": false
         },
         {
@@ -10520,7 +10520,7 @@
           "y": 1.39,
           "half_life_days": 15.1,
           "spread_zscore": 1.39,
-          "ar1_b": 0.9552,
+          "ar1_b": 0.9553,
           "is_high_elasticity": false
         },
         {
