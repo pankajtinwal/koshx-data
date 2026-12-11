@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-11T10:17:01.698328Z",
-  "market_date": "10-Dec-2026",
+  "updated_at": "2026-12-11T20:08:59.023908Z",
+  "market_date": "11-Dec-2026",
   "today": {
-    "date": "10-Dec-2026",
+    "date": "11-Dec-2026",
     "fii": {
-      "buy": 19896.43,
-      "sell": 14910.87,
-      "net": 4985.56
+      "buy": 13120.61,
+      "sell": 13565.06,
+      "net": -444.45
     },
     "dii": {
-      "buy": 18962.28,
-      "sell": 15017.89,
-      "net": 3944.39
+      "buy": 15314.1,
+      "sell": 14041.78,
+      "net": 1272.32
     },
-    "combined_net_cr": 8929.95,
-    "absorption_ratio_pct": 200.0,
-    "active_regime": "Double Inflow (Maximum Liquidity)",
-    "regime_description": "Both foreign and domestic institutions are net buyers. Strongest historical trend continuation win rate (72.4%).",
-    "fii_index_futures_long_pct": 26.2,
-    "fii_index_futures_short_pct": 73.8,
+    "combined_net_cr": 827.87,
+    "absorption_ratio_pct": 286.27,
+    "active_regime": "Domestic Absorption (The Tug of War)",
+    "regime_description": "FIIs are liquidating while domestic mutual funds absorb supply through systematic SIP inflows (Absorption: 286.27%).",
+    "fii_index_futures_long_pct": 27.0,
+    "fii_index_futures_short_pct": 73.0,
     "fii_fno_sentiment": "Bearish Leaning / Moderate Short Bias",
-    "client_retail_long_pct": 66.5,
-    "pro_desk_long_pct": 41.1,
-    "dii_fno_long_pct": 63.1,
-    "z_score_fii": 2.58,
+    "client_retail_long_pct": 65.6,
+    "pro_desk_long_pct": 46.1,
+    "dii_fno_long_pct": 59.6,
+    "z_score_fii": 0.31,
     "flow_classification": "ELEVATED FLOW"
   },
   "summary_stats_3y": {
-    "total_fii_net_cr": -208343.06,
-    "total_dii_net_cr": 833050.66,
-    "cumulative_absorption_ratio": 399.8,
+    "total_fii_net_cr": -208787.51,
+    "total_dii_net_cr": 834322.98,
+    "cumulative_absorption_ratio": 399.6,
     "nifty_3y_return_pct": 22.7,
-    "avg_daily_fii_flow": -281.5,
-    "avg_daily_dii_flow": 1125.7
+    "avg_daily_fii_flow": -281.8,
+    "avg_daily_dii_flow": 1125.9
   },
   "daily_history_3y": [
     {
@@ -11874,6 +11874,22 @@
       "cum_dii": 1218450.66,
       "fii_long_ratio": 26.2,
       "absorption_ratio": 200.0
+    },
+    {
+      "date": "2026-12-11",
+      "nifty_open": 25891.15,
+      "nifty_high": 26008.25,
+      "nifty_low": 25704.4,
+      "nifty_close": 25719.45,
+      "nifty_change": -243.9,
+      "nifty_change_pct": -0.94,
+      "fii_net": -444.45,
+      "dii_net": 1272.32,
+      "combined_net": 827.87,
+      "cum_fii": -392987.51,
+      "cum_dii": 1219722.98,
+      "fii_long_ratio": 27.0,
+      "absorption_ratio": 286.3
     }
   ],
   "regimes_matrix": [
@@ -11887,7 +11903,7 @@
       "win_rate_pct": 72.4,
       "badge_color": "emerald",
       "description": "Broad-based institutional liquidity expansion. Large-cap momentum trend continuation is strongest.",
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "domestic_absorption",
@@ -11899,7 +11915,7 @@
       "win_rate_pct": 52.8,
       "badge_color": "cyan",
       "description": "The quintessential modern Indian market regime. Domestic mutual fund SIPs absorb foreign exits.",
-      "is_active": false
+      "is_active": true
     },
     {
       "id": "foreign_push",
@@ -12294,8 +12310,8 @@
         "nifty_ret": 12.61
       },
       "Dec": {
-        "fii": -422,
-        "dii": 25364,
+        "fii": -867,
+        "dii": 26636,
         "nifty_ret": -1.2
       }
     }

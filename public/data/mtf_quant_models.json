@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:16:55.436750Z",
+  "updated_at": "2026-12-11T20:08:50.827052Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -8588,7 +8588,7 @@
           "y": -2.41,
           "half_life_days": 19.4,
           "spread_zscore": -2.41,
-          "ar1_b": 0.965,
+          "ar1_b": 0.9649,
           "is_high_elasticity": false
         },
         {
@@ -9100,9 +9100,9 @@
           "name": "Pfizer Ltd",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 3774.0,
-          "x": 229.6,
+          "x": 229.7,
           "y": -1.54,
-          "half_life_days": 229.6,
+          "half_life_days": 229.7,
           "spread_zscore": -1.54,
           "ar1_b": 0.997,
           "is_high_elasticity": false
@@ -9152,7 +9152,7 @@
           "y": -1.46,
           "half_life_days": 12.4,
           "spread_zscore": -1.46,
-          "ar1_b": 0.9458,
+          "ar1_b": 0.9457,
           "is_high_elasticity": false
         },
         {
@@ -9404,7 +9404,7 @@
           "y": -1.03,
           "half_life_days": 8.6,
           "spread_zscore": -1.03,
-          "ar1_b": 0.9222,
+          "ar1_b": 0.9221,
           "is_high_elasticity": false
         },
         {
@@ -10004,7 +10004,7 @@
           "y": 0.3,
           "half_life_days": 12.0,
           "spread_zscore": 0.3,
-          "ar1_b": 0.944,
+          "ar1_b": 0.9441,
           "is_high_elasticity": false
         },
         {
@@ -10936,9 +10936,9 @@
           "name": "ICICI Bank Ltd",
           "sector": "Financial Services",
           "price": 1674.0,
-          "x": 129.2,
+          "x": 129.1,
           "y": 2.11,
-          "half_life_days": 129.2,
+          "half_life_days": 129.1,
           "spread_zscore": 2.11,
           "ar1_b": 0.9946,
           "is_high_elasticity": false
