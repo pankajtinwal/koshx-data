@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:15:40.519966Z",
+  "updated_at": "2026-12-12T03:45:01.592277Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -9152,7 +9152,7 @@
           "y": -1.46,
           "half_life_days": 12.4,
           "spread_zscore": -1.46,
-          "ar1_b": 0.9457,
+          "ar1_b": 0.9458,
           "is_high_elasticity": false
         },
         {
