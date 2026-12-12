@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:46:12.638578Z",
+  "updated_at": "2026-12-12T03:14:44.172231Z",
   "total_stocks": 132,
   "models": {
     "ema": {
@@ -5572,9 +5572,9 @@
           "name": "Denta Water And Infra Solutions",
           "sector": "Infrastructure & Construction",
           "price": 225.98,
-          "x": 56.6,
+          "x": 56.7,
           "y": -1.37,
-          "half_life_days": 56.6,
+          "half_life_days": 56.7,
           "spread_zscore": -1.37,
           "ar1_b": 0.9878,
           "is_high_elasticity": false
