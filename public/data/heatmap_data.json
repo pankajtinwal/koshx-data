@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:46:16.848318Z",
+  "updated_at": "2026-12-14T10:01:32.007354Z",
   "timeframes": [
     "1D",
     "1W",
@@ -18,13 +18,13 @@
       "index_id": "sector_capital_goods_engineering",
       "constituents_count": 16,
       "returns": {
-        "1d": -1.28,
-        "1w": -2.65,
-        "1m": -3.77,
-        "3m": -5.09,
-        "6m": 2.63,
-        "1y": 26.55,
-        "3y": 129.6
+        "1d": -1.26,
+        "1w": -2.62,
+        "1m": -3.75,
+        "3m": -5.06,
+        "6m": 2.66,
+        "1y": 26.59,
+        "3y": 129.66
       },
       "stocks": [
         {
@@ -32,17 +32,17 @@
           "name": "Rishabh Instruments",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 551.05,
-          "change_pct": -0.58,
+          "latest_close": 550.0,
+          "change_pct": -0.77,
           "weight_pct": 6.25,
           "returns": {
-            "1d": -0.58,
-            "1w": -0.73,
-            "1m": -13.33,
-            "3m": -33.58,
-            "6m": -0.45,
-            "1y": 37.98,
-            "3y": -0.91
+            "1d": -0.77,
+            "1w": -0.92,
+            "1m": -13.49,
+            "3m": -33.7,
+            "6m": -0.64,
+            "1y": 37.71,
+            "3y": -1.1
           }
         },
         {
@@ -50,17 +50,17 @@
           "name": "HBL Engineering",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 744.75,
-          "change_pct": -0.07,
+          "latest_close": 744.55,
+          "change_pct": -0.1,
           "weight_pct": 6.25,
           "returns": {
-            "1d": -0.07,
-            "1w": 1.25,
-            "1m": -6.85,
-            "3m": 3.12,
-            "6m": -5.97,
-            "1y": -7.89,
-            "3y": 60.28
+            "1d": -0.1,
+            "1w": 1.22,
+            "1m": -6.88,
+            "3m": 3.09,
+            "6m": -5.99,
+            "1y": -7.91,
+            "3y": 60.23
           }
         },
         {
@@ -68,17 +68,17 @@
           "name": "Macpower CNC Machines",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 2478.3,
-          "change_pct": -1.04,
+          "latest_close": 2500.0,
+          "change_pct": -0.17,
           "weight_pct": 6.25,
           "returns": {
-            "1d": -1.04,
-            "1w": -5.63,
-            "1m": 7.9,
-            "3m": 34.58,
-            "6m": 145.4,
-            "1y": 144.7,
-            "3y": 275.9
+            "1d": -0.17,
+            "1w": -4.81,
+            "1m": 8.84,
+            "3m": 35.76,
+            "6m": 147.55,
+            "1y": 146.84,
+            "3y": 279.2
           }
         },
         {
@@ -86,17 +86,17 @@
           "name": "Transformers & Rectifiers (India)",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 287.55,
-          "change_pct": -0.81,
+          "latest_close": 287.9,
+          "change_pct": -0.69,
           "weight_pct": 6.25,
           "returns": {
-            "1d": -0.81,
-            "1w": -2.59,
-            "1m": -8.66,
-            "3m": -0.24,
-            "6m": -9.29,
-            "1y": 2.71,
-            "3y": 206.33
+            "1d": -0.69,
+            "1w": -2.47,
+            "1m": -8.55,
+            "3m": -0.12,
+            "6m": -9.18,
+            "1y": 2.84,
+            "3y": 206.7
           }
         },
         {
@@ -104,17 +104,17 @@
           "name": "Jupiter Wagons",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 200.26,
-          "change_pct": -1.17,
+          "latest_close": 200.03,
+          "change_pct": -1.29,
           "weight_pct": 6.25,
           "returns": {
-            "1d": -1.17,
-            "1w": -4.01,
-            "1m": -3.24,
-            "3m": -16.41,
-            "6m": -27.31,
-            "1y": -23.21,
-            "3y": -40.03
+            "1d": -1.29,
+            "1w": -4.12,
+            "1m": -3.35,
+            "3m": -16.51,
+            "6m": -27.39,
+            "1y": -23.3,
+            "3y": -40.1
           }
         },
         {
@@ -122,17 +122,17 @@
           "name": "KSB",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 629.0,
-          "change_pct": -1.14,
+          "latest_close": 630.0,
+          "change_pct": -0.98,
           "weight_pct": 6.25,
           "returns": {
-            "1d": -1.14,
-            "1w": -2.23,
-            "1m": -3.69,
-            "3m": -21.79,
-            "6m": -26.46,
-            "1y": -14.36,
-            "3y": -3.7
+            "1d": -0.98,
+            "1w": -2.08,
+            "1m": -3.54,
+            "3m": -21.66,
+            "6m": -26.34,
+            "1y": -14.22,
+            "3y": -3.55
           }
         },
         {
@@ -140,17 +140,17 @@
           "name": "TD Power Systems",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 631.45,
-          "change_pct": -3.51,
+          "latest_close": 628.9,
+          "change_pct": -3.9,
           "weight_pct": 6.25,
           "returns": {
-            "1d": -3.51,
-            "1w": -7.45,
-            "1m": -0.85,
-            "3m": -21.47,
-            "6m": 5.75,
-            "1y": 84.17,
-            "3y": 337.72
+            "1d": -3.9,
+            "1w": -7.82,
+            "1m": -1.25,
+            "3m": -21.78,
+            "6m": 5.33,
+            "1y": 83.43,
+            "3y": 335.95
           }
         },
         {
@@ -158,17 +158,17 @@
           "name": "KEI Industries",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 3751.6,
-          "change_pct": -0.36,
+          "latest_close": 3760.0,
+          "change_pct": -0.13,
           "weight_pct": 6.25,
           "returns": {
-            "1d": -0.36,
-            "1w": 0.94,
-            "1m": -7.14,
-            "3m": -18.05,
-            "6m": -31.3,
-            "1y": -7.65,
-            "3y": 22.36
+            "1d": -0.13,
+            "1w": 1.17,
+            "1m": -6.93,
+            "3m": -17.87,
+            "6m": -31.14,
+            "1y": -7.44,
+            "3y": 22.64
           }
         },
         {
@@ -176,17 +176,17 @@
           "name": "KP Green Engineering",
           "exchange": "BSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 216.9,
-          "change_pct": 0.05,
+          "latest_close": 217.15,
+          "change_pct": 0.16,
           "weight_pct": 6.25,
           "returns": {
-            "1d": 0.05,
-            "1w": -3.06,
-            "1m": -22.67,
-            "3m": -19.2,
-            "6m": -43.2,
-            "1y": -48.19,
-            "3y": 3.52
+            "1d": 0.16,
+            "1w": -2.95,
+            "1m": -22.58,
+            "3m": -19.1,
+            "6m": -43.13,
+            "1y": -48.13,
+            "3y": 3.64
           }
         },
         {
@@ -194,17 +194,17 @@
           "name": "Man Industries India",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 632.3,
-          "change_pct": -4.09,
+          "latest_close": 634.0,
+          "change_pct": -3.83,
           "weight_pct": 6.25,
           "returns": {
-            "1d": -4.09,
-            "1w": -11.54,
-            "1m": -23.03,
-            "3m": -26.99,
-            "6m": 10.34,
-            "1y": 42.6,
-            "3y": 127.9
+            "1d": -3.83,
+            "1w": -11.3,
+            "1m": -22.82,
+            "3m": -26.8,
+            "6m": 10.64,
+            "1y": 42.99,
+            "3y": 128.51
           }
         },
         {
@@ -212,17 +212,17 @@
           "name": "INDO-MIM",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 1432.8,
-          "change_pct": -0.49,
+          "latest_close": 1430.0,
+          "change_pct": -0.68,
           "weight_pct": 6.25,
           "returns": {
-            "1d": -0.49,
-            "1w": 0.06,
-            "1m": 12.25,
-            "3m": 40.72,
-            "6m": 93.16,
-            "1y": 93.16,
-            "3y": 93.16
+            "1d": -0.68,
+            "1w": -0.14,
+            "1m": 12.03,
+            "3m": 40.44,
+            "6m": 92.79,
+            "1y": 92.79,
+            "3y": 92.79
           }
         },
         {
@@ -230,17 +230,17 @@
           "name": "Godawari Power And Ispat",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 211.01,
-          "change_pct": -0.99,
+          "latest_close": 209.82,
+          "change_pct": -1.55,
           "weight_pct": 6.25,
           "returns": {
-            "1d": -0.99,
-            "1w": -2.35,
-            "1m": -4.15,
-            "3m": -13.68,
-            "6m": -24.8,
-            "1y": -11.2,
-            "3y": -70.28
+            "1d": -1.55,
+            "1w": -2.9,
+            "1m": -4.69,
+            "3m": -14.17,
+            "6m": -25.22,
+            "1y": -11.7,
+            "3y": -70.45
           }
         },
         {
@@ -248,17 +248,17 @@
           "name": "Quality Power Electrical Equipments",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 1641.9,
-          "change_pct": -3.93,
+          "latest_close": 1645.0,
+          "change_pct": -3.75,
           "weight_pct": 6.25,
           "returns": {
-            "1d": -3.93,
-            "1w": -4.66,
-            "1m": 10.85,
-            "3m": 15.18,
-            "6m": 28.17,
-            "1y": 134.23,
-            "3y": 324.08
+            "1d": -3.75,
+            "1w": -4.48,
+            "1m": 11.06,
+            "3m": 15.39,
+            "6m": 28.42,
+            "1y": 134.67,
+            "3y": 324.88
           }
         },
         {
@@ -266,17 +266,17 @@
           "name": "The Anup Engineering",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 1721.3,
-          "change_pct": 0.38,
+          "latest_close": 1720.0,
+          "change_pct": 0.3,
           "weight_pct": 6.25,
           "returns": {
-            "1d": 0.38,
-            "1w": 0.58,
-            "1m": -0.21,
-            "3m": 3.42,
-            "6m": -11.66,
-            "1y": -21.91,
-            "3y": 29.44
+            "1d": 0.3,
+            "1w": 0.5,
+            "1m": -0.29,
+            "3m": 3.35,
+            "6m": -11.72,
+            "1y": -21.97,
+            "3y": 29.34
           }
         },
         {
@@ -284,17 +284,17 @@
           "name": "Texmaco Rail & Engineering",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 119.3,
-          "change_pct": -1.19,
+          "latest_close": 118.82,
+          "change_pct": -1.59,
           "weight_pct": 6.25,
           "returns": {
-            "1d": -1.19,
-            "1w": 0.22,
-            "1m": 7.33,
-            "3m": 1.26,
-            "6m": 12.76,
-            "1y": -4.64,
-            "3y": -31.27
+            "1d": -1.59,
+            "1w": -0.18,
+            "1m": 6.9,
+            "3m": 0.86,
+            "6m": 12.31,
+            "1y": -5.03,
+            "3y": -31.55
           }
         },
         {
@@ -302,17 +302,17 @@
           "name": "GE Vernova T&D India",
           "exchange": "NSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 4089.5,
-          "change_pct": -1.6,
+          "latest_close": 4108.0,
+          "change_pct": -1.15,
           "weight_pct": 6.25,
           "returns": {
-            "1d": -1.6,
-            "1w": -1.34,
-            "1m": -7.48,
-            "3m": -10.08,
-            "6m": -14.69,
-            "1y": 34.37,
-            "3y": 758.02
+            "1d": -1.15,
+            "1w": -0.89,
+            "1m": -7.06,
+            "3m": -9.68,
+            "6m": -14.3,
+            "1y": 34.98,
+            "3y": 761.9
           }
         }
       ]
@@ -323,13 +323,13 @@
       "index_id": "sector_auto_ancillaries",
       "constituents_count": 15,
       "returns": {
-        "1d": 0.68,
-        "1w": 2.15,
-        "1m": 2.38,
-        "3m": -0.98,
-        "6m": 13.65,
-        "1y": 27.17,
-        "3y": 137.36
+        "1d": 0.69,
+        "1w": 2.16,
+        "1m": 2.4,
+        "3m": -0.96,
+        "6m": 13.66,
+        "1y": 27.18,
+        "3y": 137.39
       },
       "stocks": [
         {
@@ -337,17 +337,17 @@
           "name": "SML Mahindra",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 4337.4,
-          "change_pct": -1.31,
+          "latest_close": 4346.2,
+          "change_pct": -1.11,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -1.31,
-            "1w": -3.59,
-            "1m": -8.61,
-            "3m": -34.11,
-            "6m": 8.6,
-            "1y": 15.82,
-            "3y": 221.46
+            "1d": -1.11,
+            "1w": -3.39,
+            "1m": -8.43,
+            "3m": -33.98,
+            "6m": 8.83,
+            "1y": 16.06,
+            "3y": 222.11
           }
         },
         {
@@ -355,17 +355,17 @@
           "name": "Subros",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 637.5,
-          "change_pct": -1.29,
+          "latest_close": 635.35,
+          "change_pct": -1.63,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -1.29,
-            "1w": 0.96,
-            "1m": 3.8,
-            "3m": -9.41,
-            "6m": -13.92,
-            "1y": -26.07,
-            "3y": 24.93
+            "1d": -1.63,
+            "1w": 0.62,
+            "1m": 3.45,
+            "3m": -9.72,
+            "6m": -14.21,
+            "1y": -26.32,
+            "3y": 24.51
           }
         },
         {
@@ -373,17 +373,17 @@
           "name": "Fiem Industries",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 2103.1,
-          "change_pct": -0.19,
+          "latest_close": 2098.5,
+          "change_pct": -0.41,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -0.19,
-            "1w": 3.99,
-            "1m": -1.42,
-            "3m": 4.66,
-            "6m": -10.36,
-            "1y": -6.88,
-            "3y": 112.12
+            "1d": -0.41,
+            "1w": 3.76,
+            "1m": -1.63,
+            "3m": 4.43,
+            "6m": -10.56,
+            "1y": -7.08,
+            "3y": 111.66
           }
         },
         {
@@ -391,17 +391,17 @@
           "name": "SJS Enterprises",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 2128.1,
-          "change_pct": -0.3,
+          "latest_close": 2128.0,
+          "change_pct": -0.31,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -0.3,
+            "1d": -0.31,
             "1w": 2.0,
             "1m": 2.87,
             "3m": -9.6,
             "6m": -3.28,
             "1y": 27.84,
-            "3y": 232.35
+            "3y": 232.34
           }
         },
         {
@@ -409,17 +409,17 @@
           "name": "NRB Bearings",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 517.7,
-          "change_pct": 2.96,
+          "latest_close": 518.0,
+          "change_pct": 3.02,
           "weight_pct": 6.67,
           "returns": {
-            "1d": 2.96,
-            "1w": 5.51,
-            "1m": 21.51,
-            "3m": 1.18,
-            "6m": 21.08,
-            "1y": 86.24,
-            "3y": 83.41
+            "1d": 3.02,
+            "1w": 5.57,
+            "1m": 21.58,
+            "3m": 1.24,
+            "6m": 21.15,
+            "1y": 86.34,
+            "3y": 83.52
           }
         },
         {
@@ -427,17 +427,17 @@
           "name": "Talbros Automotive Components",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 423.0,
-          "change_pct": 0.77,
+          "latest_close": 427.0,
+          "change_pct": 1.73,
           "weight_pct": 6.67,
           "returns": {
-            "1d": 0.77,
-            "1w": 2.68,
-            "1m": 3.89,
-            "3m": -0.1,
-            "6m": 16.19,
-            "1y": 50.98,
-            "3y": 39.62
+            "1d": 1.73,
+            "1w": 3.65,
+            "1m": 4.88,
+            "3m": 0.84,
+            "6m": 17.29,
+            "1y": 52.41,
+            "3y": 40.94
           }
         },
         {
@@ -445,17 +445,17 @@
           "name": "Gabriel India",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 1471.9,
-          "change_pct": 0.75,
+          "latest_close": 1479.8,
+          "change_pct": 1.29,
           "weight_pct": 6.67,
           "returns": {
-            "1d": 0.75,
-            "1w": 1.97,
-            "1m": -5.2,
-            "3m": 9.49,
-            "6m": 28.87,
-            "1y": 52.68,
-            "3y": 264.15
+            "1d": 1.29,
+            "1w": 2.51,
+            "1m": -4.7,
+            "3m": 10.08,
+            "6m": 29.56,
+            "1y": 53.5,
+            "3y": 266.11
           }
         },
         {
@@ -463,17 +463,17 @@
           "name": "Pricol",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 632.05,
-          "change_pct": -0.04,
+          "latest_close": 634.0,
+          "change_pct": 0.27,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -0.04,
-            "1w": 1.13,
-            "1m": -15.48,
-            "3m": -16.99,
-            "6m": 8.73,
-            "1y": 4.22,
-            "3y": 82.92
+            "1d": 0.27,
+            "1w": 1.44,
+            "1m": -15.22,
+            "3m": -16.73,
+            "6m": 9.07,
+            "1y": 4.54,
+            "3y": 83.49
           }
         },
         {
@@ -481,17 +481,17 @@
           "name": "Sharda Motor Industries",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 1166.2,
-          "change_pct": 1.32,
+          "latest_close": 1166.9,
+          "change_pct": 1.38,
           "weight_pct": 6.67,
           "returns": {
-            "1d": 1.32,
-            "1w": 5.51,
-            "1m": 20.88,
-            "3m": 26.23,
-            "6m": 48.17,
-            "1y": 25.38,
-            "3y": -0.15
+            "1d": 1.38,
+            "1w": 5.57,
+            "1m": 20.95,
+            "3m": 26.31,
+            "6m": 48.25,
+            "1y": 25.45,
+            "3y": -0.09
           }
         },
         {
@@ -499,17 +499,17 @@
           "name": "Minda Corporation",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 780.2,
-          "change_pct": 7.79,
+          "latest_close": 777.1,
+          "change_pct": 7.36,
           "weight_pct": 6.67,
           "returns": {
-            "1d": 7.79,
-            "1w": 11.56,
-            "1m": 5.98,
-            "3m": 10.6,
-            "6m": 17.89,
-            "1y": 33.66,
-            "3y": 105.21
+            "1d": 7.36,
+            "1w": 11.12,
+            "1m": 5.56,
+            "3m": 10.16,
+            "6m": 17.42,
+            "1y": 33.13,
+            "3y": 104.4
           }
         },
         {
@@ -517,17 +517,17 @@
           "name": "Olectra Greentech",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 992.1,
-          "change_pct": -1.72,
+          "latest_close": 993.0,
+          "change_pct": -1.63,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -1.72,
-            "1w": -3.94,
-            "1m": -3.23,
-            "3m": -17.93,
-            "6m": -22.15,
-            "1y": -18.2,
-            "3y": -22.47
+            "1d": -1.63,
+            "1w": -3.85,
+            "1m": -3.15,
+            "3m": -17.86,
+            "6m": -22.08,
+            "1y": -18.13,
+            "3y": -22.4
           }
         },
         {
@@ -535,17 +535,17 @@
           "name": "Remsons Industries",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 84.0,
-          "change_pct": -1.0,
+          "latest_close": 83.3,
+          "change_pct": -1.83,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -1.0,
-            "1w": -2.11,
-            "1m": -6.06,
-            "3m": -12.7,
-            "6m": -7.38,
-            "1y": -28.72,
-            "3y": -37.37
+            "1d": -1.83,
+            "1w": -2.93,
+            "1m": -6.84,
+            "3m": -13.43,
+            "6m": -8.15,
+            "1y": -29.31,
+            "3y": -37.9
           }
         },
         {
@@ -553,17 +553,17 @@
           "name": "Belrise Industries",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 235.82,
-          "change_pct": 0.54,
+          "latest_close": 235.99,
+          "change_pct": 0.61,
           "weight_pct": 6.67,
           "returns": {
-            "1d": 0.54,
-            "1w": -1.57,
-            "1m": 9.58,
-            "3m": 3.68,
-            "6m": -0.79,
-            "1y": 47.84,
-            "3y": 143.59
+            "1d": 0.61,
+            "1w": -1.5,
+            "1m": 9.66,
+            "3m": 3.75,
+            "6m": -0.72,
+            "1y": 47.95,
+            "3y": 143.77
           }
         },
         {
@@ -571,17 +571,17 @@
           "name": "ASK Automotive",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 633.15,
-          "change_pct": 0.63,
+          "latest_close": 632.05,
+          "change_pct": 0.45,
           "weight_pct": 6.67,
           "returns": {
-            "1d": 0.63,
-            "1w": 2.37,
-            "1m": -1.49,
-            "3m": 1.38,
-            "6m": 40.59,
-            "1y": 36.47,
-            "3y": 122.47
+            "1d": 0.45,
+            "1w": 2.19,
+            "1m": -1.66,
+            "3m": 1.2,
+            "6m": 40.35,
+            "1y": 36.23,
+            "3y": 122.08
           }
         },
         {
@@ -589,17 +589,17 @@
           "name": "Lumax Auto Technologies",
           "exchange": "NSE",
           "sector": "Auto & Ancillaries",
-          "latest_close": 2429.8,
-          "change_pct": 1.26,
+          "latest_close": 2427.0,
+          "change_pct": 1.14,
           "weight_pct": 6.67,
           "returns": {
-            "1d": 1.26,
-            "1w": 5.69,
-            "1m": 6.61,
-            "3m": 21.87,
-            "6m": 45.11,
-            "1y": 64.56,
-            "3y": 544.39
+            "1d": 1.14,
+            "1w": 5.57,
+            "1m": 6.48,
+            "3m": 21.73,
+            "6m": 44.94,
+            "1y": 64.38,
+            "3y": 543.65
           }
         }
       ]
@@ -610,13 +610,13 @@
       "index_id": "sector_consumer_goods_retail",
       "constituents_count": 15,
       "returns": {
-        "1d": -0.67,
-        "1w": -1.47,
-        "1m": -3.67,
-        "3m": -7.28,
-        "6m": -4.66,
-        "1y": 3.83,
-        "3y": 26.41
+        "1d": -0.73,
+        "1w": -1.53,
+        "1m": -3.73,
+        "3m": -7.34,
+        "6m": -4.72,
+        "1y": 3.77,
+        "3y": 26.33
       },
       "stocks": [
         {
@@ -624,17 +624,17 @@
           "name": "Safari Industries (India)",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 1587.6,
-          "change_pct": -0.04,
+          "latest_close": 1602.6,
+          "change_pct": 0.9,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -0.04,
-            "1w": 6.05,
-            "1m": 18.1,
-            "3m": 2.93,
-            "6m": -2.69,
-            "1y": -30.64,
-            "3y": -25.4
+            "1d": 0.9,
+            "1w": 7.05,
+            "1m": 19.21,
+            "3m": 3.91,
+            "6m": -1.77,
+            "1y": -29.99,
+            "3y": -24.69
           }
         },
         {
@@ -642,17 +642,17 @@
           "name": "FSN E-Commerce Ventures",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 368.1,
-          "change_pct": -2.23,
+          "latest_close": 368.55,
+          "change_pct": -2.11,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -2.23,
-            "1w": 1.4,
-            "1m": 0.79,
-            "3m": 6.85,
-            "6m": 34.93,
-            "1y": 46.59,
-            "3y": 108.14
+            "1d": -2.11,
+            "1w": 1.53,
+            "1m": 0.92,
+            "3m": 6.98,
+            "6m": 35.1,
+            "1y": 46.77,
+            "3y": 108.4
           }
         },
         {
@@ -660,17 +660,17 @@
           "name": "Finolex Industries",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 139.97,
-          "change_pct": -0.54,
+          "latest_close": 140.0,
+          "change_pct": -0.52,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -0.54,
-            "1w": -2.39,
-            "1m": -5.93,
-            "3m": -8.78,
-            "6m": -17.65,
-            "1y": -13.97,
-            "3y": -30.88
+            "1d": -0.52,
+            "1w": -2.36,
+            "1m": -5.91,
+            "3m": -8.77,
+            "6m": -17.63,
+            "1y": -13.95,
+            "3y": -30.86
           }
         },
         {
@@ -678,17 +678,17 @@
           "name": "Triveni Engineering & Industries",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 263.07,
-          "change_pct": -1.4,
+          "latest_close": 262.95,
+          "change_pct": -1.45,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -1.4,
-            "1w": -2.82,
-            "1m": 4.56,
-            "3m": 3.0,
-            "6m": -33.67,
-            "1y": -25.86,
-            "3y": -19.98
+            "1d": -1.45,
+            "1w": -2.86,
+            "1m": 4.51,
+            "3m": 2.96,
+            "6m": -33.7,
+            "1y": -25.9,
+            "3y": -20.02
           }
         },
         {
@@ -696,17 +696,17 @@
           "name": "Honasa Consumer",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 528.95,
-          "change_pct": 0.49,
+          "latest_close": 526.6,
+          "change_pct": 0.05,
           "weight_pct": 6.67,
           "returns": {
-            "1d": 0.49,
-            "1w": -2.48,
-            "1m": 5.38,
-            "3m": 12.27,
-            "6m": 30.72,
-            "1y": 103.58,
-            "3y": 30.92
+            "1d": 0.05,
+            "1w": -2.91,
+            "1m": 4.91,
+            "3m": 11.77,
+            "6m": 30.14,
+            "1y": 102.67,
+            "3y": 30.34
           }
         },
         {
@@ -714,17 +714,17 @@
           "name": "BCL Industries",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 27.17,
-          "change_pct": -1.06,
+          "latest_close": 27.14,
+          "change_pct": -1.17,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -1.06,
-            "1w": -2.34,
-            "1m": -7.93,
-            "3m": -19.66,
-            "6m": -28.37,
-            "1y": -15.07,
-            "3y": -58.61
+            "1d": -1.17,
+            "1w": -2.44,
+            "1m": -8.03,
+            "3m": -19.75,
+            "6m": -28.45,
+            "1y": -15.16,
+            "3y": -58.65
           }
         },
         {
@@ -732,17 +732,17 @@
           "name": "Manorama Industries",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 1769.4,
-          "change_pct": -2.25,
+          "latest_close": 1784.0,
+          "change_pct": -1.44,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -2.25,
-            "1w": -3.36,
-            "1m": -10.82,
-            "3m": -13.93,
-            "6m": 15.56,
-            "1y": 30.5,
-            "3y": 365.63
+            "1d": -1.44,
+            "1w": -2.57,
+            "1m": -10.09,
+            "3m": -13.22,
+            "6m": 16.52,
+            "1y": 31.58,
+            "3y": 369.47
           }
         },
         {
@@ -750,17 +750,17 @@
           "name": "Avanti Feeds",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 798.0,
-          "change_pct": 11.0,
+          "latest_close": 793.9,
+          "change_pct": 10.42,
           "weight_pct": 6.67,
           "returns": {
-            "1d": 11.0,
-            "1w": 10.79,
-            "1m": 6.88,
-            "3m": -0.08,
-            "6m": -22.38,
-            "1y": -0.01,
-            "3y": 107.25
+            "1d": 10.42,
+            "1w": 10.22,
+            "1m": 6.34,
+            "3m": -0.59,
+            "6m": -22.78,
+            "1y": -0.52,
+            "3y": 106.18
           }
         },
         {
@@ -768,17 +768,17 @@
           "name": "Sula Vineyards",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 132.52,
-          "change_pct": -1.39,
+          "latest_close": 132.59,
+          "change_pct": -1.34,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -1.39,
-            "1w": -4.14,
-            "1m": -6.17,
-            "3m": -2.83,
-            "6m": -15.06,
-            "1y": -37.77,
-            "3y": -70.92
+            "1d": -1.34,
+            "1w": -4.09,
+            "1m": -6.12,
+            "3m": -2.78,
+            "6m": -15.01,
+            "1y": -37.73,
+            "3y": -70.91
           }
         },
         {
@@ -786,17 +786,17 @@
           "name": "Monte Carlo Fashions",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 477.7,
-          "change_pct": 0.44,
+          "latest_close": 478.9,
+          "change_pct": 0.69,
           "weight_pct": 6.67,
           "returns": {
-            "1d": 0.44,
-            "1w": -0.37,
-            "1m": -4.02,
-            "3m": -10.77,
-            "6m": -10.14,
-            "1y": -30.06,
-            "3y": -25.74
+            "1d": 0.69,
+            "1w": -0.11,
+            "1m": -3.78,
+            "3m": -10.55,
+            "6m": -9.91,
+            "1y": -29.88,
+            "3y": -25.55
           }
         },
         {
@@ -804,17 +804,17 @@
           "name": "EPL",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 218.01,
-          "change_pct": -1.4,
+          "latest_close": 218.25,
+          "change_pct": -1.29,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -1.4,
-            "1w": -3.91,
-            "1m": -8.31,
-            "3m": -8.9,
-            "6m": -3.91,
-            "1y": 0.69,
-            "3y": 11.29
+            "1d": -1.29,
+            "1w": -3.81,
+            "1m": -8.21,
+            "3m": -8.8,
+            "6m": -3.8,
+            "1y": 0.8,
+            "3y": 11.41
           }
         },
         {
@@ -822,17 +822,17 @@
           "name": "Piccadily Agro Industries",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 448.85,
-          "change_pct": -4.1,
+          "latest_close": 446.0,
+          "change_pct": -4.71,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -4.1,
-            "1w": -7.89,
-            "1m": -18.73,
-            "3m": -25.33,
-            "6m": -21.59,
-            "1y": -19.24,
-            "3y": -25.5
+            "1d": -4.71,
+            "1w": -8.48,
+            "1m": -19.25,
+            "3m": -25.81,
+            "6m": -22.09,
+            "1y": -19.75,
+            "3y": -25.98
           }
         },
         {
@@ -840,17 +840,17 @@
           "name": "Bajaj Consumer Care",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 362.55,
-          "change_pct": -1.21,
+          "latest_close": 363.5,
+          "change_pct": -0.95,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -1.21,
-            "1w": -1.23,
-            "1m": -16.04,
-            "3m": -30.35,
-            "6m": -38.8,
-            "1y": 42.71,
-            "3y": 66.7
+            "1d": -0.95,
+            "1w": -0.97,
+            "1m": -15.82,
+            "3m": -30.16,
+            "6m": -38.64,
+            "1y": 43.08,
+            "3y": 67.13
           }
         },
         {
@@ -858,17 +858,17 @@
           "name": "RBZ Jewellers",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 158.35,
-          "change_pct": -6.02,
+          "latest_close": 156.21,
+          "change_pct": -7.29,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -6.02,
-            "1w": -2.71,
-            "1m": -14.55,
-            "3m": -9.09,
-            "6m": 13.9,
-            "1y": 12.33,
-            "3y": 50.81
+            "1d": -7.29,
+            "1w": -4.02,
+            "1m": -15.71,
+            "3m": -10.32,
+            "6m": 12.36,
+            "1y": 10.81,
+            "3y": 48.77
           }
         },
         {
@@ -876,17 +876,17 @@
           "name": "Mrs. Bectors Food Specialities",
           "exchange": "NSE",
           "sector": "Consumer Goods & Retail",
-          "latest_close": 217.93,
-          "change_pct": -0.29,
+          "latest_close": 217.0,
+          "change_pct": -0.71,
           "weight_pct": 6.67,
           "returns": {
-            "1d": -0.29,
-            "1w": -7.16,
-            "1m": 2.95,
-            "3m": -10.13,
-            "6m": 18.8,
-            "1y": -19.19,
-            "3y": -3.24
+            "1d": -0.71,
+            "1w": -7.56,
+            "1m": 2.51,
+            "3m": -10.52,
+            "6m": 18.29,
+            "1y": -19.54,
+            "3y": -3.65
           }
         }
       ]
@@ -897,13 +897,13 @@
       "index_id": "sector_financial_services",
       "constituents_count": 13,
       "returns": {
-        "1d": -0.76,
-        "1w": -3.27,
-        "1m": -6.16,
-        "3m": -6.89,
-        "6m": -6.11,
-        "1y": -3.2,
-        "3y": 50.09
+        "1d": -0.71,
+        "1w": -3.23,
+        "1m": -6.12,
+        "3m": -6.84,
+        "6m": -6.06,
+        "1y": -3.15,
+        "3y": 50.16
       },
       "stocks": [
         {
@@ -911,17 +911,17 @@
           "name": "Paisalo Digital",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 74.23,
-          "change_pct": 0.83,
+          "latest_close": 74.15,
+          "change_pct": 0.72,
           "weight_pct": 7.69,
           "returns": {
-            "1d": 0.83,
-            "1w": 2.2,
-            "1m": -3.87,
-            "3m": -11.87,
-            "6m": 27.78,
-            "1y": 96.58,
-            "3y": 52.55
+            "1d": 0.72,
+            "1w": 2.09,
+            "1m": -3.98,
+            "3m": -11.97,
+            "6m": 27.65,
+            "1y": 96.37,
+            "3y": 52.38
           }
         },
         {
@@ -929,17 +929,17 @@
           "name": "Aptus Value Housing Finance",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 166.68,
-          "change_pct": -1.87,
+          "latest_close": 166.5,
+          "change_pct": -1.97,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -1.87,
-            "1w": -5.25,
-            "1m": -4.74,
-            "3m": -32.32,
-            "6m": -38.18,
-            "1y": -41.79,
-            "3y": -45.63
+            "1d": -1.97,
+            "1w": -5.35,
+            "1m": -4.85,
+            "3m": -32.39,
+            "6m": -38.24,
+            "1y": -41.85,
+            "3y": -45.69
           }
         },
         {
@@ -947,17 +947,17 @@
           "name": "Bank of Baroda",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 293.0,
-          "change_pct": -2.58,
+          "latest_close": 293.15,
+          "change_pct": -2.53,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -2.58,
-            "1w": 0.22,
-            "1m": 7.0,
-            "3m": 23.04,
-            "6m": 6.14,
-            "1y": 6.34,
-            "3y": 43.14
+            "1d": -2.53,
+            "1w": 0.27,
+            "1m": 7.05,
+            "3m": 23.11,
+            "6m": 6.19,
+            "1y": 6.39,
+            "3y": 43.22
           }
         },
         {
@@ -965,17 +965,17 @@
           "name": "Repco Home Finance",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 344.65,
-          "change_pct": 1.14,
+          "latest_close": 346.0,
+          "change_pct": 1.54,
           "weight_pct": 7.69,
           "returns": {
-            "1d": 1.14,
-            "1w": -2.6,
-            "1m": -9.43,
-            "3m": -2.1,
-            "6m": -10.1,
-            "1y": -11.88,
-            "3y": -10.59
+            "1d": 1.54,
+            "1w": -2.22,
+            "1m": -9.08,
+            "3m": -1.72,
+            "6m": -9.75,
+            "1y": -11.54,
+            "3y": -10.24
           }
         },
         {
@@ -983,17 +983,17 @@
           "name": "Choice International",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 768.65,
-          "change_pct": -0.1,
+          "latest_close": 766.3,
+          "change_pct": -0.4,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -0.1,
-            "1w": -0.26,
-            "1m": 5.68,
-            "3m": 1.16,
-            "6m": 9.46,
-            "1y": 2.8,
-            "3y": 246.86
+            "1d": -0.4,
+            "1w": -0.56,
+            "1m": 5.36,
+            "3m": 0.86,
+            "6m": 9.12,
+            "1y": 2.49,
+            "3y": 245.8
           }
         },
         {
@@ -1001,17 +1001,17 @@
           "name": "Karur Vysya Bank",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 315.7,
-          "change_pct": -3.09,
+          "latest_close": 316.35,
+          "change_pct": -2.89,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -3.09,
-            "1w": -9.28,
-            "1m": -17.26,
-            "3m": -5.42,
-            "6m": 9.97,
-            "1y": 29.67,
-            "3y": 129.22
+            "1d": -2.89,
+            "1w": -9.09,
+            "1m": -17.09,
+            "3m": -5.23,
+            "6m": 10.2,
+            "1y": 29.93,
+            "3y": 129.69
           }
         },
         {
@@ -1019,17 +1019,17 @@
           "name": "Bajaj Housing Finance",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 77.26,
-          "change_pct": 0.34,
+          "latest_close": 77.5,
+          "change_pct": 0.65,
           "weight_pct": 7.69,
           "returns": {
-            "1d": 0.34,
-            "1w": -2.61,
-            "1m": -5.16,
-            "3m": -8.14,
-            "6m": -10.77,
-            "1y": -19.21,
-            "3y": -53.18
+            "1d": 0.65,
+            "1w": -2.31,
+            "1m": -4.86,
+            "3m": -7.86,
+            "6m": -10.5,
+            "1y": -18.96,
+            "3y": -53.03
           }
         },
         {
@@ -1037,17 +1037,17 @@
           "name": "Anand Rathi Share & Stock Brokers",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 467.7,
-          "change_pct": -1.18,
+          "latest_close": 468.0,
+          "change_pct": -1.12,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -1.18,
-            "1w": -5.07,
-            "1m": -7.92,
-            "3m": -4.6,
-            "6m": -14.28,
-            "1y": -21.41,
-            "3y": 5.91
+            "1d": -1.12,
+            "1w": -5.01,
+            "1m": -7.86,
+            "3m": -4.54,
+            "6m": -14.23,
+            "1y": -21.36,
+            "3y": 5.97
           }
         },
         {
@@ -1055,17 +1055,17 @@
           "name": "Aadhar Housing Finance",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 415.0,
-          "change_pct": -1.04,
+          "latest_close": 415.9,
+          "change_pct": -0.82,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -1.04,
-            "1w": -0.63,
-            "1m": -4.05,
-            "3m": -9.15,
-            "6m": -15.12,
-            "1y": -15.12,
-            "3y": 25.97
+            "1d": -0.82,
+            "1w": -0.42,
+            "1m": -3.84,
+            "3m": -8.95,
+            "6m": -14.94,
+            "1y": -14.93,
+            "3y": 26.24
           }
         },
         {
@@ -1073,17 +1073,17 @@
           "name": "Home First Finance Company",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 916.5,
-          "change_pct": -1.37,
+          "latest_close": 919.15,
+          "change_pct": -1.09,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -1.37,
-            "1w": -3.47,
-            "1m": -17.4,
-            "3m": -22.63,
-            "6m": -17.84,
-            "1y": -21.61,
-            "3y": -10.55
+            "1d": -1.09,
+            "1w": -3.19,
+            "1m": -17.16,
+            "3m": -22.4,
+            "6m": -17.6,
+            "1y": -21.38,
+            "3y": -10.29
           }
         },
         {
@@ -1091,17 +1091,17 @@
           "name": "City Union Bank",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 206.28,
-          "change_pct": 0.53,
+          "latest_close": 206.67,
+          "change_pct": 0.72,
           "weight_pct": 7.69,
           "returns": {
-            "1d": 0.53,
-            "1w": -5.81,
-            "1m": -11.24,
-            "3m": -9.26,
-            "6m": 4.45,
-            "1y": 1.56,
-            "3y": 76.22
+            "1d": 0.72,
+            "1w": -5.63,
+            "1m": -11.07,
+            "3m": -9.08,
+            "6m": 4.64,
+            "1y": 1.75,
+            "3y": 76.55
           }
         },
         {
@@ -1109,17 +1109,17 @@
           "name": "Authum Investment & Infrastructure",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 528.2,
-          "change_pct": -1.23,
+          "latest_close": 524.45,
+          "change_pct": -1.94,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -1.23,
-            "1w": -6.36,
-            "1m": -8.42,
-            "3m": -2.97,
-            "6m": -5.46,
-            "1y": 1.16,
-            "3y": 185.39
+            "1d": -1.94,
+            "1w": -7.03,
+            "1m": -9.07,
+            "3m": -3.66,
+            "6m": -6.13,
+            "1y": 0.44,
+            "3y": 183.36
           }
         },
         {
@@ -1127,17 +1127,17 @@
           "name": "CMS Info Systems",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 207.17,
-          "change_pct": -0.31,
+          "latest_close": 207.5,
+          "change_pct": -0.15,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -0.31,
-            "1w": -3.66,
-            "1m": -3.43,
-            "3m": -7.67,
-            "6m": -29.72,
-            "1y": -39.71,
-            "3y": -44.23
+            "1d": -0.15,
+            "1w": -3.51,
+            "1m": -3.28,
+            "3m": -7.52,
+            "6m": -29.61,
+            "1y": -39.61,
+            "3y": -44.14
           }
         }
       ]
@@ -1148,13 +1148,13 @@
       "index_id": "sector_pharmaceuticals_healthcare",
       "constituents_count": 13,
       "returns": {
-        "1d": 0.51,
-        "1w": 1.61,
-        "1m": -0.07,
-        "3m": 1.03,
-        "6m": 21.44,
-        "1y": 56.22,
-        "3y": 144.69
+        "1d": 0.56,
+        "1w": 1.66,
+        "1m": -0.01,
+        "3m": 1.08,
+        "6m": 21.5,
+        "1y": 56.3,
+        "3y": 144.82
       },
       "stocks": [
         {
@@ -1162,17 +1162,17 @@
           "name": "Yatharth Hospital & Trauma Care Services",
           "exchange": "NSE",
           "sector": "Pharmaceuticals & Healthcare",
-          "latest_close": 1094.8,
-          "change_pct": -0.31,
+          "latest_close": 1090.3,
+          "change_pct": -0.72,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -0.31,
-            "1w": -0.25,
-            "1m": 3.2,
-            "3m": 13.3,
-            "6m": 32.08,
-            "1y": 56.38,
-            "3y": 180.92
+            "1d": -0.72,
+            "1w": -0.66,
+            "1m": 2.78,
+            "3m": 12.83,
+            "6m": 31.53,
+            "1y": 55.74,
+            "3y": 179.76
           }
         },
         {
@@ -1180,17 +1180,17 @@
           "name": "Windlas Biotech",
           "exchange": "NSE",
           "sector": "Pharmaceuticals & Healthcare",
-          "latest_close": 929.15,
-          "change_pct": 0.6,
+          "latest_close": 925.0,
+          "change_pct": 0.15,
           "weight_pct": 7.69,
           "returns": {
-            "1d": 0.6,
-            "1w": -3.35,
-            "1m": -7.22,
-            "3m": -17.72,
-            "6m": 14.28,
-            "1y": 19.71,
-            "3y": 135.0
+            "1d": 0.15,
+            "1w": -3.78,
+            "1m": -7.63,
+            "3m": -18.09,
+            "6m": 13.77,
+            "1y": 19.18,
+            "3y": 133.95
           }
         },
         {
@@ -1198,17 +1198,17 @@
           "name": "Poly Medicure",
           "exchange": "NSE",
           "sector": "Pharmaceuticals & Healthcare",
-          "latest_close": 1611.0,
-          "change_pct": 4.01,
+          "latest_close": 1600.0,
+          "change_pct": 3.3,
           "weight_pct": 7.69,
           "returns": {
-            "1d": 4.01,
-            "1w": -1.78,
-            "1m": -4.18,
-            "3m": -7.33,
-            "6m": 6.84,
-            "1y": -14.58,
-            "3y": 3.92
+            "1d": 3.3,
+            "1w": -2.45,
+            "1m": -4.83,
+            "3m": -7.97,
+            "6m": 6.11,
+            "1y": -15.16,
+            "3y": 3.21
           }
         },
         {
@@ -1234,17 +1234,17 @@
           "name": "Narayana Hrudayalaya",
           "exchange": "NSE",
           "sector": "Pharmaceuticals & Healthcare",
-          "latest_close": 2082.8,
-          "change_pct": -0.98,
+          "latest_close": 2097.0,
+          "change_pct": -0.3,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -0.98,
-            "1w": 2.61,
-            "1m": 11.95,
-            "3m": 11.43,
-            "6m": 11.48,
-            "1y": 11.61,
-            "3y": 75.96
+            "1d": -0.3,
+            "1w": 3.31,
+            "1m": 12.72,
+            "3m": 12.19,
+            "6m": 12.24,
+            "1y": 12.38,
+            "3y": 77.16
           }
         },
         {
@@ -1252,17 +1252,17 @@
           "name": "Marksans Pharma",
           "exchange": "NSE",
           "sector": "Pharmaceuticals & Healthcare",
-          "latest_close": 288.65,
-          "change_pct": -0.21,
+          "latest_close": 286.5,
+          "change_pct": -0.95,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -0.21,
-            "1w": 3.11,
-            "1m": -9.37,
-            "3m": -12.37,
-            "6m": 15.89,
-            "1y": 49.3,
-            "3y": 79.5
+            "1d": -0.95,
+            "1w": 2.34,
+            "1m": -10.05,
+            "3m": -13.02,
+            "6m": 15.03,
+            "1y": 48.19,
+            "3y": 78.16
           }
         },
         {
@@ -1270,17 +1270,17 @@
           "name": "NGL Fine-Chem",
           "exchange": "NSE",
           "sector": "Pharmaceuticals & Healthcare",
-          "latest_close": 2977.5,
-          "change_pct": -0.67,
+          "latest_close": 2994.0,
+          "change_pct": -0.12,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -0.67,
-            "1w": 6.45,
-            "1m": -2.1,
-            "3m": 12.05,
-            "6m": -4.18,
-            "1y": 124.56,
-            "3y": 45.68
+            "1d": -0.12,
+            "1w": 7.04,
+            "1m": -1.56,
+            "3m": 12.67,
+            "6m": -3.65,
+            "1y": 125.81,
+            "3y": 46.49
           }
         },
         {
@@ -1288,17 +1288,17 @@
           "name": "Neuland Laboratories",
           "exchange": "NSE",
           "sector": "Pharmaceuticals & Healthcare",
-          "latest_close": 23175.0,
-          "change_pct": 5.41,
+          "latest_close": 23055.0,
+          "change_pct": 4.87,
           "weight_pct": 7.69,
           "returns": {
-            "1d": 5.41,
-            "1w": 4.3,
-            "1m": 9.95,
-            "3m": -1.53,
-            "6m": 36.13,
-            "1y": 44.4,
-            "3y": 351.17
+            "1d": 4.87,
+            "1w": 3.76,
+            "1m": 9.38,
+            "3m": -2.04,
+            "6m": 35.42,
+            "1y": 43.65,
+            "3y": 348.84
           }
         },
         {
@@ -1306,17 +1306,17 @@
           "name": "Bliss GVS Pharma",
           "exchange": "NSE",
           "sector": "Pharmaceuticals & Healthcare",
-          "latest_close": 708.05,
-          "change_pct": -0.18,
+          "latest_close": 715.0,
+          "change_pct": 0.8,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -0.18,
-            "1w": 9.85,
-            "1m": 5.19,
-            "3m": -1.79,
-            "6m": 61.4,
-            "1y": 392.45,
-            "3y": 465.22
+            "1d": 0.8,
+            "1w": 10.93,
+            "1m": 6.22,
+            "3m": -0.83,
+            "6m": 62.99,
+            "1y": 397.29,
+            "3y": 470.77
           }
         },
         {
@@ -1324,17 +1324,17 @@
           "name": "Gujarat Themis Biosyn",
           "exchange": "NSE",
           "sector": "Pharmaceuticals & Healthcare",
-          "latest_close": 342.7,
-          "change_pct": -2.11,
+          "latest_close": 346.9,
+          "change_pct": -0.91,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -2.11,
-            "1w": -2.13,
-            "1m": -11.82,
-            "3m": -18.78,
-            "6m": -10.86,
-            "1y": -11.99,
-            "3y": 41.23
+            "1d": -0.91,
+            "1w": -0.93,
+            "1m": -10.74,
+            "3m": -17.79,
+            "6m": -9.77,
+            "1y": -10.91,
+            "3y": 42.96
           }
         },
         {
@@ -1342,17 +1342,17 @@
           "name": "Aurobindo Pharma",
           "exchange": "NSE",
           "sector": "Pharmaceuticals & Healthcare",
-          "latest_close": 1894.0,
-          "change_pct": -0.38,
+          "latest_close": 1900.0,
+          "change_pct": -0.06,
           "weight_pct": 7.69,
           "returns": {
-            "1d": -0.38,
-            "1w": -1.1,
-            "1m": 3.88,
-            "3m": 13.18,
-            "6m": 35.0,
-            "1y": 59.08,
-            "3y": 86.19
+            "1d": -0.06,
+            "1w": -0.78,
+            "1m": 4.21,
+            "3m": 13.54,
+            "6m": 35.43,
+            "1y": 59.58,
+            "3y": 86.78
           }
         },
         {
@@ -1360,17 +1360,17 @@
           "name": "Aarti Drugs",
           "exchange": "NSE",
           "sector": "Pharmaceuticals & Healthcare",
-          "latest_close": 551.6,
-          "change_pct": 0.63,
+          "latest_close": 548.95,
+          "change_pct": 0.15,
           "weight_pct": 7.69,
           "returns": {
-            "1d": 0.63,
-            "1w": 7.74,
-            "1m": 8.72,
-            "3m": 28.73,
-            "6m": 46.94,
-            "1y": 40.5,
-            "3y": 17.79
+            "1d": 0.15,
+            "1w": 7.23,
+            "1m": 8.2,
+            "3m": 28.11,
+            "6m": 46.23,
+            "1y": 39.83,
+            "3y": 17.22
           }
         },
         {
@@ -1378,17 +1378,17 @@
           "name": "Apollo Hospitals Enterprise",
           "exchange": "NSE",
           "sector": "Pharmaceuticals & Healthcare",
-          "latest_close": 9382.0,
-          "change_pct": 0.24,
+          "latest_close": 9414.0,
+          "change_pct": 0.58,
           "weight_pct": 7.69,
           "returns": {
-            "1d": 0.24,
-            "1w": 0.36,
-            "1m": 10.04,
-            "3m": 6.18,
-            "6m": 10.92,
-            "1y": 32.45,
-            "3y": 70.3
+            "1d": 0.58,
+            "1w": 0.71,
+            "1m": 10.42,
+            "3m": 6.54,
+            "6m": 11.29,
+            "1y": 32.9,
+            "3y": 70.88
           }
         }
       ]
@@ -1399,13 +1399,13 @@
       "index_id": "sector_it_tech_services",
       "constituents_count": 11,
       "returns": {
-        "1d": -1.0,
-        "1w": -2.11,
-        "1m": -1.86,
-        "3m": 1.0,
-        "6m": 7.92,
-        "1y": 4.82,
-        "3y": 60.69
+        "1d": -0.97,
+        "1w": -2.08,
+        "1m": -1.83,
+        "3m": 1.02,
+        "6m": 7.94,
+        "1y": 4.85,
+        "3y": 60.73
       },
       "stocks": [
         {
@@ -1413,17 +1413,17 @@
           "name": "Datamatics Global Services",
           "exchange": "NSE",
           "sector": "IT & Tech Services",
-          "latest_close": 700.85,
-          "change_pct": -0.67,
+          "latest_close": 698.0,
+          "change_pct": -1.08,
           "weight_pct": 9.09,
           "returns": {
-            "1d": -0.67,
-            "1w": -1.79,
-            "1m": -3.01,
-            "3m": -7.81,
-            "6m": -11.0,
-            "1y": -14.65,
-            "3y": -5.04
+            "1d": -1.08,
+            "1w": -2.19,
+            "1m": -3.4,
+            "3m": -8.18,
+            "6m": -11.36,
+            "1y": -14.99,
+            "3y": -5.43
           }
         },
         {
@@ -1431,17 +1431,17 @@
           "name": "Newgen Software Technologies",
           "exchange": "NSE",
           "sector": "IT & Tech Services",
-          "latest_close": 410.4,
-          "change_pct": -1.16,
+          "latest_close": 410.5,
+          "change_pct": -1.13,
           "weight_pct": 9.09,
           "returns": {
-            "1d": -1.16,
-            "1w": -4.97,
-            "1m": -6.55,
-            "3m": -18.15,
-            "6m": -11.8,
-            "1y": -51.58,
-            "3y": -42.36
+            "1d": -1.13,
+            "1w": -4.94,
+            "1m": -6.52,
+            "3m": -18.13,
+            "6m": -11.78,
+            "1y": -51.57,
+            "3y": -42.34
           }
         },
         {
@@ -1449,17 +1449,17 @@
           "name": "Firstsource Solutions",
           "exchange": "NSE",
           "sector": "IT & Tech Services",
-          "latest_close": 294.2,
-          "change_pct": -0.39,
+          "latest_close": 293.7,
+          "change_pct": -0.56,
           "weight_pct": 9.09,
           "returns": {
-            "1d": -0.39,
-            "1w": -0.99,
-            "1m": 1.01,
-            "3m": 18.82,
-            "6m": 19.33,
-            "1y": -11.76,
-            "3y": 64.63
+            "1d": -0.56,
+            "1w": -1.16,
+            "1m": 0.84,
+            "3m": 18.62,
+            "6m": 19.12,
+            "1y": -11.91,
+            "3y": 64.35
           }
         },
         {
@@ -1467,17 +1467,17 @@
           "name": "Indegene",
           "exchange": "NSE",
           "sector": "IT & Tech Services",
-          "latest_close": 700.15,
-          "change_pct": 0.5,
+          "latest_close": 701.05,
+          "change_pct": 0.63,
           "weight_pct": 9.09,
           "returns": {
-            "1d": 0.5,
-            "1w": -1.06,
-            "1m": 5.1,
-            "3m": 21.06,
-            "6m": 36.92,
-            "1y": 33.59,
-            "3y": 23.59
+            "1d": 0.63,
+            "1w": -0.93,
+            "1m": 5.23,
+            "3m": 21.22,
+            "6m": 37.1,
+            "1y": 33.76,
+            "3y": 23.75
           }
         },
         {
@@ -1485,17 +1485,17 @@
           "name": "Moschip Technologies",
           "exchange": "NSE",
           "sector": "IT & Tech Services",
-          "latest_close": 160.75,
-          "change_pct": -0.88,
+          "latest_close": 160.84,
+          "change_pct": -0.83,
           "weight_pct": 9.09,
           "returns": {
-            "1d": -0.88,
-            "1w": -3.27,
-            "1m": -5.98,
-            "3m": -23.56,
-            "6m": -24.56,
-            "1y": -22.02,
-            "3y": -19.12
+            "1d": -0.83,
+            "1w": -3.21,
+            "1m": -5.93,
+            "3m": -23.52,
+            "6m": -24.52,
+            "1y": -21.97,
+            "3y": -19.07
           }
         },
         {
@@ -1503,17 +1503,17 @@
           "name": "Tanla Platforms",
           "exchange": "NSE",
           "sector": "IT & Tech Services",
-          "latest_close": 610.15,
-          "change_pct": -5.02,
+          "latest_close": 613.25,
+          "change_pct": -4.54,
           "weight_pct": 9.09,
           "returns": {
-            "1d": -5.02,
-            "1w": -9.61,
-            "1m": -16.75,
-            "3m": 22.52,
-            "6m": 18.08,
-            "1y": 12.25,
-            "3y": -40.58
+            "1d": -4.54,
+            "1w": -9.15,
+            "1m": -16.33,
+            "3m": 23.15,
+            "6m": 18.68,
+            "1y": 12.82,
+            "3y": -40.27
           }
         },
         {
@@ -1521,16 +1521,16 @@
           "name": "RateGain Travel Technologies",
           "exchange": "NSE",
           "sector": "IT & Tech Services",
-          "latest_close": 655.05,
+          "latest_close": 655.0,
           "change_pct": 1.17,
           "weight_pct": 9.09,
           "returns": {
             "1d": 1.17,
-            "1w": 5.77,
-            "1m": -2.94,
-            "3m": -25.41,
+            "1w": 5.76,
+            "1m": -2.95,
+            "3m": -25.42,
             "6m": -20.56,
-            "1y": -1.01,
+            "1y": -1.02,
             "3y": -6.01
           }
         },
@@ -1539,17 +1539,17 @@
           "name": "Coforge",
           "exchange": "NSE",
           "sector": "IT & Tech Services",
-          "latest_close": 2278.2,
-          "change_pct": 0.41,
+          "latest_close": 2281.2,
+          "change_pct": 0.54,
           "weight_pct": 9.09,
           "returns": {
-            "1d": 0.41,
-            "1w": 1.16,
-            "1m": 12.34,
-            "3m": 23.38,
-            "6m": 62.82,
-            "1y": 23.66,
-            "3y": 81.66
+            "1d": 0.54,
+            "1w": 1.3,
+            "1m": 12.49,
+            "3m": 23.54,
+            "6m": 63.03,
+            "1y": 23.82,
+            "3y": 81.9
           }
         },
         {
@@ -1557,17 +1557,17 @@
           "name": "Axiscades Technologies",
           "exchange": "NSE",
           "sector": "IT & Tech Services",
-          "latest_close": 1858.0,
-          "change_pct": -1.12,
+          "latest_close": 1854.6,
+          "change_pct": -1.3,
           "weight_pct": 9.09,
           "returns": {
-            "1d": -1.12,
-            "1w": -0.43,
-            "1m": -2.95,
-            "3m": 1.43,
-            "6m": -2.51,
-            "1y": 43.15,
-            "3y": 205.17
+            "1d": -1.3,
+            "1w": -0.61,
+            "1m": -3.12,
+            "3m": 1.24,
+            "6m": -2.69,
+            "1y": 42.89,
+            "3y": 204.61
           }
         },
         {
@@ -1575,17 +1575,17 @@
           "name": "Sagility",
           "exchange": "NSE",
           "sector": "IT & Tech Services",
-          "latest_close": 44.12,
-          "change_pct": -1.23,
+          "latest_close": 44.17,
+          "change_pct": -1.12,
           "weight_pct": 9.09,
           "returns": {
-            "1d": -1.23,
-            "1w": -6.33,
-            "1m": 0.57,
-            "3m": -2.06,
-            "6m": 10.94,
-            "1y": -10.89,
-            "3y": 51.46
+            "1d": -1.12,
+            "1w": -6.22,
+            "1m": 0.68,
+            "3m": -1.95,
+            "6m": 11.06,
+            "1y": -10.79,
+            "3y": 51.63
           }
         },
         {
@@ -1593,17 +1593,17 @@
           "name": "Network People Services Technologies",
           "exchange": "NSE",
           "sector": "IT & Tech Services",
-          "latest_close": 1703.2,
-          "change_pct": -2.57,
+          "latest_close": 1705.0,
+          "change_pct": -2.47,
           "weight_pct": 9.09,
           "returns": {
-            "1d": -2.57,
-            "1w": -1.92,
-            "1m": -3.25,
-            "3m": 1.12,
-            "6m": 3.12,
-            "1y": 17.53,
-            "3y": 130.63
+            "1d": -2.47,
+            "1w": -1.82,
+            "1m": -3.15,
+            "3m": 1.23,
+            "6m": 3.23,
+            "1y": 17.66,
+            "3y": 130.87
           }
         }
       ]
@@ -1614,13 +1614,13 @@
       "index_id": "sector_chemicals_materials",
       "constituents_count": 10,
       "returns": {
-        "1d": -0.96,
-        "1w": -1.08,
-        "1m": -4.93,
-        "3m": -5.78,
-        "6m": 2.74,
-        "1y": 26.96,
-        "3y": 147.85
+        "1d": -0.84,
+        "1w": -0.96,
+        "1m": -4.81,
+        "3m": -5.66,
+        "6m": 2.86,
+        "1y": 27.12,
+        "3y": 148.16
       },
       "stocks": [
         {
@@ -1628,17 +1628,17 @@
           "name": "India Glycols",
           "exchange": "NSE",
           "sector": "Chemicals & Materials",
-          "latest_close": 265.65,
-          "change_pct": -2.64,
+          "latest_close": 265.6,
+          "change_pct": -2.66,
           "weight_pct": 10.0,
           "returns": {
-            "1d": -2.64,
-            "1w": -4.44,
-            "1m": -14.66,
-            "3m": -9.92,
-            "6m": -72.86,
-            "1y": -74.9,
-            "3y": -22.25
+            "1d": -2.66,
+            "1w": -4.46,
+            "1m": -14.68,
+            "3m": -9.94,
+            "6m": -72.87,
+            "1y": -74.91,
+            "3y": -22.26
           }
         },
         {
@@ -1646,17 +1646,17 @@
           "name": "Ashapura Minechem",
           "exchange": "NSE",
           "sector": "Chemicals & Materials",
-          "latest_close": 386.5,
-          "change_pct": -3.78,
+          "latest_close": 387.55,
+          "change_pct": -3.52,
           "weight_pct": 10.0,
           "returns": {
-            "1d": -3.78,
-            "1w": -4.02,
-            "1m": -6.93,
-            "3m": -28.54,
-            "6m": -45.29,
-            "1y": -47.96,
-            "3y": -13.11
+            "1d": -3.52,
+            "1w": -3.76,
+            "1m": -6.68,
+            "3m": -28.35,
+            "6m": -45.14,
+            "1y": -47.82,
+            "3y": -12.87
           }
         },
         {
@@ -1664,17 +1664,17 @@
           "name": "Fineotex Chemical",
           "exchange": "NSE",
           "sector": "Chemicals & Materials",
-          "latest_close": 46.45,
-          "change_pct": 2.0,
+          "latest_close": 46.1,
+          "change_pct": 1.23,
           "weight_pct": 10.0,
           "returns": {
-            "1d": 2.0,
-            "1w": 2.49,
-            "1m": -12.64,
-            "3m": -19.53,
-            "6m": 12.04,
-            "1y": 90.29,
-            "3y": 31.47
+            "1d": 1.23,
+            "1w": 1.72,
+            "1m": -13.3,
+            "3m": -20.13,
+            "6m": 11.19,
+            "1y": 88.86,
+            "3y": 30.48
           }
         },
         {
@@ -1682,17 +1682,17 @@
           "name": "Acutaas Chemicals",
           "exchange": "NSE",
           "sector": "Chemicals & Materials",
-          "latest_close": 4280.1,
-          "change_pct": 0.71,
+          "latest_close": 4286.7,
+          "change_pct": 0.86,
           "weight_pct": 10.0,
           "returns": {
-            "1d": 0.71,
-            "1w": -1.31,
-            "1m": 5.97,
-            "3m": 26.59,
-            "6m": 38.32,
-            "1y": 157.41,
-            "3y": 653.27
+            "1d": 0.86,
+            "1w": -1.16,
+            "1m": 6.13,
+            "3m": 26.78,
+            "6m": 38.53,
+            "1y": 157.81,
+            "3y": 654.44
           }
         },
         {
@@ -1700,17 +1700,17 @@
           "name": "Apcotex Industries",
           "exchange": "NSE",
           "sector": "Chemicals & Materials",
-          "latest_close": 517.95,
-          "change_pct": 0.0,
+          "latest_close": 517.0,
+          "change_pct": -0.18,
           "weight_pct": 10.0,
           "returns": {
-            "1d": 0.0,
-            "1w": -0.82,
-            "1m": 4.97,
-            "3m": -13.84,
-            "6m": -0.04,
-            "1y": 41.83,
-            "3y": 4.2
+            "1d": -0.18,
+            "1w": -1.01,
+            "1m": 4.77,
+            "3m": -14.0,
+            "6m": -0.22,
+            "1y": 41.57,
+            "3y": 4.01
           }
         },
         {
@@ -1718,17 +1718,17 @@
           "name": "Vishnu Chemicals",
           "exchange": "NSE",
           "sector": "Chemicals & Materials",
-          "latest_close": 539.85,
-          "change_pct": -2.69,
+          "latest_close": 543.1,
+          "change_pct": -2.11,
           "weight_pct": 10.0,
           "returns": {
-            "1d": -2.69,
-            "1w": -4.29,
-            "1m": -1.78,
-            "3m": -24.39,
-            "6m": -10.31,
-            "1y": 8.75,
-            "3y": 64.12
+            "1d": -2.11,
+            "1w": -3.71,
+            "1m": -1.19,
+            "3m": -23.93,
+            "6m": -9.77,
+            "1y": 9.41,
+            "3y": 65.11
           }
         },
         {
@@ -1736,17 +1736,17 @@
           "name": "Shree Pushkar Chemicals & Fertilisers",
           "exchange": "NSE",
           "sector": "Chemicals & Materials",
-          "latest_close": 490.65,
-          "change_pct": 1.7,
+          "latest_close": 495.0,
+          "change_pct": 2.6,
           "weight_pct": 10.0,
           "returns": {
-            "1d": 1.7,
-            "1w": 7.36,
-            "1m": -10.73,
-            "3m": 1.19,
-            "6m": 27.75,
-            "1y": 28.4,
-            "3y": 134.53
+            "1d": 2.6,
+            "1w": 8.32,
+            "1m": -9.94,
+            "3m": 2.08,
+            "6m": 28.88,
+            "1y": 29.54,
+            "3y": 136.6
           }
         },
         {
@@ -1754,17 +1754,17 @@
           "name": "Krishana Phoschem",
           "exchange": "NSE",
           "sector": "Chemicals & Materials",
-          "latest_close": 241.87,
-          "change_pct": -2.58,
+          "latest_close": 242.89,
+          "change_pct": -2.17,
           "weight_pct": 10.0,
           "returns": {
-            "1d": -2.58,
-            "1w": -0.49,
-            "1m": -2.36,
-            "3m": 34.63,
-            "6m": 78.88,
-            "1y": 129.91,
-            "3y": 400.35
+            "1d": -2.17,
+            "1w": -0.07,
+            "1m": -1.95,
+            "3m": 35.19,
+            "6m": 79.64,
+            "1y": 130.88,
+            "3y": 402.46
           }
         },
         {
@@ -1772,17 +1772,17 @@
           "name": "Sudarshan Chemical Industries",
           "exchange": "NSE",
           "sector": "Chemicals & Materials",
-          "latest_close": 1099.0,
-          "change_pct": -0.44,
+          "latest_close": 1096.0,
+          "change_pct": -0.72,
           "weight_pct": 10.0,
           "returns": {
-            "1d": -0.44,
-            "1w": -1.49,
-            "1m": -5.07,
-            "3m": -11.95,
-            "6m": 22.92,
-            "1y": 10.78,
-            "3y": 118.42
+            "1d": -0.72,
+            "1w": -1.76,
+            "1m": -5.33,
+            "3m": -12.19,
+            "6m": 22.58,
+            "1y": 10.48,
+            "3y": 117.82
           }
         },
         {
@@ -1790,17 +1790,17 @@
           "name": "Sharda Cropchem",
           "exchange": "NSE",
           "sector": "Chemicals & Materials",
-          "latest_close": 655.75,
-          "change_pct": -1.85,
+          "latest_close": 656.8,
+          "change_pct": -1.69,
           "weight_pct": 10.0,
           "returns": {
-            "1d": -1.85,
-            "1w": -4.58,
-            "1m": -10.23,
-            "3m": -14.34,
-            "6m": -27.56,
-            "1y": -27.28,
-            "3y": 57.27
+            "1d": -1.69,
+            "1w": -4.42,
+            "1m": -10.09,
+            "3m": -14.21,
+            "6m": -27.45,
+            "1y": -27.17,
+            "3y": 57.52
           }
         }
       ]
@@ -1811,13 +1811,13 @@
       "index_id": "sector_infrastructure_construction",
       "constituents_count": 9,
       "returns": {
-        "1d": 6.74,
-        "1w": 6.62,
-        "1m": 5.06,
-        "3m": -7.23,
-        "6m": -5.92,
-        "1y": -5.79,
-        "3y": 35.02
+        "1d": 6.9,
+        "1w": 6.78,
+        "1m": 5.22,
+        "3m": -7.09,
+        "6m": -5.78,
+        "1y": -5.65,
+        "3y": 35.22
       },
       "stocks": [
         {
@@ -1825,17 +1825,17 @@
           "name": "Enviro Infra Engineers",
           "exchange": "NSE",
           "sector": "Infrastructure & Construction",
-          "latest_close": 169.72,
-          "change_pct": -1.03,
+          "latest_close": 171.03,
+          "change_pct": -0.26,
           "weight_pct": 11.11,
           "returns": {
-            "1d": -1.03,
-            "1w": 1.25,
-            "1m": -1.05,
-            "3m": -18.05,
-            "6m": -10.15,
-            "1y": -15.44,
-            "3y": -18.04
+            "1d": -0.26,
+            "1w": 2.03,
+            "1m": -0.29,
+            "3m": -17.42,
+            "6m": -9.46,
+            "1y": -14.79,
+            "3y": -17.4
           }
         },
         {
@@ -1861,17 +1861,17 @@
           "name": "Sanghvi Movers",
           "exchange": "NSE",
           "sector": "Infrastructure & Construction",
-          "latest_close": 384.55,
-          "change_pct": -0.62,
+          "latest_close": 385.15,
+          "change_pct": -0.47,
           "weight_pct": 11.11,
           "returns": {
-            "1d": -0.62,
-            "1w": -0.63,
-            "1m": 3.47,
-            "3m": -9.84,
-            "6m": -8.26,
-            "1y": 26.12,
-            "3y": -4.68
+            "1d": -0.47,
+            "1w": -0.48,
+            "1m": 3.63,
+            "3m": -9.7,
+            "6m": -8.11,
+            "1y": 26.31,
+            "3y": -4.53
           }
         },
         {
@@ -1879,17 +1879,17 @@
           "name": "J Kumar Infraprojects",
           "exchange": "NSE",
           "sector": "Infrastructure & Construction",
-          "latest_close": 420.15,
-          "change_pct": 0.33,
+          "latest_close": 422.75,
+          "change_pct": 0.96,
           "weight_pct": 11.11,
           "returns": {
-            "1d": 0.33,
-            "1w": -1.07,
-            "1m": -3.76,
-            "3m": -10.96,
-            "6m": -12.61,
-            "1y": -24.91,
-            "3y": -11.78
+            "1d": 0.96,
+            "1w": -0.46,
+            "1m": -3.16,
+            "3m": -10.41,
+            "6m": -12.07,
+            "1y": -24.45,
+            "3y": -11.24
           }
         },
         {
@@ -1915,17 +1915,17 @@
           "name": "SRM Contractors Limited",
           "exchange": "NSE",
           "sector": "Infrastructure & Construction",
-          "latest_close": 401.4,
-          "change_pct": -0.69,
+          "latest_close": 399.15,
+          "change_pct": -1.25,
           "weight_pct": 11.11,
           "returns": {
-            "1d": -0.69,
-            "1w": -2.7,
-            "1m": -0.84,
-            "3m": -8.64,
-            "6m": -18.78,
-            "1y": -28.68,
-            "3y": 77.61
+            "1d": -1.25,
+            "1w": -3.25,
+            "1m": -1.4,
+            "3m": -9.15,
+            "6m": -19.23,
+            "1y": -29.08,
+            "3y": 76.62
           }
         },
         {
@@ -1933,17 +1933,17 @@
           "name": "EMS",
           "exchange": "NSE",
           "sector": "Infrastructure & Construction",
-          "latest_close": 289.2,
-          "change_pct": -1.01,
+          "latest_close": 290.45,
+          "change_pct": -0.58,
           "weight_pct": 11.11,
           "returns": {
-            "1d": -1.01,
-            "1w": -1.58,
-            "1m": -8.09,
-            "3m": -24.2,
-            "6m": -5.88,
-            "1y": -29.71,
-            "3y": -33.28
+            "1d": -0.58,
+            "1w": -1.16,
+            "1m": -7.69,
+            "3m": -23.87,
+            "6m": -5.48,
+            "1y": -29.41,
+            "3y": -32.99
           }
         },
         {
@@ -1951,17 +1951,17 @@
           "name": "Denta Water And Infra Solutions",
           "exchange": "NSE",
           "sector": "Infrastructure & Construction",
-          "latest_close": 223.87,
-          "change_pct": -0.93,
+          "latest_close": 223.4,
+          "change_pct": -1.14,
           "weight_pct": 11.11,
           "returns": {
-            "1d": -0.93,
-            "1w": -1.24,
-            "1m": -5.45,
-            "3m": -21.49,
-            "6m": -11.87,
-            "1y": -29.27,
-            "3y": -33.31
+            "1d": -1.14,
+            "1w": -1.45,
+            "1m": -5.65,
+            "3m": -21.66,
+            "6m": -12.06,
+            "1y": -29.42,
+            "3y": -33.45
           }
         },
         {
@@ -1969,17 +1969,17 @@
           "name": "Ahluwalia Contracts (India)",
           "exchange": "NSE",
           "sector": "Infrastructure & Construction",
-          "latest_close": 502.5,
-          "change_pct": -1.87,
+          "latest_close": 503.55,
+          "change_pct": -1.66,
           "weight_pct": 11.11,
           "returns": {
-            "1d": -1.87,
-            "1w": -0.54,
-            "1m": -4.83,
-            "3m": -16.29,
-            "6m": -37.77,
-            "1y": -47.52,
-            "3y": -39.55
+            "1d": -1.66,
+            "1w": -0.34,
+            "1m": -4.63,
+            "3m": -16.11,
+            "6m": -37.64,
+            "1y": -47.41,
+            "3y": -39.43
           }
         }
       ]
@@ -1990,13 +1990,13 @@
       "index_id": "sector_logistics_services",
       "constituents_count": 7,
       "returns": {
-        "1d": -0.2,
-        "1w": -0.54,
-        "1m": -8.39,
-        "3m": -10.14,
-        "6m": -6.45,
-        "1y": -12.21,
-        "3y": -10.2
+        "1d": -0.4,
+        "1w": -0.75,
+        "1m": -8.58,
+        "3m": -10.32,
+        "6m": -6.64,
+        "1y": -12.39,
+        "3y": -10.38
       },
       "stocks": [
         {
@@ -2004,17 +2004,17 @@
           "name": "Redington",
           "exchange": "NSE",
           "sector": "Logistics & Services",
-          "latest_close": 314.45,
-          "change_pct": 1.17,
+          "latest_close": 314.2,
+          "change_pct": 1.09,
           "weight_pct": 14.29,
           "returns": {
-            "1d": 1.17,
-            "1w": -3.19,
-            "1m": -10.08,
-            "3m": -20.13,
-            "6m": 32.36,
-            "1y": 14.5,
-            "3y": 92.71
+            "1d": 1.09,
+            "1w": -3.26,
+            "1m": -10.15,
+            "3m": -20.19,
+            "6m": 32.26,
+            "1y": 14.41,
+            "3y": 92.56
           }
         },
         {
@@ -2022,17 +2022,17 @@
           "name": "BLS International Services",
           "exchange": "NSE",
           "sector": "Logistics & Services",
-          "latest_close": 240.66,
-          "change_pct": 1.56,
+          "latest_close": 240.5,
+          "change_pct": 1.49,
           "weight_pct": 14.29,
           "returns": {
-            "1d": 1.56,
-            "1w": 3.78,
-            "1m": 4.87,
-            "3m": 4.15,
-            "6m": -8.61,
-            "1y": -24.24,
-            "3y": -20.04
+            "1d": 1.49,
+            "1w": 3.71,
+            "1m": 4.8,
+            "3m": 4.08,
+            "6m": -8.67,
+            "1y": -24.29,
+            "3y": -20.1
           }
         },
         {
@@ -2040,17 +2040,17 @@
           "name": "Krystal Integrated Services",
           "exchange": "NSE",
           "sector": "Logistics & Services",
-          "latest_close": 583.05,
-          "change_pct": 0.25,
+          "latest_close": 581.35,
+          "change_pct": -0.04,
           "weight_pct": 14.29,
           "returns": {
-            "1d": 0.25,
-            "1w": -0.11,
-            "1m": -4.34,
-            "3m": -5.11,
-            "6m": 1.62,
-            "1y": 12.57,
-            "3y": -17.67
+            "1d": -0.04,
+            "1w": -0.4,
+            "1m": -4.62,
+            "3m": -5.39,
+            "6m": 1.32,
+            "1y": 12.24,
+            "3y": -17.91
           }
         },
         {
@@ -2058,17 +2058,17 @@
           "name": "Royal Orchid Hotels",
           "exchange": "NSE",
           "sector": "Logistics & Services",
-          "latest_close": 296.1,
-          "change_pct": -0.72,
+          "latest_close": 295.5,
+          "change_pct": -0.92,
           "weight_pct": 14.29,
           "returns": {
-            "1d": -0.72,
-            "1w": -1.35,
-            "1m": -3.57,
-            "3m": -3.33,
-            "6m": -9.5,
-            "1y": -22.1,
-            "3y": -12.29
+            "1d": -0.92,
+            "1w": -1.55,
+            "1m": -3.76,
+            "3m": -3.53,
+            "6m": -9.68,
+            "1y": -22.26,
+            "3y": -12.47
           }
         },
         {
@@ -2076,17 +2076,17 @@
           "name": "Travel Food Services",
           "exchange": "NSE",
           "sector": "Logistics & Services",
-          "latest_close": 1115.7,
-          "change_pct": -1.51,
+          "latest_close": 1115.0,
+          "change_pct": -1.57,
           "weight_pct": 14.29,
           "returns": {
-            "1d": -1.51,
-            "1w": -1.31,
-            "1m": -6.22,
-            "3m": -11.0,
-            "6m": -14.42,
-            "1y": -12.58,
-            "3y": 4.63
+            "1d": -1.57,
+            "1w": -1.37,
+            "1m": -6.28,
+            "3m": -11.06,
+            "6m": -14.47,
+            "1y": -12.63,
+            "3y": 4.57
           }
         },
         {
@@ -2094,17 +2094,17 @@
           "name": "Western Carriers (India)",
           "exchange": "NSE",
           "sector": "Logistics & Services",
-          "latest_close": 74.95,
-          "change_pct": -1.2,
+          "latest_close": 74.51,
+          "change_pct": -1.78,
           "weight_pct": 14.29,
           "returns": {
-            "1d": -1.2,
-            "1w": -1.96,
-            "1m": -18.15,
-            "3m": -14.35,
-            "6m": -23.32,
-            "1y": -38.22,
-            "3y": -52.99
+            "1d": -1.78,
+            "1w": -2.54,
+            "1m": -18.63,
+            "3m": -14.86,
+            "6m": -23.77,
+            "1y": -38.58,
+            "3y": -53.27
           }
         },
         {
@@ -2112,17 +2112,17 @@
           "name": "TCI Express",
           "exchange": "NSE",
           "sector": "Logistics & Services",
-          "latest_close": 386.9,
-          "change_pct": -0.95,
+          "latest_close": 386.35,
+          "change_pct": -1.09,
           "weight_pct": 14.29,
           "returns": {
-            "1d": -0.95,
-            "1w": 0.25,
-            "1m": -20.73,
-            "3m": -24.82,
-            "6m": -26.89,
-            "1y": -30.64,
-            "3y": -71.58
+            "1d": -1.09,
+            "1w": 0.1,
+            "1m": -20.84,
+            "3m": -24.92,
+            "6m": -26.99,
+            "1y": -30.74,
+            "3y": -71.62
           }
         }
       ]
@@ -2133,13 +2133,13 @@
       "index_id": "sector_defense_aerospace",
       "constituents_count": 6,
       "returns": {
-        "1d": -2.62,
-        "1w": -0.99,
-        "1m": 4.78,
-        "3m": 4.31,
-        "6m": 1.18,
-        "1y": 38.47,
-        "3y": 137.93
+        "1d": -2.55,
+        "1w": -0.92,
+        "1m": 4.85,
+        "3m": 4.38,
+        "6m": 1.26,
+        "1y": 38.57,
+        "3y": 138.1
       },
       "stocks": [
         {
@@ -2147,17 +2147,17 @@
           "name": "Avantel",
           "exchange": "NSE",
           "sector": "Defense & Aerospace",
-          "latest_close": 147.5,
-          "change_pct": -2.38,
+          "latest_close": 147.3,
+          "change_pct": -2.51,
           "weight_pct": 16.67,
           "returns": {
-            "1d": -2.38,
-            "1w": -5.31,
-            "1m": -10.48,
-            "3m": -5.73,
-            "6m": -11.71,
-            "1y": -3.11,
-            "3y": -27.64
+            "1d": -2.51,
+            "1w": -5.44,
+            "1m": -10.6,
+            "3m": -5.85,
+            "6m": -11.83,
+            "1y": -3.24,
+            "3y": -27.74
           }
         },
         {
@@ -2165,17 +2165,17 @@
           "name": "Bharat Electronics",
           "exchange": "NSE",
           "sector": "Defense & Aerospace",
-          "latest_close": 423.15,
-          "change_pct": 0.51,
+          "latest_close": 424.0,
+          "change_pct": 0.71,
           "weight_pct": 16.67,
           "returns": {
-            "1d": 0.51,
-            "1w": 0.53,
-            "1m": 5.56,
-            "3m": 4.65,
-            "6m": 3.46,
-            "1y": 9.26,
-            "3y": 156.27
+            "1d": 0.71,
+            "1w": 0.74,
+            "1m": 5.78,
+            "3m": 4.86,
+            "6m": 3.67,
+            "1y": 9.48,
+            "3y": 156.78
           }
         },
         {
@@ -2183,17 +2183,17 @@
           "name": "Astra Microwave Products",
           "exchange": "NSE",
           "sector": "Defense & Aerospace",
-          "latest_close": 1770.0,
-          "change_pct": -0.81,
+          "latest_close": 1764.0,
+          "change_pct": -1.14,
           "weight_pct": 16.67,
           "returns": {
-            "1d": -0.81,
-            "1w": 5.31,
-            "1m": 3.9,
-            "3m": 5.32,
-            "6m": 21.57,
-            "1y": 95.41,
-            "3y": 193.87
+            "1d": -1.14,
+            "1w": 4.96,
+            "1m": 3.55,
+            "3m": 4.96,
+            "6m": 21.16,
+            "1y": 94.75,
+            "3y": 192.88
           }
         },
         {
@@ -2201,17 +2201,17 @@
           "name": "Zen Technologies",
           "exchange": "NSE",
           "sector": "Defense & Aerospace",
-          "latest_close": 1914.2,
-          "change_pct": -4.0,
+          "latest_close": 1911.8,
+          "change_pct": -4.12,
           "weight_pct": 16.67,
           "returns": {
-            "1d": -4.0,
-            "1w": -0.77,
-            "1m": 9.78,
-            "3m": 11.12,
-            "6m": 7.05,
-            "1y": 37.87,
-            "3y": 151.0
+            "1d": -4.12,
+            "1w": -0.9,
+            "1m": 9.64,
+            "3m": 10.98,
+            "6m": 6.91,
+            "1y": 37.7,
+            "3y": 150.69
           }
         },
         {
@@ -2219,17 +2219,17 @@
           "name": "Ideaforge Technology",
           "exchange": "NSE",
           "sector": "Defense & Aerospace",
-          "latest_close": 848.45,
-          "change_pct": -8.03,
+          "latest_close": 855.8,
+          "change_pct": -7.23,
           "weight_pct": 16.67,
           "returns": {
-            "1d": -8.03,
-            "1w": -5.69,
-            "1m": 19.77,
-            "3m": 15.6,
-            "6m": -1.9,
-            "1y": 99.45,
-            "3y": 6.27
+            "1d": -7.23,
+            "1w": -4.87,
+            "1m": 20.81,
+            "3m": 16.6,
+            "6m": -1.05,
+            "1y": 101.18,
+            "3y": 7.19
           }
         },
         {
@@ -2237,17 +2237,17 @@
           "name": "Garden Reach Shipbuilders & Engineers",
           "exchange": "NSE",
           "sector": "Defense & Aerospace",
-          "latest_close": 2199.8,
-          "change_pct": -1.04,
+          "latest_close": 2200.0,
+          "change_pct": -1.03,
           "weight_pct": 16.67,
           "returns": {
-            "1d": -1.04,
-            "1w": -0.25,
-            "1m": 0.69,
-            "3m": -9.12,
-            "6m": -17.35,
-            "1y": -5.86,
-            "3y": 172.79
+            "1d": -1.03,
+            "1w": -0.24,
+            "1m": 0.7,
+            "3m": -9.11,
+            "6m": -17.34,
+            "1y": -5.85,
+            "3y": 172.81
           }
         }
       ]
@@ -2258,13 +2258,13 @@
       "index_id": "sector_real_estate_realty",
       "constituents_count": 6,
       "returns": {
-        "1d": -0.85,
-        "1w": -0.4,
-        "1m": 3.62,
-        "3m": -2.49,
-        "6m": 10.95,
-        "1y": -2.82,
-        "3y": 45.25
+        "1d": -0.94,
+        "1w": -0.49,
+        "1m": 3.53,
+        "3m": -2.57,
+        "6m": 10.85,
+        "1y": -2.9,
+        "3y": 45.13
       },
       "stocks": [
         {
@@ -2272,17 +2272,17 @@
           "name": "EFC (I)",
           "exchange": "NSE",
           "sector": "Real Estate & Realty",
-          "latest_close": 178.72,
-          "change_pct": 0.9,
+          "latest_close": 175.1,
+          "change_pct": -1.15,
           "weight_pct": 16.67,
           "returns": {
-            "1d": 0.9,
-            "1w": 3.26,
-            "1m": 7.72,
-            "3m": -3.49,
-            "6m": -6.2,
-            "1y": -39.44,
-            "3y": -48.17
+            "1d": -1.15,
+            "1w": 1.17,
+            "1m": 5.54,
+            "3m": -5.44,
+            "6m": -8.1,
+            "1y": -40.66,
+            "3y": -49.22
           }
         },
         {
@@ -2290,17 +2290,17 @@
           "name": "Nesco",
           "exchange": "NSE",
           "sector": "Real Estate & Realty",
-          "latest_close": 1125.1,
-          "change_pct": 0.01,
+          "latest_close": 1129.9,
+          "change_pct": 0.44,
           "weight_pct": 16.67,
           "returns": {
-            "1d": 0.01,
-            "1w": 1.21,
-            "1m": 6.67,
-            "3m": 2.08,
-            "6m": 2.48,
-            "1y": -8.95,
-            "3y": 37.99
+            "1d": 0.44,
+            "1w": 1.64,
+            "1m": 7.13,
+            "3m": 2.51,
+            "6m": 2.92,
+            "1y": -8.56,
+            "3y": 38.58
           }
         },
         {
@@ -2308,17 +2308,17 @@
           "name": "Anant Raj",
           "exchange": "NSE",
           "sector": "Real Estate & Realty",
-          "latest_close": 429.9,
-          "change_pct": -4.13,
+          "latest_close": 430.85,
+          "change_pct": -3.91,
           "weight_pct": 16.67,
           "returns": {
-            "1d": -4.13,
-            "1w": -5.43,
-            "1m": -10.17,
-            "3m": -28.15,
-            "6m": -19.86,
-            "1y": -21.77,
-            "3y": 44.86
+            "1d": -3.91,
+            "1w": -5.22,
+            "1m": -9.97,
+            "3m": -27.99,
+            "6m": -19.68,
+            "1y": -21.6,
+            "3y": 45.18
           }
         },
         {
@@ -2326,17 +2326,17 @@
           "name": "Arvind Smartspaces",
           "exchange": "NSE",
           "sector": "Real Estate & Realty",
-          "latest_close": 658.1,
-          "change_pct": -1.1,
+          "latest_close": 660.2,
+          "change_pct": -0.78,
           "weight_pct": 16.67,
           "returns": {
-            "1d": -1.1,
-            "1w": -0.94,
-            "1m": 6.06,
-            "3m": 10.04,
-            "6m": 11.05,
-            "1y": 10.88,
-            "3y": 56.15
+            "1d": -0.78,
+            "1w": -0.62,
+            "1m": 6.4,
+            "3m": 10.39,
+            "6m": 11.41,
+            "1y": 11.23,
+            "3y": 56.65
           }
         },
         {
@@ -2344,17 +2344,17 @@
           "name": "Brigade Enterprises",
           "exchange": "NSE",
           "sector": "Real Estate & Realty",
-          "latest_close": 596.75,
-          "change_pct": 0.59,
+          "latest_close": 597.8,
+          "change_pct": 0.77,
           "weight_pct": 16.67,
           "returns": {
-            "1d": 0.59,
-            "1w": -1.42,
-            "1m": 8.67,
-            "3m": -6.56,
-            "6m": 16.71,
-            "1y": -9.89,
-            "3y": -6.02
+            "1d": 0.77,
+            "1w": -1.25,
+            "1m": 8.86,
+            "3m": -6.4,
+            "6m": 16.92,
+            "1y": -9.73,
+            "3y": -5.85
           }
         },
         {
@@ -2362,17 +2362,17 @@
           "name": "Sri Lotus Developers And Realty",
           "exchange": "NSE",
           "sector": "Real Estate & Realty",
-          "latest_close": 232.03,
-          "change_pct": -1.4,
+          "latest_close": 233.0,
+          "change_pct": -0.99,
           "weight_pct": 16.67,
           "returns": {
-            "1d": -1.4,
-            "1w": 0.77,
-            "1m": 1.79,
-            "3m": 11.13,
-            "6m": 62.91,
-            "1y": 48.75,
-            "3y": 19.03
+            "1d": -0.99,
+            "1w": 1.19,
+            "1m": 2.22,
+            "3m": 11.6,
+            "6m": 63.59,
+            "1y": 49.37,
+            "3y": 19.52
           }
         }
       ]
@@ -2383,13 +2383,13 @@
       "index_id": "sector_renewable_energy_utilities",
       "constituents_count": 6,
       "returns": {
-        "1d": 0.07,
-        "1w": 2.15,
-        "1m": 0.15,
-        "3m": -9.17,
-        "6m": -10.08,
-        "1y": 1.51,
-        "3y": 113.54
+        "1d": 0.03,
+        "1w": 2.12,
+        "1m": 0.12,
+        "3m": -9.2,
+        "6m": -10.11,
+        "1y": 1.47,
+        "3y": 113.46
       },
       "stocks": [
         {
@@ -2397,17 +2397,17 @@
           "name": "Nava",
           "exchange": "NSE",
           "sector": "Renewable Energy & Utilities",
-          "latest_close": 536.05,
-          "change_pct": -1.26,
+          "latest_close": 536.5,
+          "change_pct": -1.18,
           "weight_pct": 16.67,
           "returns": {
-            "1d": -1.26,
-            "1w": 0.07,
-            "1m": -6.73,
-            "3m": -2.86,
-            "6m": -10.37,
-            "1y": -4.14,
-            "3y": 150.95
+            "1d": -1.18,
+            "1w": 0.15,
+            "1m": -6.66,
+            "3m": -2.78,
+            "6m": -10.29,
+            "1y": -4.06,
+            "3y": 151.16
           }
         },
         {
@@ -2415,17 +2415,17 @@
           "name": "Insolation Energy",
           "exchange": "NSE",
           "sector": "Renewable Energy & Utilities",
-          "latest_close": 74.73,
-          "change_pct": -0.21,
+          "latest_close": 74.5,
+          "change_pct": -0.52,
           "weight_pct": 16.67,
           "returns": {
-            "1d": -0.21,
-            "1w": 3.63,
-            "1m": 4.55,
-            "3m": -19.63,
-            "6m": -37.05,
-            "1y": -22.81,
-            "3y": -22.81
+            "1d": -0.52,
+            "1w": 3.31,
+            "1m": 4.22,
+            "3m": -19.88,
+            "6m": -37.24,
+            "1y": -23.05,
+            "3y": -23.05
           }
         },
         {
@@ -2433,17 +2433,17 @@
           "name": "Deep Industries",
           "exchange": "NSE",
           "sector": "Renewable Energy & Utilities",
-          "latest_close": 608.35,
-          "change_pct": -0.96,
+          "latest_close": 609.85,
+          "change_pct": -0.72,
           "weight_pct": 16.67,
           "returns": {
-            "1d": -0.96,
-            "1w": -2.56,
-            "1m": -6.2,
-            "3m": -21.44,
-            "6m": 21.21,
-            "1y": 38.4,
-            "3y": 142.1
+            "1d": -0.72,
+            "1w": -2.32,
+            "1m": -5.97,
+            "3m": -21.25,
+            "6m": 21.51,
+            "1y": 38.74,
+            "3y": 142.7
           }
         },
         {
@@ -2451,17 +2451,17 @@
           "name": "Acme Solar Holdings",
           "exchange": "NSE",
           "sector": "Renewable Energy & Utilities",
-          "latest_close": 412.6,
-          "change_pct": 2.61,
+          "latest_close": 411.5,
+          "change_pct": 2.34,
           "weight_pct": 16.67,
           "returns": {
-            "1d": 2.61,
-            "1w": 2.6,
-            "1m": -0.42,
-            "3m": 2.56,
-            "6m": 18.82,
-            "1y": 80.87,
-            "3y": 63.28
+            "1d": 2.34,
+            "1w": 2.33,
+            "1m": -0.69,
+            "3m": 2.29,
+            "6m": 18.5,
+            "1y": 80.39,
+            "3y": 62.85
           }
         },
         {
@@ -2469,17 +2469,17 @@
           "name": "Waaree Renewable Technologies",
           "exchange": "NSE",
           "sector": "Renewable Energy & Utilities",
-          "latest_close": 716.9,
-          "change_pct": 0.22,
+          "latest_close": 716.4,
+          "change_pct": 0.15,
           "weight_pct": 16.67,
           "returns": {
-            "1d": 0.22,
-            "1w": -0.58,
-            "1m": -3.6,
-            "3m": -13.83,
-            "6m": -25.69,
-            "1y": -24.45,
-            "3y": -16.27
+            "1d": 0.15,
+            "1w": -0.65,
+            "1m": -3.66,
+            "3m": -13.89,
+            "6m": -25.74,
+            "1y": -24.5,
+            "3y": -16.33
           }
         },
         {
@@ -2487,17 +2487,17 @@
           "name": "Vikram Solar",
           "exchange": "NSE",
           "sector": "Renewable Energy & Utilities",
-          "latest_close": 159.0,
-          "change_pct": -0.01,
+          "latest_close": 159.17,
+          "change_pct": 0.1,
           "weight_pct": 16.67,
           "returns": {
-            "1d": -0.01,
-            "1w": 9.2,
-            "1m": 10.53,
-            "3m": -4.71,
-            "6m": -25.3,
-            "1y": -34.58,
-            "3y": -55.39
+            "1d": 0.1,
+            "1w": 9.31,
+            "1m": 10.65,
+            "3m": -4.61,
+            "6m": -25.22,
+            "1y": -34.51,
+            "3y": -55.34
           }
         }
       ]
@@ -2508,13 +2508,13 @@
       "index_id": "sector_electronics_consumer_durables",
       "constituents_count": 5,
       "returns": {
-        "1d": 0.54,
-        "1w": -0.26,
-        "1m": 3.14,
-        "3m": -4.97,
-        "6m": 8.85,
-        "1y": 52.4,
-        "3y": 130.68
+        "1d": 0.16,
+        "1w": -0.64,
+        "1m": 2.74,
+        "3m": -5.34,
+        "6m": 8.43,
+        "1y": 51.82,
+        "3y": 129.79
       },
       "stocks": [
         {
@@ -2522,17 +2522,17 @@
           "name": "EPACK Durable",
           "exchange": "NSE",
           "sector": "Electronics & Consumer Durables",
-          "latest_close": 145.61,
-          "change_pct": -0.16,
+          "latest_close": 145.06,
+          "change_pct": -0.53,
           "weight_pct": 20.0,
           "returns": {
-            "1d": -0.16,
-            "1w": -0.29,
-            "1m": -7.46,
-            "3m": -21.36,
-            "6m": -36.63,
-            "1y": -43.01,
-            "3y": -29.86
+            "1d": -0.53,
+            "1w": -0.67,
+            "1m": -7.81,
+            "3m": -21.65,
+            "6m": -36.87,
+            "1y": -43.23,
+            "3y": -30.13
           }
         },
         {
@@ -2540,17 +2540,17 @@
           "name": "Blue Star",
           "exchange": "NSE",
           "sector": "Electronics & Consumer Durables",
-          "latest_close": 1737.8,
-          "change_pct": -0.98,
+          "latest_close": 1737.6,
+          "change_pct": -0.99,
           "weight_pct": 20.0,
           "returns": {
-            "1d": -0.98,
-            "1w": -1.22,
-            "1m": 9.49,
-            "3m": 11.54,
-            "6m": 8.39,
-            "1y": -2.8,
-            "3y": 81.92
+            "1d": -0.99,
+            "1w": -1.23,
+            "1m": 9.48,
+            "3m": 11.53,
+            "6m": 8.37,
+            "1y": -2.81,
+            "3y": 81.9
           }
         },
         {
@@ -2558,17 +2558,17 @@
           "name": "Avalon Technologies",
           "exchange": "NSE",
           "sector": "Electronics & Consumer Durables",
-          "latest_close": 2202.2,
-          "change_pct": 3.86,
+          "latest_close": 2182.6,
+          "change_pct": 2.93,
           "weight_pct": 20.0,
           "returns": {
-            "1d": 3.86,
-            "1w": 7.63,
-            "1m": 8.04,
-            "3m": -2.75,
-            "6m": 25.12,
-            "1y": 152.91,
-            "3y": 329.87
+            "1d": 2.93,
+            "1w": 6.67,
+            "1m": 7.08,
+            "3m": -3.62,
+            "6m": 24.01,
+            "1y": 150.66,
+            "3y": 326.04
           }
         },
         {
@@ -2576,17 +2576,17 @@
           "name": "Rashi Peripherals",
           "exchange": "NSE",
           "sector": "Electronics & Consumer Durables",
-          "latest_close": 648.2,
-          "change_pct": -1.43,
+          "latest_close": 644.1,
+          "change_pct": -2.05,
           "weight_pct": 20.0,
           "returns": {
-            "1d": -1.43,
-            "1w": -7.3,
-            "1m": -5.99,
-            "3m": -20.92,
-            "6m": 15.76,
-            "1y": 88.45,
-            "3y": 104.0
+            "1d": -2.05,
+            "1w": -7.89,
+            "1m": -6.58,
+            "3m": -21.42,
+            "6m": 15.03,
+            "1y": 87.26,
+            "3y": 102.71
           }
         },
         {
