@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T20:02:17.329936Z",
+  "updated_at": "2026-12-14T20:44:45.581287Z",
   "total_stocks": 216,
   "total_indices": 14,
   "indices": [
@@ -6303,7 +6303,7 @@
       "day_open": 1087.41,
       "day_high": 1087.41,
       "day_low": 1087.41,
-      "high_52w": 1262.16,
+      "high_52w": 1262.15,
       "low_52w": 882.46,
       "all_time_return_pct": 8.74,
       "returns": {
