@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:17:00.386714Z",
+  "updated_at": "2026-12-15T23:51:28.374100Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -8620,9 +8620,9 @@
           "name": "Tata Power Company Ltd",
           "sector": "Renewable Energy & Utilities",
           "price": 324.8,
-          "x": 62.0,
+          "x": 61.9,
           "y": -2.29,
-          "half_life_days": 62.0,
+          "half_life_days": 61.9,
           "spread_zscore": -2.29,
           "ar1_b": 0.9889,
           "is_high_elasticity": false
@@ -9692,7 +9692,7 @@
           "y": -0.28,
           "half_life_days": 16.8,
           "spread_zscore": -0.28,
-          "ar1_b": 0.9595,
+          "ar1_b": 0.9596,
           "is_high_elasticity": false
         },
         {
@@ -10720,9 +10720,9 @@
           "name": "Aurobindo Pharma Ltd",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 1917.1,
-          "x": 40.8,
+          "x": 40.7,
           "y": 1.71,
-          "half_life_days": 40.8,
+          "half_life_days": 40.7,
           "spread_zscore": 1.71,
           "ar1_b": 0.9831,
           "is_high_elasticity": false

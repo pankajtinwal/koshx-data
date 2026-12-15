@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-15T10:17:10.019961Z",
-  "market_date": "14-Dec-2026",
+  "updated_at": "2026-12-15T23:51:34.283291Z",
+  "market_date": "15-Dec-2026",
   "today": {
-    "date": "14-Dec-2026",
+    "date": "15-Dec-2026",
     "fii": {
-      "buy": 15806.22,
-      "sell": 14064.23,
-      "net": 1741.99
+      "buy": 16772.64,
+      "sell": 15704.44,
+      "net": 1068.2
     },
     "dii": {
-      "buy": 14303.37,
-      "sell": 13491.04,
-      "net": 812.33
+      "buy": 11557.6,
+      "sell": 14033.55,
+      "net": -2475.95
     },
-    "combined_net_cr": 2554.32,
-    "absorption_ratio_pct": 200.0,
-    "active_regime": "Double Inflow (Maximum Liquidity)",
-    "regime_description": "Both foreign and domestic institutions are net buyers. Strongest historical trend continuation win rate (72.4%).",
-    "fii_index_futures_long_pct": 26.2,
-    "fii_index_futures_short_pct": 73.8,
+    "combined_net_cr": -1407.75,
+    "absorption_ratio_pct": 100.0,
+    "active_regime": "Foreign Momentum / DII Profit Booking",
+    "regime_description": "Foreign capital driving large-caps while domestic institutions book profits to rebalance cash.",
+    "fii_index_futures_long_pct": 25.9,
+    "fii_index_futures_short_pct": 74.1,
     "fii_fno_sentiment": "Bearish Leaning / Moderate Short Bias",
-    "client_retail_long_pct": 67.1,
-    "pro_desk_long_pct": 42.2,
-    "dii_fno_long_pct": 59.7,
-    "z_score_fii": 1.23,
+    "client_retail_long_pct": 67.6,
+    "pro_desk_long_pct": 42.1,
+    "dii_fno_long_pct": 60.0,
+    "z_score_fii": 0.95,
     "flow_classification": "ELEVATED FLOW"
   },
   "summary_stats_3y": {
-    "total_fii_net_cr": -207553.6,
-    "total_dii_net_cr": 827495.83,
-    "cumulative_absorption_ratio": 398.7,
+    "total_fii_net_cr": -206485.4,
+    "total_dii_net_cr": 825019.88,
+    "cumulative_absorption_ratio": 399.6,
     "nifty_3y_return_pct": 21.8,
-    "avg_daily_fii_flow": -281.2,
-    "avg_daily_dii_flow": 1121.3
+    "avg_daily_fii_flow": -279.4,
+    "avg_daily_dii_flow": 1116.4
   },
   "daily_history_3y": [
     {
@@ -11842,6 +11842,22 @@
       "cum_dii": 1212895.83,
       "fii_long_ratio": 26.2,
       "absorption_ratio": 200.0
+    },
+    {
+      "date": "2026-12-15",
+      "nifty_open": 25989.15,
+      "nifty_high": 26046.4,
+      "nifty_low": 25798.1,
+      "nifty_close": 25931.5,
+      "nifty_change": 9.7,
+      "nifty_change_pct": 0.04,
+      "fii_net": 1068.2,
+      "dii_net": -2475.95,
+      "combined_net": -1407.75,
+      "cum_fii": -390685.4,
+      "cum_dii": 1210419.88,
+      "fii_long_ratio": 25.9,
+      "absorption_ratio": 100.0
     }
   ],
   "regimes_matrix": [
@@ -11855,7 +11871,7 @@
       "win_rate_pct": 72.4,
       "badge_color": "emerald",
       "description": "Broad-based institutional liquidity expansion. Large-cap momentum trend continuation is strongest.",
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "domestic_absorption",
@@ -11879,7 +11895,7 @@
       "win_rate_pct": 59.1,
       "badge_color": "amber",
       "description": "Foreign buyers drive mega-caps while domestic institutions book profits to rebalance portfolio cash.",
-      "is_active": false
+      "is_active": true
     },
     {
       "id": "liquidity_drain",
@@ -12262,8 +12278,8 @@
         "nifty_ret": 12.61
       },
       "Dec": {
-        "fii": 875,
-        "dii": 27448,
+        "fii": 1944,
+        "dii": 24972,
         "nifty_ret": -0.39
       }
     }
