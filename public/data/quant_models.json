@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T20:43:51.034416Z",
+  "updated_at": "2026-12-15T03:31:28.867858Z",
   "total_stocks": 132,
   "models": {
     "ema": {
@@ -5332,9 +5332,9 @@
           "name": "RateGain Travel Technologies",
           "sector": "IT & Tech Services",
           "price": 655.15,
-          "x": 154.7,
+          "x": 154.8,
           "y": -1.89,
-          "half_life_days": 154.7,
+          "half_life_days": 154.8,
           "spread_zscore": -1.89,
           "ar1_b": 0.9955,
           "is_high_elasticity": false
@@ -5440,9 +5440,9 @@
           "name": "Ashapura Minechem",
           "sector": "Chemicals & Materials",
           "price": 387.05,
-          "x": 155.9,
+          "x": 156.0,
           "y": -1.59,
-          "half_life_days": 155.9,
+          "half_life_days": 156.0,
           "spread_zscore": -1.59,
           "ar1_b": 0.9956,
           "is_high_elasticity": false
@@ -6701,9 +6701,9 @@
           "sector": "Defense & Aerospace",
           "price": 424.4,
           "x": 15.3,
-          "y": 1.93,
+          "y": 1.92,
           "half_life_days": 15.3,
-          "spread_zscore": 1.93,
+          "spread_zscore": 1.92,
           "ar1_b": 0.9556,
           "is_high_elasticity": false
         },
@@ -6736,9 +6736,9 @@
           "name": "Bank of Baroda",
           "sector": "Financial Services",
           "price": 294.5,
-          "x": 53.4,
+          "x": 53.3,
           "y": 2.15,
-          "half_life_days": 53.4,
+          "half_life_days": 53.3,
           "spread_zscore": 2.15,
           "ar1_b": 0.9871,
           "is_high_elasticity": false
