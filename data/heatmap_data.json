@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:19:26.484217Z",
+  "updated_at": "2026-12-16T19:53:53.378727Z",
   "timeframes": [
     "1D",
     "1W",
@@ -610,12 +610,12 @@
       "index_id": "sector_consumer_goods_retail",
       "constituents_count": 15,
       "returns": {
-        "1d": -0.72,
+        "1d": -0.71,
         "1w": -2.75,
         "1m": -3.36,
         "3m": -4.71,
         "6m": -5.56,
-        "1y": 3.09,
+        "1y": 3.1,
         "3y": 24.73
       },
       "stocks": [
