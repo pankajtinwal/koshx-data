@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:03:29.361138Z",
+  "updated_at": "2026-12-16T20:16:16.512021Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -8536,9 +8536,9 @@
           "name": "Piramal Finance Ltd",
           "sector": "Financial Services",
           "price": 1763.6,
-          "x": 51.6,
+          "x": 51.7,
           "y": -2.69,
-          "half_life_days": 51.6,
+          "half_life_days": 51.7,
           "spread_zscore": -2.69,
           "ar1_b": 0.9867,
           "is_high_elasticity": false
@@ -10256,7 +10256,7 @@
           "y": 0.71,
           "half_life_days": 5.8,
           "spread_zscore": 0.71,
-          "ar1_b": 0.8871,
+          "ar1_b": 0.8872,
           "is_high_elasticity": false
         },
         {
