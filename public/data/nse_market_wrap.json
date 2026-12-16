@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T10:16:59.201605Z",
-  "market_date": "16 Dec 2026, 03:46 PM IST",
+  "updated_at": "2026-12-16T14:53:24.974452Z",
+  "market_date": "16 Dec 2026, 08:23 PM IST",
   "macro_regime": {
     "name": "CORRECTIVE DISTRIBUTION",
     "description": "Selling pressure dominant across index constituents.",
@@ -28,7 +28,7 @@
         "nifty_equal_weighted": -1.06,
         "quant_bullets": [
           "Nifty 50 delivered -1.14% over the past 5 sessions under CORRECTIVE DISTRIBUTION.",
-          "Index sits +5.57% below 50 DMA (24313) and +6.90% below 200 DMA (24010).",
+          "Index sits +5.27% below 50 DMA (24383) and +6.89% below 200 DMA (24011).",
           "Top sector rotation led by Nifty Pharma (+1.92%), lagging sector Nifty PSU Bank (-6.09%)."
         ]
       },
@@ -40,7 +40,7 @@
         "nifty_equal_weighted": 1.12,
         "quant_bullets": [
           "Month-to-date Nifty 50 return stands at +1.49%.",
-          "Current drawdown from 52W ATH (26373) is -2.68% over 232 sessions.",
+          "Current drawdown from 52W ATH (26373) is -2.68% over 233 sessions.",
           "Longer-term institutional structural trend characterized by CONSOLIDATION."
         ]
       }
@@ -49,19 +49,19 @@
   "quant_regime_panel": {
     "trend": {
       "nifty_close": 25666.7,
-      "dma_50": 24313.3,
-      "dma_200": 24009.8,
-      "dist_50_dma_pct": 5.57,
-      "dist_200_dma_pct": 6.9,
-      "dma_200_slope_monthly_pct": 0.07,
+      "dma_50": 24382.9,
+      "dma_200": 24011.4,
+      "dist_50_dma_pct": 5.27,
+      "dist_200_dma_pct": 6.89,
+      "dma_200_slope_monthly_pct": 0.08,
       "trend_status": "ABOVE 50 & 200 DMA (BULLISH EXPANSION)"
     },
     "volatility": {
-      "realized_vol_20d_pct": 16.4,
-      "realized_vol_percentile_1y": 81.2,
-      "india_vix": 14.68,
-      "india_vix_percentile_1y": 55.7,
-      "vix_minus_rv_spread": -1.67,
+      "realized_vol_20d_pct": 16.2,
+      "realized_vol_percentile_1y": 80.4,
+      "india_vix": 14.58,
+      "india_vix_percentile_1y": 55.5,
+      "vix_minus_rv_spread": -1.64,
       "vol_environment": "CONTAINED VOLATILITY (NORMAL RISK PREMIUM)"
     },
     "conditional_stats": {
@@ -98,7 +98,7 @@
   "drawdown_anatomy": {
     "ath_level": 26373.2,
     "drawdown_pct": -2.68,
-    "days_in_drawdown": 232,
+    "days_in_drawdown": 233,
     "pct_stocks_in_10pct_drawdown": 52.0,
     "pct_stocks_in_20pct_drawdown": 26.0,
     "historical_severity_rank": "Cyclical Correction (-2.7% pullback from ATH 26373)"
@@ -148,20 +148,20 @@
       "return_1d": -1.05,
       "return_1w": -1.14,
       "return_1m": 1.49,
-      "high_1w": 26046.4,
+      "high_1w": 26050.2,
       "low_1w": 25549.9,
-      "candles_count": 494,
+      "candles_count": 495,
       "quant_meta": {
-        "dma_50": 24313.3,
-        "dma_200": 24009.78,
-        "dist_50_dma_pct": 5.57,
-        "dist_200_dma_pct": 6.9,
-        "dma_200_slope_monthly_pct": 0.07,
+        "dma_50": 24382.88,
+        "dma_200": 24011.42,
+        "dist_50_dma_pct": 5.27,
+        "dist_200_dma_pct": 6.89,
+        "dma_200_slope_monthly_pct": 0.08,
         "ath_level": 26373.2,
         "drawdown_pct": -2.68,
-        "days_in_drawdown": 232,
-        "realized_vol_20d_pct": 16.35,
-        "realized_vol_percentile_1y": 81.2
+        "days_in_drawdown": 233,
+        "realized_vol_20d_pct": 16.22,
+        "realized_vol_percentile_1y": 80.4
       }
     },
     "bank_nifty": {
@@ -171,9 +171,9 @@
       "return_1d": -1.53,
       "return_1w": -1.63,
       "return_1m": 2.72,
-      "high_1w": 64682.6,
+      "high_1w": 64843.45,
       "low_1w": 63070.8,
-      "candles_count": 61
+      "candles_count": 62
     },
     "nifty_midcap": {
       "symbol": "^NSMIDCP",
@@ -184,7 +184,7 @@
       "return_1m": 0.34,
       "high_1w": 74213.9,
       "low_1w": 72624.15,
-      "candles_count": 61
+      "candles_count": 62
     },
     "nifty_it": {
       "symbol": "^CNXIT",
@@ -195,7 +195,7 @@
       "return_1m": 3.16,
       "high_1w": 35322.0,
       "low_1w": 32833.4,
-      "candles_count": 61
+      "candles_count": 62
     },
     "nifty_pharma": {
       "symbol": "^CNXPHARMA",
@@ -206,11 +206,11 @@
       "return_1m": 9.64,
       "high_1w": 31188.35,
       "low_1w": 30040.15,
-      "candles_count": 61
+      "candles_count": 62
     },
     "india_vix_meta": {
-      "level": 14.68,
-      "percentile_1y": 55.7
+      "level": 14.58,
+      "percentile_1y": 55.5
     }
   },
   "nifty_50_summary": {
@@ -218,7 +218,7 @@
     "return_1d": -1.05,
     "return_1w": -1.14,
     "return_1m": 1.49,
-    "high_1w": 26046.4,
+    "high_1w": 26050.2,
     "low_1w": 25549.9,
     "advances": 19,
     "declines": 30,
@@ -1927,7 +1927,7 @@
     "return_1d": -1.53,
     "return_1w": -1.63,
     "return_1m": 2.72,
-    "high_1w": 64682.6,
+    "high_1w": 64843.45,
     "low_1w": 63070.8,
     "advances": 3,
     "declines": 8,

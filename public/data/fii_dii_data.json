@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-16T10:17:01.977512Z",
-  "market_date": "15-Dec-2026",
+  "updated_at": "2026-12-16T14:53:27.304197Z",
+  "market_date": "16-Dec-2026",
   "today": {
-    "date": "15-Dec-2026",
+    "date": "16-Dec-2026",
     "fii": {
-      "buy": 16772.64,
-      "sell": 15704.44,
-      "net": 1068.2
+      "buy": 15165.96,
+      "sell": 13181.55,
+      "net": 1984.41
     },
     "dii": {
-      "buy": 11557.6,
-      "sell": 14033.55,
-      "net": -2475.95
+      "buy": 16890.94,
+      "sell": 17317.3,
+      "net": -426.36
     },
-    "combined_net_cr": -1407.75,
+    "combined_net_cr": 1558.05,
     "absorption_ratio_pct": 100.0,
     "active_regime": "Foreign Momentum / DII Profit Booking",
     "regime_description": "Foreign capital driving large-caps while domestic institutions book profits to rebalance cash.",
-    "fii_index_futures_long_pct": 25.9,
-    "fii_index_futures_short_pct": 74.1,
+    "fii_index_futures_long_pct": 24.1,
+    "fii_index_futures_short_pct": 75.9,
     "fii_fno_sentiment": "Bearish Leaning / Moderate Short Bias",
-    "client_retail_long_pct": 67.6,
-    "pro_desk_long_pct": 42.1,
-    "dii_fno_long_pct": 60.0,
-    "z_score_fii": 0.95,
+    "client_retail_long_pct": 69.8,
+    "pro_desk_long_pct": 37.6,
+    "dii_fno_long_pct": 60.1,
+    "z_score_fii": 1.33,
     "flow_classification": "ELEVATED FLOW"
   },
   "summary_stats_3y": {
-    "total_fii_net_cr": -205389.42,
-    "total_dii_net_cr": 821589.6,
-    "cumulative_absorption_ratio": 400.0,
-    "nifty_3y_return_pct": 21.0,
-    "avg_daily_fii_flow": -278.3,
-    "avg_daily_dii_flow": 1113.3
+    "total_fii_net_cr": -203405.01,
+    "total_dii_net_cr": 821163.24,
+    "cumulative_absorption_ratio": 403.7,
+    "nifty_3y_return_pct": 19.7,
+    "avg_daily_fii_flow": -275.2,
+    "avg_daily_dii_flow": 1111.2
   },
   "daily_history_3y": [
     {
@@ -11829,18 +11829,34 @@
     },
     {
       "date": "2026-12-15",
-      "nifty_open": 25989.15,
-      "nifty_high": 26046.4,
-      "nifty_low": 25798.1,
-      "nifty_close": 25931.5,
-      "nifty_change": 9.7,
-      "nifty_change_pct": 0.04,
+      "nifty_open": 26017.2,
+      "nifty_high": 26050.2,
+      "nifty_low": 25815.25,
+      "nifty_close": 25900.6,
+      "nifty_change": -30.9,
+      "nifty_change_pct": -0.12,
       "fii_net": 1068.2,
       "dii_net": -2475.95,
       "combined_net": -1407.75,
       "cum_fii": -389589.42,
       "cum_dii": 1206989.6,
       "fii_long_ratio": 25.9,
+      "absorption_ratio": 100.0
+    },
+    {
+      "date": "2026-12-16",
+      "nifty_open": 25791.15,
+      "nifty_high": 25880.4,
+      "nifty_low": 25637.0,
+      "nifty_close": 25666.7,
+      "nifty_change": -233.9,
+      "nifty_change_pct": -0.9,
+      "fii_net": 1984.41,
+      "dii_net": -426.36,
+      "combined_net": 1558.05,
+      "cum_fii": -387605.01,
+      "cum_dii": 1206563.24,
+      "fii_long_ratio": 24.1,
       "absorption_ratio": 100.0
     }
   ],
@@ -12262,9 +12278,9 @@
         "nifty_ret": 12.61
       },
       "Dec": {
-        "fii": 1944,
-        "dii": 24972,
-        "nifty_ret": -0.39
+        "fii": 3928,
+        "dii": 24546,
+        "nifty_ret": -1.41
       }
     }
   }
