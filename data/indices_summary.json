@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:33:41.519137Z",
+  "updated_at": "2026-12-17T10:55:25.637572Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -3235,8 +3235,8 @@
       "type": "sector",
       "file": "data/sector_consumer_goods_retail.json",
       "current_value": 1243.52,
-      "prev_close": 1247.35,
-      "change_pts": -3.83,
+      "prev_close": 1247.34,
+      "change_pts": -3.82,
       "change_pct": -0.31,
       "day_open": 1246.87,
       "day_high": 1263.88,
