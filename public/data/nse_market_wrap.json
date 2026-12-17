@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T10:17:02.240213Z",
-  "market_date": "17 Dec 2026, 03:47 PM IST",
+  "updated_at": "2026-12-17T10:34:41.235458Z",
+  "market_date": "17 Dec 2026, 04:04 PM IST",
   "macro_regime": {
     "name": "CONSOLIDATION",
     "description": "Selective stock-picking regime with sideways sector rotation.",
@@ -59,9 +59,9 @@
     "volatility": {
       "realized_vol_20d_pct": 16.0,
       "realized_vol_percentile_1y": 78.0,
-      "india_vix": 14.13,
-      "india_vix_percentile_1y": 50.2,
-      "vix_minus_rv_spread": -1.89,
+      "india_vix": 14.16,
+      "india_vix_percentile_1y": 50.6,
+      "vix_minus_rv_spread": -1.86,
       "vol_environment": "CONTAINED VOLATILITY (NORMAL RISK PREMIUM)"
     },
     "conditional_stats": {
@@ -209,8 +209,8 @@
       "candles_count": 62
     },
     "india_vix_meta": {
-      "level": 14.13,
-      "percentile_1y": 50.2
+      "level": 14.16,
+      "percentile_1y": 50.6
     }
   },
   "nifty_50_summary": {
