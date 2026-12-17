@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:56:51.038965Z",
+  "updated_at": "2026-12-17T17:11:51.324492Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -2412,9 +2412,9 @@
       "name": "Auto & Ancillaries",
       "type": "sector",
       "file": "data/sector_auto_ancillaries.json",
-      "current_value": 2361.76,
+      "current_value": 2361.75,
       "prev_close": 2382.32,
-      "change_pts": -20.56,
+      "change_pts": -20.57,
       "change_pct": -0.86,
       "day_open": 2382.11,
       "day_high": 2407.3,
@@ -2424,7 +2424,7 @@
       "all_time_return_pct": 136.18,
       "returns": {
         "1d": -0.86,
-        "1w": 0.19,
+        "1w": 0.18,
         "1m": 1.77,
         "3m": 0.32,
         "6m": 12.86,
@@ -3235,8 +3235,8 @@
       "type": "sector",
       "file": "data/sector_consumer_goods_retail.json",
       "current_value": 1243.52,
-      "prev_close": 1247.35,
-      "change_pts": -3.83,
+      "prev_close": 1247.34,
+      "change_pts": -3.82,
       "change_pct": -0.31,
       "day_open": 1246.87,
       "day_high": 1263.88,
