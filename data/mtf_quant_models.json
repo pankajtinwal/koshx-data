@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:45:38.953186Z",
+  "updated_at": "2026-12-18T20:53:16.865949Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -1043,7 +1043,7 @@
           "y": 1.8,
           "ema_20": 129496.83,
           "ema_50": 127685.76,
-          "ema_200": 130176.47,
+          "ema_200": 130176.46,
           "is_bull": true,
           "quadrant": 1,
           "is_pullback_buy": false
@@ -8624,7 +8624,7 @@
           "y": -2.24,
           "half_life_days": 16.2,
           "spread_zscore": -2.24,
-          "ar1_b": 0.9581,
+          "ar1_b": 0.958,
           "is_high_elasticity": false
         },
         {
@@ -9536,7 +9536,7 @@
           "y": -0.72,
           "half_life_days": 10.0,
           "spread_zscore": -0.72,
-          "ar1_b": 0.9333,
+          "ar1_b": 0.9332,
           "is_high_elasticity": false
         },
         {
@@ -9596,7 +9596,7 @@
           "y": -0.63,
           "half_life_days": 14.5,
           "spread_zscore": -0.63,
-          "ar1_b": 0.9533,
+          "ar1_b": 0.9532,
           "is_high_elasticity": false
         },
         {
@@ -10925,9 +10925,9 @@
           "sector": "Pharmaceuticals & Healthcare",
           "price": 9628.0,
           "x": 7.7,
-          "y": 2.31,
+          "y": 2.32,
           "half_life_days": 7.7,
-          "spread_zscore": 2.31,
+          "spread_zscore": 2.32,
           "ar1_b": 0.914,
           "is_high_elasticity": false
         },
