@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:16:46.030959Z",
+  "updated_at": "2026-12-18T10:30:03.980818Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -8624,7 +8624,7 @@
           "y": -2.24,
           "half_life_days": 16.2,
           "spread_zscore": -2.24,
-          "ar1_b": 0.9581,
+          "ar1_b": 0.958,
           "is_high_elasticity": false
         },
         {
@@ -8656,9 +8656,9 @@
           "name": "Container Corporation of India Ltd",
           "sector": "Logistics & Services",
           "price": 402.35,
-          "x": 238.0,
+          "x": 238.1,
           "y": -2.12,
-          "half_life_days": 238.0,
+          "half_life_days": 238.1,
           "spread_zscore": -2.12,
           "ar1_b": 0.9971,
           "is_high_elasticity": false
@@ -9140,7 +9140,7 @@
           "y": -1.37,
           "half_life_days": 14.5,
           "spread_zscore": -1.37,
-          "ar1_b": 0.9532,
+          "ar1_b": 0.9533,
           "is_high_elasticity": false
         },
         {
@@ -9536,7 +9536,7 @@
           "y": -0.72,
           "half_life_days": 10.0,
           "spread_zscore": -0.72,
-          "ar1_b": 0.9333,
+          "ar1_b": 0.9332,
           "is_high_elasticity": false
         },
         {

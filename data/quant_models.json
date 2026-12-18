@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:16:02.281776Z",
+  "updated_at": "2026-12-18T10:29:20.480704Z",
   "total_stocks": 132,
   "models": {
     "ema": {
@@ -1777,20 +1777,6 @@
           "is_pullback_buy": false
         },
         {
-          "ticker": "KPGEL",
-          "name": "KP Green Engineering",
-          "sector": "Capital Goods & Engineering",
-          "price": 215.0,
-          "x": -13.24,
-          "y": -4.96,
-          "ema_20": 226.22,
-          "ema_50": 247.82,
-          "ema_200": 318.02,
-          "is_bull": false,
-          "quadrant": 3,
-          "is_pullback_buy": false
-        },
-        {
           "ticker": "SMLMAH",
           "name": "SML Mahindra",
           "sector": "Auto & Ancillaries",
@@ -1814,6 +1800,20 @@
           "ema_20": 174.74,
           "ema_50": 189.93,
           "ema_200": 230.89,
+          "is_bull": false,
+          "quadrant": 3,
+          "is_pullback_buy": false
+        },
+        {
+          "ticker": "KPGEL",
+          "name": "KP Green Engineering",
+          "sector": "Capital Goods & Engineering",
+          "price": 213.7,
+          "x": -13.75,
+          "y": -5.48,
+          "ema_20": 226.09,
+          "ema_50": 247.77,
+          "ema_200": 318.0,
           "is_bull": false,
           "quadrant": 3,
           "is_pullback_buy": false
@@ -1868,14 +1868,14 @@
       "y_label": "5-Day Log Return (%)",
       "regression": {
         "alpha": 0.009,
-        "beta": 0.1909,
-        "r_squared": 0.2301,
-        "std_err": 0.0606,
+        "beta": 0.1911,
+        "r_squared": 0.2309,
+        "std_err": 0.0605,
         "n": 132,
         "x_min": -0.4796,
         "x_max": 0.3181,
         "x_mean": -0.0745,
-        "ss_xx": 3.90991
+        "ss_xx": 3.91289
       },
       "stats": {
         "outlier_count": 5
@@ -1888,8 +1888,8 @@
           "price": 280.8,
           "x": 31.81,
           "y": 50.48,
-          "expected_y": 6.97,
-          "residual": 43.51,
+          "expected_y": 6.98,
+          "residual": 43.5,
           "studentized_residual": 7.36,
           "is_outlier": true
         },
@@ -1901,7 +1901,7 @@
           "x": -3.77,
           "y": 16.23,
           "expected_y": 0.18,
-          "residual": 16.05,
+          "residual": 16.06,
           "studentized_residual": 2.66,
           "is_outlier": true
         },
@@ -1912,7 +1912,7 @@
           "price": 290.2,
           "x": 23.22,
           "y": 20.26,
-          "expected_y": 5.33,
+          "expected_y": 5.34,
           "residual": 14.93,
           "studentized_residual": 2.51,
           "is_outlier": true
@@ -1960,8 +1960,8 @@
           "price": 414.4,
           "x": -25.14,
           "y": 3.11,
-          "expected_y": -3.9,
-          "residual": 7.01,
+          "expected_y": -3.91,
+          "residual": 7.02,
           "studentized_residual": 1.17,
           "is_outlier": false
         },
@@ -1985,7 +1985,7 @@
           "x": -22.24,
           "y": 2.68,
           "expected_y": -3.35,
-          "residual": 6.02,
+          "residual": 6.03,
           "studentized_residual": 1.0,
           "is_outlier": false
         },
@@ -1997,7 +1997,7 @@
           "x": -9.22,
           "y": 5.05,
           "expected_y": -0.86,
-          "residual": 5.91,
+          "residual": 5.92,
           "studentized_residual": 0.98,
           "is_outlier": false
         },
@@ -2008,8 +2008,8 @@
           "price": 648.25,
           "x": -42.01,
           "y": -1.68,
-          "expected_y": -7.12,
-          "residual": 5.44,
+          "expected_y": -7.13,
+          "residual": 5.45,
           "studentized_residual": 0.92,
           "is_outlier": false
         },
@@ -2020,8 +2020,8 @@
           "price": 560.05,
           "x": -27.72,
           "y": 1.04,
-          "expected_y": -4.39,
-          "residual": 5.43,
+          "expected_y": -4.4,
+          "residual": 5.44,
           "studentized_residual": 0.91,
           "is_outlier": false
         },
@@ -2068,9 +2068,9 @@
           "price": 621.85,
           "x": -21.75,
           "y": 1.23,
-          "expected_y": -3.25,
-          "residual": 4.48,
-          "studentized_residual": 0.74,
+          "expected_y": -3.26,
+          "residual": 4.49,
+          "studentized_residual": 0.75,
           "is_outlier": false
         },
         {
@@ -2080,20 +2080,8 @@
           "price": 572.3,
           "x": 16.57,
           "y": 8.37,
-          "expected_y": 4.06,
-          "residual": 4.31,
-          "studentized_residual": 0.72,
-          "is_outlier": false
-        },
-        {
-          "ticker": "KPGEL",
-          "name": "KP Green Engineering",
-          "sector": "Capital Goods & Engineering",
-          "price": 215.0,
-          "x": -31.72,
-          "y": -0.83,
-          "expected_y": -5.15,
-          "residual": 4.32,
+          "expected_y": 4.07,
+          "residual": 4.3,
           "studentized_residual": 0.72,
           "is_outlier": false
         },
@@ -2104,9 +2092,21 @@
           "price": 4205.7,
           "x": -47.96,
           "y": -4.4,
-          "expected_y": -8.26,
-          "residual": 3.86,
-          "studentized_residual": 0.65,
+          "expected_y": -8.27,
+          "residual": 3.87,
+          "studentized_residual": 0.66,
+          "is_outlier": false
+        },
+        {
+          "ticker": "KPGEL",
+          "name": "KP Green Engineering",
+          "sector": "Capital Goods & Engineering",
+          "price": 213.7,
+          "x": -32.32,
+          "y": -1.44,
+          "expected_y": -5.28,
+          "residual": 3.84,
+          "studentized_residual": 0.64,
           "is_outlier": false
         },
         {
@@ -2116,9 +2116,9 @@
           "price": 309.8,
           "x": -25.74,
           "y": -0.32,
-          "expected_y": -4.01,
-          "residual": 3.69,
-          "studentized_residual": 0.61,
+          "expected_y": -4.02,
+          "residual": 3.7,
+          "studentized_residual": 0.62,
           "is_outlier": false
         },
         {
@@ -2128,8 +2128,8 @@
           "price": 164.2,
           "x": -41.43,
           "y": -3.38,
-          "expected_y": -7.01,
-          "residual": 3.63,
+          "expected_y": -7.02,
+          "residual": 3.64,
           "studentized_residual": 0.61,
           "is_outlier": false
         },
@@ -2140,8 +2140,8 @@
           "price": 934.95,
           "x": -32.78,
           "y": -1.78,
-          "expected_y": -5.36,
-          "residual": 3.58,
+          "expected_y": -5.37,
+          "residual": 3.59,
           "studentized_residual": 0.6,
           "is_outlier": false
         },
@@ -2153,8 +2153,20 @@
           "x": -11.27,
           "y": 2.3,
           "expected_y": -1.25,
-          "residual": 3.55,
+          "residual": 3.56,
           "studentized_residual": 0.59,
+          "is_outlier": false
+        },
+        {
+          "ticker": "SYRMA",
+          "name": "Syrma SGS Technology",
+          "sector": "Electronics & Consumer Durables",
+          "price": 1708.5,
+          "x": -0.64,
+          "y": 4.24,
+          "expected_y": 0.78,
+          "residual": 3.47,
+          "studentized_residual": 0.58,
           "is_outlier": false
         },
         {
@@ -2176,20 +2188,8 @@
           "price": 1133.6,
           "x": -8.72,
           "y": 2.65,
-          "expected_y": -0.76,
+          "expected_y": -0.77,
           "residual": 3.42,
-          "studentized_residual": 0.57,
-          "is_outlier": false
-        },
-        {
-          "ticker": "SYRMA",
-          "name": "Syrma SGS Technology",
-          "sector": "Electronics & Consumer Durables",
-          "price": 1708.5,
-          "x": -0.64,
-          "y": 4.24,
-          "expected_y": 0.78,
-          "residual": 3.47,
           "studentized_residual": 0.57,
           "is_outlier": false
         },
@@ -2200,9 +2200,9 @@
           "price": 23045.0,
           "x": 2.44,
           "y": 4.71,
-          "expected_y": 1.37,
+          "expected_y": 1.36,
           "residual": 3.34,
-          "studentized_residual": 0.55,
+          "studentized_residual": 0.56,
           "is_outlier": false
         },
         {
@@ -2212,8 +2212,8 @@
           "price": 73.76,
           "x": -20.33,
           "y": 0.19,
-          "expected_y": -2.98,
-          "residual": 3.17,
+          "expected_y": -2.99,
+          "residual": 3.18,
           "studentized_residual": 0.53,
           "is_outlier": false
         },
@@ -2237,7 +2237,7 @@
           "x": -5.22,
           "y": 2.91,
           "expected_y": -0.1,
-          "residual": 3.0,
+          "residual": 3.01,
           "studentized_residual": 0.5,
           "is_outlier": false
         },
@@ -2260,8 +2260,8 @@
           "price": 913.6,
           "x": -27.75,
           "y": -1.7,
-          "expected_y": -4.4,
-          "residual": 2.7,
+          "expected_y": -4.41,
+          "residual": 2.71,
           "studentized_residual": 0.45,
           "is_outlier": false
         },
@@ -2272,8 +2272,8 @@
           "price": 355.55,
           "x": -35.26,
           "y": -3.17,
-          "expected_y": -5.83,
-          "residual": 2.66,
+          "expected_y": -5.84,
+          "residual": 2.67,
           "studentized_residual": 0.45,
           "is_outlier": false
         },
@@ -2284,8 +2284,8 @@
           "price": 631.9,
           "x": -18.94,
           "y": -0.06,
-          "expected_y": -2.71,
-          "residual": 2.65,
+          "expected_y": -2.72,
+          "residual": 2.66,
           "studentized_residual": 0.44,
           "is_outlier": false
         },
@@ -2308,7 +2308,7 @@
           "price": 352.05,
           "x": -15.42,
           "y": 0.56,
-          "expected_y": -2.04,
+          "expected_y": -2.05,
           "residual": 2.6,
           "studentized_residual": 0.43,
           "is_outlier": false
@@ -2320,9 +2320,9 @@
           "price": 159.48,
           "x": -26.23,
           "y": -1.68,
-          "expected_y": -4.11,
-          "residual": 2.43,
-          "studentized_residual": 0.4,
+          "expected_y": -4.12,
+          "residual": 2.44,
+          "studentized_residual": 0.41,
           "is_outlier": false
         },
         {
@@ -2333,20 +2333,8 @@
           "x": -7.53,
           "y": 1.83,
           "expected_y": -0.54,
-          "residual": 2.37,
+          "residual": 2.38,
           "studentized_residual": 0.39,
-          "is_outlier": false
-        },
-        {
-          "ticker": "KSB",
-          "name": "KSB",
-          "sector": "Capital Goods & Engineering",
-          "price": 621.45,
-          "x": -28.11,
-          "y": -2.35,
-          "expected_y": -4.47,
-          "residual": 2.11,
-          "studentized_residual": 0.35,
           "is_outlier": false
         },
         {
@@ -2356,7 +2344,19 @@
           "price": 634.1,
           "x": -34.87,
           "y": -3.64,
-          "expected_y": -5.76,
+          "expected_y": -5.77,
+          "residual": 2.13,
+          "studentized_residual": 0.36,
+          "is_outlier": false
+        },
+        {
+          "ticker": "KSB",
+          "name": "KSB",
+          "sector": "Capital Goods & Engineering",
+          "price": 621.45,
+          "x": -28.11,
+          "y": -2.35,
+          "expected_y": -4.48,
           "residual": 2.12,
           "studentized_residual": 0.35,
           "is_outlier": false
@@ -2369,7 +2369,7 @@
           "x": -7.58,
           "y": 1.36,
           "expected_y": -0.55,
-          "residual": 1.9,
+          "residual": 1.91,
           "studentized_residual": 0.32,
           "is_outlier": false
         },
@@ -2380,8 +2380,20 @@
           "price": 405.1,
           "x": -11.02,
           "y": 0.74,
-          "expected_y": -1.2,
+          "expected_y": -1.21,
           "residual": 1.95,
+          "studentized_residual": 0.32,
+          "is_outlier": false
+        },
+        {
+          "ticker": "DENTA",
+          "name": "Denta Water And Infra Solutions",
+          "sector": "Infrastructure & Construction",
+          "price": 223.36,
+          "x": -20.73,
+          "y": -1.17,
+          "expected_y": -3.06,
+          "residual": 1.9,
           "studentized_residual": 0.32,
           "is_outlier": false
         },
@@ -2410,26 +2422,14 @@
           "is_outlier": false
         },
         {
-          "ticker": "DENTA",
-          "name": "Denta Water And Infra Solutions",
-          "sector": "Infrastructure & Construction",
-          "price": 223.36,
-          "x": -20.73,
-          "y": -1.17,
-          "expected_y": -3.06,
-          "residual": 1.89,
-          "studentized_residual": 0.31,
-          "is_outlier": false
-        },
-        {
           "ticker": "GVT&D",
           "name": "GE Vernova T&D India",
           "sector": "Capital Goods & Engineering",
           "price": 4237.0,
           "x": -4.16,
           "y": 1.93,
-          "expected_y": 0.11,
-          "residual": 1.82,
+          "expected_y": 0.1,
+          "residual": 1.83,
           "studentized_residual": 0.3,
           "is_outlier": false
         },
@@ -2440,9 +2440,21 @@
           "price": 142.52,
           "x": -25.99,
           "y": -2.3,
-          "expected_y": -4.06,
-          "residual": 1.76,
+          "expected_y": -4.07,
+          "residual": 1.77,
           "studentized_residual": 0.29,
+          "is_outlier": false
+        },
+        {
+          "ticker": "BCLIND",
+          "name": "BCL Industries",
+          "sector": "Consumer Goods & Retail",
+          "price": 26.84,
+          "x": -24.06,
+          "y": -2.28,
+          "expected_y": -3.7,
+          "residual": 1.42,
+          "studentized_residual": 0.24,
           "is_outlier": false
         },
         {
@@ -2453,20 +2465,8 @@
           "x": -9.62,
           "y": 0.51,
           "expected_y": -0.94,
-          "residual": 1.45,
+          "residual": 1.46,
           "studentized_residual": 0.24,
-          "is_outlier": false
-        },
-        {
-          "ticker": "BCLIND",
-          "name": "BCL Industries",
-          "sector": "Consumer Goods & Retail",
-          "price": 26.84,
-          "x": -24.06,
-          "y": -2.28,
-          "expected_y": -3.69,
-          "residual": 1.41,
-          "studentized_residual": 0.23,
           "is_outlier": false
         },
         {
@@ -2488,8 +2488,8 @@
           "price": 223.31,
           "x": 1.81,
           "y": 2.15,
-          "expected_y": 1.25,
-          "residual": 0.9,
+          "expected_y": 1.24,
+          "residual": 0.91,
           "studentized_residual": 0.15,
           "is_outlier": false
         },
@@ -2512,8 +2512,8 @@
           "price": 3641.6,
           "x": -25.99,
           "y": -3.33,
-          "expected_y": -4.06,
-          "residual": 0.73,
+          "expected_y": -4.07,
+          "residual": 0.74,
           "studentized_residual": 0.12,
           "is_outlier": false
         },
@@ -2525,7 +2525,7 @@
           "x": 2.12,
           "y": 1.72,
           "expected_y": 1.3,
-          "residual": 0.41,
+          "residual": 0.42,
           "studentized_residual": 0.07,
           "is_outlier": false
         },
@@ -2537,7 +2537,7 @@
           "x": -15.91,
           "y": -1.88,
           "expected_y": -2.14,
-          "residual": 0.25,
+          "residual": 0.26,
           "studentized_residual": 0.04,
           "is_outlier": false
         },
@@ -2548,9 +2548,9 @@
           "price": 503.2,
           "x": -14.31,
           "y": -1.74,
-          "expected_y": -1.83,
+          "expected_y": -1.84,
           "residual": 0.09,
-          "studentized_residual": 0.01,
+          "studentized_residual": 0.02,
           "is_outlier": false
         },
         {
@@ -2578,6 +2578,18 @@
           "is_outlier": false
         },
         {
+          "ticker": "REMSONSIND",
+          "name": "Remsons Industries",
+          "sector": "Auto & Ancillaries",
+          "price": 82.1,
+          "x": -19.59,
+          "y": -3.29,
+          "expected_y": -2.85,
+          "residual": -0.45,
+          "studentized_residual": -0.07,
+          "is_outlier": false
+        },
+        {
           "ticker": "WAAREERTL",
           "name": "Waaree Renewable Technologies",
           "sector": "Renewable Energy & Utilities",
@@ -2585,7 +2597,7 @@
           "x": -20.46,
           "y": -3.44,
           "expected_y": -3.01,
-          "residual": -0.44,
+          "residual": -0.43,
           "studentized_residual": -0.07,
           "is_outlier": false
         },
@@ -2596,8 +2608,8 @@
           "price": 895.3,
           "x": -18.52,
           "y": -3.11,
-          "expected_y": -2.63,
-          "residual": -0.48,
+          "expected_y": -2.64,
+          "residual": -0.47,
           "studentized_residual": -0.08,
           "is_outlier": false
         },
@@ -2608,20 +2620,8 @@
           "price": 523.6,
           "x": -32.4,
           "y": -5.79,
-          "expected_y": -5.28,
-          "residual": -0.5,
-          "studentized_residual": -0.08,
-          "is_outlier": false
-        },
-        {
-          "ticker": "REMSONSIND",
-          "name": "Remsons Industries",
-          "sector": "Auto & Ancillaries",
-          "price": 82.1,
-          "x": -19.59,
-          "y": -3.29,
-          "expected_y": -2.84,
-          "residual": -0.45,
+          "expected_y": -5.29,
+          "residual": -0.49,
           "studentized_residual": -0.08,
           "is_outlier": false
         },
@@ -2633,7 +2633,7 @@
           "x": -11.51,
           "y": -1.88,
           "expected_y": -1.3,
-          "residual": -0.58,
+          "residual": -0.57,
           "studentized_residual": -0.1,
           "is_outlier": false
         },
@@ -2644,7 +2644,7 @@
           "price": 1732.8,
           "x": -6.26,
           "y": -0.88,
-          "expected_y": -0.29,
+          "expected_y": -0.3,
           "residual": -0.59,
           "studentized_residual": -0.1,
           "is_outlier": false
@@ -2704,8 +2704,8 @@
           "price": 436.0,
           "x": -35.47,
           "y": -7.09,
-          "expected_y": -5.87,
-          "residual": -1.22,
+          "expected_y": -5.88,
+          "residual": -1.21,
           "studentized_residual": -0.2,
           "is_outlier": false
         },
@@ -2716,8 +2716,8 @@
           "price": 628.15,
           "x": -19.67,
           "y": -4.1,
-          "expected_y": -2.85,
-          "residual": -1.25,
+          "expected_y": -2.86,
+          "residual": -1.24,
           "studentized_residual": -0.21,
           "is_outlier": false
         },
@@ -2729,7 +2729,7 @@
           "x": -15.29,
           "y": -3.37,
           "expected_y": -2.02,
-          "residual": -1.35,
+          "residual": -1.34,
           "studentized_residual": -0.22,
           "is_outlier": false
         },
@@ -2740,8 +2740,8 @@
           "price": 411.15,
           "x": -42.96,
           "y": -8.67,
-          "expected_y": -7.3,
-          "residual": -1.37,
+          "expected_y": -7.31,
+          "residual": -1.36,
           "studentized_residual": -0.23,
           "is_outlier": false
         },
@@ -2752,8 +2752,8 @@
           "price": 644.05,
           "x": -16.3,
           "y": -3.67,
-          "expected_y": -2.21,
-          "residual": -1.46,
+          "expected_y": -2.22,
+          "residual": -1.45,
           "studentized_residual": -0.24,
           "is_outlier": false
         },
@@ -2764,7 +2764,7 @@
           "price": 136.43,
           "x": -12.22,
           "y": -3.1,
-          "expected_y": -1.43,
+          "expected_y": -1.44,
           "residual": -1.67,
           "studentized_residual": -0.28,
           "is_outlier": false
@@ -2788,7 +2788,7 @@
           "price": 392.4,
           "x": -25.06,
           "y": -5.65,
-          "expected_y": -3.88,
+          "expected_y": -3.89,
           "residual": -1.76,
           "studentized_residual": -0.29,
           "is_outlier": false
@@ -2801,7 +2801,7 @@
           "x": -4.44,
           "y": -1.71,
           "expected_y": 0.05,
-          "residual": -1.77,
+          "residual": -1.76,
           "studentized_residual": -0.29,
           "is_outlier": false
         },
@@ -2824,7 +2824,7 @@
           "price": 2160.4,
           "x": -9.71,
           "y": -2.86,
-          "expected_y": -0.95,
+          "expected_y": -0.96,
           "residual": -1.9,
           "studentized_residual": -0.32,
           "is_outlier": false
@@ -2836,21 +2836,9 @@
           "price": 214.25,
           "x": -10.97,
           "y": -3.15,
-          "expected_y": -1.19,
+          "expected_y": -1.2,
           "residual": -1.95,
           "studentized_residual": -0.32,
-          "is_outlier": false
-        },
-        {
-          "ticker": "OLECTRA",
-          "name": "Olectra Greentech",
-          "sector": "Auto & Ancillaries",
-          "price": 941.8,
-          "x": -30.36,
-          "y": -6.94,
-          "expected_y": -4.9,
-          "residual": -2.04,
-          "studentized_residual": -0.34,
           "is_outlier": false
         },
         {
@@ -2861,8 +2849,20 @@
           "x": -22.5,
           "y": -5.47,
           "expected_y": -3.4,
-          "residual": -2.08,
-          "studentized_residual": -0.35,
+          "residual": -2.07,
+          "studentized_residual": -0.34,
+          "is_outlier": false
+        },
+        {
+          "ticker": "OLECTRA",
+          "name": "Olectra Greentech",
+          "sector": "Auto & Ancillaries",
+          "price": 941.8,
+          "x": -30.36,
+          "y": -6.94,
+          "expected_y": -4.9,
+          "residual": -2.03,
+          "studentized_residual": -0.34,
           "is_outlier": false
         },
         {
@@ -2872,8 +2872,8 @@
           "price": 579.35,
           "x": -6.21,
           "y": -2.37,
-          "expected_y": -0.28,
-          "residual": -2.09,
+          "expected_y": -0.29,
+          "residual": -2.08,
           "studentized_residual": -0.35,
           "is_outlier": false
         },
@@ -2897,7 +2897,7 @@
           "x": 14.98,
           "y": 1.43,
           "expected_y": 3.76,
-          "residual": -2.33,
+          "residual": -2.34,
           "studentized_residual": -0.39,
           "is_outlier": false
         },
@@ -2944,8 +2944,8 @@
           "price": 488.5,
           "x": -22.18,
           "y": -5.85,
-          "expected_y": -3.33,
-          "residual": -2.52,
+          "expected_y": -3.34,
+          "residual": -2.51,
           "studentized_residual": -0.42,
           "is_outlier": false
         },
@@ -2956,8 +2956,8 @@
           "price": 289.75,
           "x": -6.67,
           "y": -2.89,
-          "expected_y": -0.37,
-          "residual": -2.52,
+          "expected_y": -0.38,
+          "residual": -2.51,
           "studentized_residual": -0.42,
           "is_outlier": false
         },
@@ -2968,7 +2968,7 @@
           "price": 295.95,
           "x": 9.98,
           "y": 0.2,
-          "expected_y": 2.8,
+          "expected_y": 2.81,
           "residual": -2.6,
           "studentized_residual": -0.43,
           "is_outlier": false
@@ -2981,7 +2981,7 @@
           "x": 17.7,
           "y": 1.71,
           "expected_y": 4.28,
-          "residual": -2.57,
+          "residual": -2.58,
           "studentized_residual": -0.43,
           "is_outlier": false
         },
@@ -3017,7 +3017,7 @@
           "x": -15.13,
           "y": -4.76,
           "expected_y": -1.99,
-          "residual": -2.77,
+          "residual": -2.76,
           "studentized_residual": -0.46,
           "is_outlier": false
         },
@@ -3040,7 +3040,7 @@
           "price": 1087.8,
           "x": -11.02,
           "y": -4.05,
-          "expected_y": -1.2,
+          "expected_y": -1.21,
           "residual": -2.85,
           "studentized_residual": -0.47,
           "is_outlier": false
@@ -3053,7 +3053,7 @@
           "x": -2.13,
           "y": -2.44,
           "expected_y": 0.49,
-          "residual": -2.94,
+          "residual": -2.93,
           "studentized_residual": -0.49,
           "is_outlier": false
         },
@@ -3066,7 +3066,7 @@
           "y": -5.31,
           "expected_y": -2.27,
           "residual": -3.04,
-          "studentized_residual": -0.51,
+          "studentized_residual": -0.5,
           "is_outlier": false
         },
         {
@@ -3088,7 +3088,7 @@
           "price": 269.05,
           "x": -30.87,
           "y": -8.24,
-          "expected_y": -4.99,
+          "expected_y": -5.0,
           "residual": -3.24,
           "studentized_residual": -0.54,
           "is_outlier": false
@@ -3100,7 +3100,7 @@
           "price": 2949.3,
           "x": 4.11,
           "y": -1.62,
-          "expected_y": 1.69,
+          "expected_y": 1.68,
           "residual": -3.31,
           "studentized_residual": -0.55,
           "is_outlier": false
@@ -3113,7 +3113,7 @@
           "x": -6.28,
           "y": -3.69,
           "expected_y": -0.3,
-          "residual": -3.4,
+          "residual": -3.39,
           "studentized_residual": -0.56,
           "is_outlier": false
         },
@@ -3124,8 +3124,8 @@
           "price": 2330.0,
           "x": 26.79,
           "y": 2.65,
-          "expected_y": 6.01,
-          "residual": -3.36,
+          "expected_y": 6.02,
+          "residual": -3.37,
           "studentized_residual": -0.57,
           "is_outlier": false
         },
@@ -3160,8 +3160,8 @@
           "price": 397.85,
           "x": -13.32,
           "y": -5.26,
-          "expected_y": -1.64,
-          "residual": -3.62,
+          "expected_y": -1.65,
+          "residual": -3.61,
           "studentized_residual": -0.6,
           "is_outlier": false
         },
@@ -3172,8 +3172,8 @@
           "price": 1723.7,
           "x": -11.27,
           "y": -4.89,
-          "expected_y": -1.25,
-          "residual": -3.64,
+          "expected_y": -1.26,
+          "residual": -3.63,
           "studentized_residual": -0.6,
           "is_outlier": false
         },
@@ -3187,18 +3187,6 @@
           "expected_y": 1.36,
           "residual": -3.89,
           "studentized_residual": -0.65,
-          "is_outlier": false
-        },
-        {
-          "ticker": "MACPOWER",
-          "name": "Macpower CNC Machines",
-          "sector": "Capital Goods & Engineering",
-          "price": 2525.0,
-          "x": 20.38,
-          "y": 0.82,
-          "expected_y": 4.79,
-          "residual": -3.97,
-          "studentized_residual": -0.66,
           "is_outlier": false
         },
         {
@@ -3221,8 +3209,20 @@
           "x": -6.85,
           "y": -4.37,
           "expected_y": -0.41,
-          "residual": -3.97,
+          "residual": -3.96,
           "studentized_residual": -0.66,
+          "is_outlier": false
+        },
+        {
+          "ticker": "MACPOWER",
+          "name": "Macpower CNC Machines",
+          "sector": "Capital Goods & Engineering",
+          "price": 2525.0,
+          "x": 20.38,
+          "y": 0.82,
+          "expected_y": 4.79,
+          "residual": -3.97,
+          "studentized_residual": -0.67,
           "is_outlier": false
         },
         {
@@ -3232,8 +3232,8 @@
           "price": 393.9,
           "x": -16.93,
           "y": -6.36,
-          "expected_y": -2.33,
-          "residual": -4.03,
+          "expected_y": -2.34,
+          "residual": -4.02,
           "studentized_residual": -0.67,
           "is_outlier": false
         },
@@ -3244,8 +3244,8 @@
           "price": 518.7,
           "x": -6.52,
           "y": -4.56,
-          "expected_y": -0.34,
-          "residual": -4.22,
+          "expected_y": -0.35,
+          "residual": -4.21,
           "studentized_residual": -0.7,
           "is_outlier": false
         },
@@ -3256,7 +3256,7 @@
           "price": 444.5,
           "x": -13.9,
           "y": -6.28,
-          "expected_y": -1.75,
+          "expected_y": -1.76,
           "residual": -4.52,
           "studentized_residual": -0.75,
           "is_outlier": false
@@ -3268,8 +3268,8 @@
           "price": 351.15,
           "x": -36.45,
           "y": -10.65,
-          "expected_y": -6.06,
-          "residual": -4.59,
+          "expected_y": -6.07,
+          "residual": -4.58,
           "studentized_residual": -0.77,
           "is_outlier": false
         },
@@ -3316,7 +3316,7 @@
           "price": 354.3,
           "x": -22.06,
           "y": -8.82,
-          "expected_y": -3.31,
+          "expected_y": -3.32,
           "residual": -5.5,
           "studentized_residual": -0.91,
           "is_outlier": false
@@ -3353,7 +3353,7 @@
           "x": 26.44,
           "y": 0.08,
           "expected_y": 5.95,
-          "residual": -5.86,
+          "residual": -5.87,
           "studentized_residual": -0.99,
           "is_outlier": false
         },
@@ -3388,9 +3388,9 @@
           "price": 560.05,
           "x": -41.93,
           "y": -14.5,
-          "expected_y": -7.1,
-          "residual": -7.4,
-          "studentized_residual": -1.25,
+          "expected_y": -7.12,
+          "residual": -7.38,
+          "studentized_residual": -1.24,
           "is_outlier": false
         },
         {
@@ -3424,7 +3424,7 @@
           "price": 149.52,
           "x": -17.46,
           "y": -11.94,
-          "expected_y": -2.43,
+          "expected_y": -2.44,
           "residual": -9.51,
           "studentized_residual": -1.58,
           "is_outlier": false
@@ -3438,7 +3438,7 @@
           "y": -6.95,
           "expected_y": 2.93,
           "residual": -9.88,
-          "studentized_residual": -1.64,
+          "studentized_residual": -1.65,
           "is_outlier": false
         },
         {
@@ -3476,7 +3476,7 @@
         "std_v": 5.28,
         "mean_a": 0.52,
         "std_a": 3.31,
-        "rho": 0.6603,
+        "rho": 0.6604,
         "q2_inflection_count": 2
       },
       "points": [
@@ -3486,7 +3486,7 @@
           "sector": "Infrastructure & Construction",
           "price": 280.8,
           "x": 6.19,
-          "y": 10.03,
+          "y": 10.04,
           "raw_v": 31.91,
           "raw_a": 33.75,
           "mahalanobis_dist": 10.05,
@@ -3810,7 +3810,7 @@
           "name": "Bajaj Consumer Care",
           "sector": "Consumer Goods & Retail",
           "price": 355.55,
-          "x": -0.74,
+          "x": -0.73,
           "y": 0.31,
           "raw_v": -4.67,
           "raw_a": 1.55,
@@ -3849,7 +3849,7 @@
           "name": "TCI Express",
           "sector": "Logistics & Services",
           "price": 351.15,
-          "x": -1.27,
+          "x": -1.26,
           "y": -0.95,
           "raw_v": -7.47,
           "raw_a": -2.63,
@@ -3879,7 +3879,7 @@
           "y": 1.24,
           "raw_v": 4.12,
           "raw_a": 4.61,
-          "mahalanobis_dist": 1.24,
+          "mahalanobis_dist": 1.25,
           "quadrant": 1,
           "is_inflection": false
         },
@@ -3940,7 +3940,7 @@
           "name": "Marksans Pharma",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 291.4,
-          "x": 0.45,
+          "x": 0.46,
           "y": -0.42,
           "raw_v": 1.62,
           "raw_a": -0.87,
@@ -3993,7 +3993,7 @@
           "sector": "Financial Services",
           "price": 331.4,
           "x": -0.06,
-          "y": 0.69,
+          "y": 0.7,
           "raw_v": -1.09,
           "raw_a": 2.82,
           "mahalanobis_dist": 0.98,
@@ -4006,7 +4006,7 @@
           "sector": "Infrastructure & Construction",
           "price": 269.05,
           "x": -0.96,
-          "y": -0.78,
+          "y": -0.77,
           "raw_v": -5.86,
           "raw_a": -2.05,
           "mahalanobis_dist": 0.98,
@@ -4123,7 +4123,7 @@
           "sector": "Financial Services",
           "price": 319.85,
           "x": -0.86,
-          "y": -0.4,
+          "y": -0.39,
           "raw_v": -5.34,
           "raw_a": -0.79,
           "mahalanobis_dist": 0.89,
@@ -4136,7 +4136,7 @@
           "sector": "IT & Tech Services",
           "price": 669.1,
           "x": -0.79,
-          "y": -0.23,
+          "y": -0.22,
           "raw_v": -4.95,
           "raw_a": -0.23,
           "mahalanobis_dist": 0.88,
@@ -4261,6 +4261,19 @@
           "is_inflection": false
         },
         {
+          "ticker": "AVALON",
+          "name": "Avalon Technologies",
+          "sector": "Electronics & Consumer Durables",
+          "price": 2230.3,
+          "x": 0.56,
+          "y": 0.75,
+          "raw_v": 2.18,
+          "raw_a": 3.0,
+          "mahalanobis_dist": 0.76,
+          "quadrant": 1,
+          "is_inflection": false
+        },
+        {
           "ticker": "TALBROAUTO",
           "name": "Talbros Automotive Components",
           "sector": "Auto & Ancillaries",
@@ -4271,32 +4284,6 @@
           "raw_a": -1.39,
           "mahalanobis_dist": 0.76,
           "quadrant": 3,
-          "is_inflection": false
-        },
-        {
-          "ticker": "AVALON",
-          "name": "Avalon Technologies",
-          "sector": "Electronics & Consumer Durables",
-          "price": 2230.3,
-          "x": 0.56,
-          "y": 0.75,
-          "raw_v": 2.18,
-          "raw_a": 3.0,
-          "mahalanobis_dist": 0.75,
-          "quadrant": 1,
-          "is_inflection": false
-        },
-        {
-          "ticker": "KPGEL",
-          "name": "KP Green Engineering",
-          "sector": "Capital Goods & Engineering",
-          "price": 215.0,
-          "x": -0.3,
-          "y": 0.31,
-          "raw_v": -2.38,
-          "raw_a": 1.55,
-          "mahalanobis_dist": 0.75,
-          "quadrant": 2,
           "is_inflection": false
         },
         {
@@ -4339,6 +4326,19 @@
           "is_inflection": false
         },
         {
+          "ticker": "KPGEL",
+          "name": "KP Green Engineering",
+          "sector": "Capital Goods & Engineering",
+          "price": 213.7,
+          "x": -0.36,
+          "y": 0.22,
+          "raw_v": -2.68,
+          "raw_a": 1.25,
+          "mahalanobis_dist": 0.71,
+          "quadrant": 2,
+          "is_inflection": false
+        },
+        {
           "ticker": "NYKAA",
           "name": "FSN E-Commerce Ventures",
           "sector": "Consumer Goods & Retail",
@@ -4378,6 +4378,19 @@
           "is_inflection": false
         },
         {
+          "ticker": "SUDARSCHEM",
+          "name": "Sudarshan Chemical Industries",
+          "sector": "Chemicals & Materials",
+          "price": 1133.6,
+          "x": 0.18,
+          "y": 0.61,
+          "raw_v": 0.14,
+          "raw_a": 2.55,
+          "mahalanobis_dist": 0.69,
+          "quadrant": 1,
+          "is_inflection": false
+        },
+        {
           "ticker": "GABRIEL",
           "name": "Gabriel India",
           "sector": "Auto & Ancillaries",
@@ -4391,15 +4404,15 @@
           "is_inflection": false
         },
         {
-          "ticker": "SUDARSCHEM",
-          "name": "Sudarshan Chemical Industries",
+          "ticker": "ASHAPURMIN",
+          "name": "Ashapura Minechem",
           "sector": "Chemicals & Materials",
-          "price": 1133.6,
-          "x": 0.18,
-          "y": 0.61,
-          "raw_v": 0.14,
-          "raw_a": 2.55,
-          "mahalanobis_dist": 0.68,
+          "price": 414.4,
+          "x": 0.25,
+          "y": 0.63,
+          "raw_v": 0.56,
+          "raw_a": 2.6,
+          "mahalanobis_dist": 0.67,
           "quadrant": 1,
           "is_inflection": false
         },
@@ -4443,29 +4456,29 @@
           "is_inflection": false
         },
         {
-          "ticker": "ASHAPURMIN",
-          "name": "Ashapura Minechem",
-          "sector": "Chemicals & Materials",
-          "price": 414.4,
-          "x": 0.25,
-          "y": 0.63,
-          "raw_v": 0.56,
-          "raw_a": 2.6,
-          "mahalanobis_dist": 0.66,
-          "quadrant": 1,
-          "is_inflection": false
-        },
-        {
           "ticker": "FCL",
           "name": "Fineotex Chemical",
           "sector": "Chemicals & Materials",
           "price": 47.65,
           "x": 0.52,
-          "y": 0.64,
+          "y": 0.65,
           "raw_v": 1.98,
           "raw_a": 2.66,
           "mahalanobis_dist": 0.66,
           "quadrant": 1,
+          "is_inflection": false
+        },
+        {
+          "ticker": "GUJTHEM",
+          "name": "Gujarat Themis Biosyn",
+          "sector": "Pharmaceuticals & Healthcare",
+          "price": 352.05,
+          "x": -0.1,
+          "y": 0.41,
+          "raw_v": -1.32,
+          "raw_a": 1.88,
+          "mahalanobis_dist": 0.65,
+          "quadrant": 2,
           "is_inflection": false
         },
         {
@@ -4479,19 +4492,6 @@
           "raw_a": -0.18,
           "mahalanobis_dist": 0.65,
           "quadrant": 4,
-          "is_inflection": false
-        },
-        {
-          "ticker": "GUJTHEM",
-          "name": "Gujarat Themis Biosyn",
-          "sector": "Pharmaceuticals & Healthcare",
-          "price": 352.05,
-          "x": -0.1,
-          "y": 0.41,
-          "raw_v": -1.32,
-          "raw_a": 1.88,
-          "mahalanobis_dist": 0.64,
-          "quadrant": 2,
           "is_inflection": false
         },
         {
@@ -4577,7 +4577,7 @@
           "name": "Windlas Biotech",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 895.3,
-          "x": -0.47,
+          "x": -0.46,
           "y": -0.1,
           "raw_v": -3.24,
           "raw_a": 0.18,
@@ -4604,7 +4604,7 @@
           "sector": "Pharmaceuticals & Healthcare",
           "price": 934.95,
           "x": -0.34,
-          "y": 0.08,
+          "y": 0.09,
           "raw_v": -2.57,
           "raw_a": 0.8,
           "mahalanobis_dist": 0.53,
@@ -4760,7 +4760,7 @@
           "sector": "Capital Goods & Engineering",
           "price": 3641.6,
           "x": -0.32,
-          "y": -0.41,
+          "y": -0.4,
           "raw_v": -2.45,
           "raw_a": -0.82,
           "mahalanobis_dist": 0.41,
@@ -4937,6 +4937,19 @@
           "is_inflection": false
         },
         {
+          "ticker": "REDINGTON",
+          "name": "Redington",
+          "sector": "Logistics & Services",
+          "price": 309.8,
+          "x": -0.11,
+          "y": 0.15,
+          "raw_v": -1.35,
+          "raw_a": 1.03,
+          "mahalanobis_dist": 0.32,
+          "quadrant": 2,
+          "is_inflection": false
+        },
+        {
           "ticker": "PAISALO",
           "name": "Paisalo Digital",
           "sector": "Financial Services",
@@ -4963,19 +4976,6 @@
           "is_inflection": false
         },
         {
-          "ticker": "REDINGTON",
-          "name": "Redington",
-          "sector": "Logistics & Services",
-          "price": 309.8,
-          "x": -0.11,
-          "y": 0.15,
-          "raw_v": -1.35,
-          "raw_a": 1.03,
-          "mahalanobis_dist": 0.31,
-          "quadrant": 2,
-          "is_inflection": false
-        },
-        {
           "ticker": "QPOWER",
           "name": "Quality Power Electrical Equipments",
           "sector": "Capital Goods & Engineering",
@@ -4985,6 +4985,19 @@
           "raw_v": 0.76,
           "raw_a": 1.28,
           "mahalanobis_dist": 0.3,
+          "quadrant": 1,
+          "is_inflection": false
+        },
+        {
+          "ticker": "MACPOWER",
+          "name": "Macpower CNC Machines",
+          "sector": "Capital Goods & Engineering",
+          "price": 2525.0,
+          "x": 0.05,
+          "y": 0.25,
+          "raw_v": -0.51,
+          "raw_a": 1.33,
+          "mahalanobis_dist": 0.29,
           "quadrant": 1,
           "is_inflection": false
         },
@@ -5002,24 +5015,11 @@
           "is_inflection": false
         },
         {
-          "ticker": "MACPOWER",
-          "name": "Macpower CNC Machines",
-          "sector": "Capital Goods & Engineering",
-          "price": 2525.0,
-          "x": 0.05,
-          "y": 0.25,
-          "raw_v": -0.51,
-          "raw_a": 1.33,
-          "mahalanobis_dist": 0.28,
-          "quadrant": 1,
-          "is_inflection": false
-        },
-        {
           "ticker": "ANUP",
           "name": "The Anup Engineering",
           "sector": "Capital Goods & Engineering",
           "price": 1717.6,
-          "x": 0.13,
+          "x": 0.14,
           "y": -0.09,
           "raw_v": -0.07,
           "raw_a": 0.24,
@@ -5033,7 +5033,7 @@
           "sector": "Consumer Goods & Retail",
           "price": 26.84,
           "x": -0.22,
-          "y": -0.25,
+          "y": -0.24,
           "raw_v": -1.97,
           "raw_a": -0.29,
           "mahalanobis_dist": 0.26,
@@ -5067,19 +5067,6 @@
           "is_inflection": false
         },
         {
-          "ticker": "MOSCHIP",
-          "name": "Moschip Technologies",
-          "sector": "IT & Tech Services",
-          "price": 159.48,
-          "x": -0.22,
-          "y": -0.08,
-          "raw_v": -1.94,
-          "raw_a": 0.27,
-          "mahalanobis_dist": 0.24,
-          "quadrant": 3,
-          "is_inflection": false
-        },
-        {
           "ticker": "BLUESTARCO",
           "name": "Blue Star",
           "sector": "Electronics & Consumer Durables",
@@ -5088,8 +5075,21 @@
           "y": 0.23,
           "raw_v": 0.15,
           "raw_a": 1.29,
-          "mahalanobis_dist": 0.23,
+          "mahalanobis_dist": 0.24,
           "quadrant": 1,
+          "is_inflection": false
+        },
+        {
+          "ticker": "MOSCHIP",
+          "name": "Moschip Technologies",
+          "sector": "IT & Tech Services",
+          "price": 159.48,
+          "x": -0.22,
+          "y": -0.07,
+          "raw_v": -1.94,
+          "raw_a": 0.27,
+          "mahalanobis_dist": 0.24,
+          "quadrant": 3,
           "is_inflection": false
         },
         {
@@ -5236,10 +5236,10 @@
           "name": "Monte Carlo Fashions",
           "sector": "Consumer Goods & Retail",
           "price": 453.5,
-          "x": 10.5,
-          "y": -2.74,
-          "half_life_days": 10.5,
-          "spread_zscore": -2.74,
+          "x": 10.4,
+          "y": -2.73,
+          "half_life_days": 10.4,
+          "spread_zscore": -2.73,
           "ar1_b": 0.9358,
           "is_high_elasticity": false
         },
@@ -5272,9 +5272,9 @@
           "name": "Anand Rathi Share & Stock Brokers",
           "sector": "Financial Services",
           "price": 444.5,
-          "x": 13.6,
+          "x": 13.5,
           "y": -2.3,
-          "half_life_days": 13.6,
+          "half_life_days": 13.5,
           "spread_zscore": -2.3,
           "ar1_b": 0.9501,
           "is_high_elasticity": false
@@ -5285,9 +5285,9 @@
           "sector": "Consumer Goods & Retail",
           "price": 214.25,
           "x": 4.7,
-          "y": -2.25,
+          "y": -2.24,
           "half_life_days": 4.7,
-          "spread_zscore": -2.25,
+          "spread_zscore": -2.24,
           "ar1_b": 0.8636,
           "is_high_elasticity": true
         },
@@ -5333,9 +5333,9 @@
           "sector": "Logistics & Services",
           "price": 1087.8,
           "x": 24.1,
-          "y": -2.05,
+          "y": -2.04,
           "half_life_days": 24.1,
-          "spread_zscore": -2.05,
+          "spread_zscore": -2.04,
           "ar1_b": 0.9717,
           "is_high_elasticity": false
         },
@@ -5344,9 +5344,9 @@
           "name": "Datamatics Global Services",
           "sector": "IT & Tech Services",
           "price": 669.1,
-          "x": 27.8,
+          "x": 27.7,
           "y": -1.97,
-          "half_life_days": 27.8,
+          "half_life_days": 27.7,
           "spread_zscore": -1.97,
           "ar1_b": 0.9753,
           "is_high_elasticity": false
@@ -5356,9 +5356,9 @@
           "name": "EMS",
           "sector": "Infrastructure & Construction",
           "price": 269.05,
-          "x": 110.1,
+          "x": 110.0,
           "y": -1.92,
-          "half_life_days": 110.1,
+          "half_life_days": 110.0,
           "spread_zscore": -1.92,
           "ar1_b": 0.9937,
           "is_high_elasticity": false
@@ -5388,18 +5388,6 @@
           "is_high_elasticity": false
         },
         {
-          "ticker": "BAJAJCON",
-          "name": "Bajaj Consumer Care",
-          "sector": "Consumer Goods & Retail",
-          "price": 355.55,
-          "x": 43.1,
-          "y": -1.84,
-          "half_life_days": 43.1,
-          "spread_zscore": -1.84,
-          "ar1_b": 0.984,
-          "is_high_elasticity": false
-        },
-        {
           "ticker": "RISHABH",
           "name": "Rishabh Instruments",
           "sector": "Capital Goods & Engineering",
@@ -5409,6 +5397,18 @@
           "half_life_days": 21.0,
           "spread_zscore": -1.83,
           "ar1_b": 0.9675,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "BAJAJCON",
+          "name": "Bajaj Consumer Care",
+          "sector": "Consumer Goods & Retail",
+          "price": 355.55,
+          "x": 43.1,
+          "y": -1.83,
+          "half_life_days": 43.1,
+          "spread_zscore": -1.83,
+          "ar1_b": 0.984,
           "is_high_elasticity": false
         },
         {
@@ -5439,12 +5439,12 @@
           "ticker": "KPGEL",
           "name": "KP Green Engineering",
           "sector": "Capital Goods & Engineering",
-          "price": 215.0,
-          "x": 23.0,
-          "y": -1.71,
-          "half_life_days": 23.0,
-          "spread_zscore": -1.71,
-          "ar1_b": 0.9703,
+          "price": 213.7,
+          "x": 23.5,
+          "y": -1.75,
+          "half_life_days": 23.5,
+          "spread_zscore": -1.75,
+          "ar1_b": 0.9709,
           "is_high_elasticity": false
         },
         {
@@ -5452,9 +5452,9 @@
           "name": "KSB",
           "sector": "Capital Goods & Engineering",
           "price": 621.45,
-          "x": 51.4,
+          "x": 51.3,
           "y": -1.64,
-          "half_life_days": 51.4,
+          "half_life_days": 51.3,
           "spread_zscore": -1.64,
           "ar1_b": 0.9866,
           "is_high_elasticity": false
@@ -5516,7 +5516,7 @@
           "y": -1.52,
           "half_life_days": 50.4,
           "spread_zscore": -1.52,
-          "ar1_b": 0.9864,
+          "ar1_b": 0.9863,
           "is_high_elasticity": false
         },
         {
@@ -5584,9 +5584,9 @@
           "name": "CMS Info Systems",
           "sector": "Financial Services",
           "price": 200.93,
-          "x": 30.1,
+          "x": 30.0,
           "y": -1.43,
-          "half_life_days": 30.1,
+          "half_life_days": 30.0,
           "spread_zscore": -1.43,
           "ar1_b": 0.9772,
           "is_high_elasticity": false
@@ -5780,7 +5780,7 @@
           "y": -1.0,
           "half_life_days": 5.1,
           "spread_zscore": -1.0,
-          "ar1_b": 0.8723,
+          "ar1_b": 0.8722,
           "is_high_elasticity": false
         },
         {
@@ -5800,10 +5800,10 @@
           "name": "Pricol",
           "sector": "Auto & Ancillaries",
           "price": 631.9,
-          "x": 12.6,
-          "y": -0.94,
-          "half_life_days": 12.6,
-          "spread_zscore": -0.94,
+          "x": 12.5,
+          "y": -0.93,
+          "half_life_days": 12.5,
+          "spread_zscore": -0.93,
           "ar1_b": 0.9463,
           "is_high_elasticity": false
         },
@@ -5864,7 +5864,7 @@
           "y": -0.7,
           "half_life_days": 19.2,
           "spread_zscore": -0.7,
-          "ar1_b": 0.9646,
+          "ar1_b": 0.9645,
           "is_high_elasticity": false
         },
         {
@@ -6012,18 +6012,6 @@
           "is_high_elasticity": false
         },
         {
-          "ticker": "SAGILITY",
-          "name": "Sagility",
-          "sector": "IT & Tech Services",
-          "price": 43.05,
-          "x": 6.6,
-          "y": -0.15,
-          "half_life_days": 6.6,
-          "spread_zscore": -0.15,
-          "ar1_b": 0.9008,
-          "is_high_elasticity": false
-        },
-        {
           "ticker": "MARKSANS",
           "name": "Marksans Pharma",
           "sector": "Pharmaceuticals & Healthcare",
@@ -6033,6 +6021,18 @@
           "half_life_days": 12.4,
           "spread_zscore": -0.14,
           "ar1_b": 0.9455,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "SAGILITY",
+          "name": "Sagility",
+          "sector": "IT & Tech Services",
+          "price": 43.05,
+          "x": 6.6,
+          "y": -0.14,
+          "half_life_days": 6.6,
+          "spread_zscore": -0.14,
+          "ar1_b": 0.9008,
           "is_high_elasticity": false
         },
         {
@@ -6188,7 +6188,7 @@
           "y": 0.19,
           "half_life_days": 20.4,
           "spread_zscore": 0.19,
-          "ar1_b": 0.9666,
+          "ar1_b": 0.9667,
           "is_high_elasticity": false
         },
         {
@@ -6296,7 +6296,7 @@
           "y": 0.47,
           "half_life_days": 8.1,
           "spread_zscore": 0.47,
-          "ar1_b": 0.9176,
+          "ar1_b": 0.9177,
           "is_high_elasticity": false
         },
         {
@@ -6344,7 +6344,7 @@
           "y": 0.7,
           "half_life_days": 14.7,
           "spread_zscore": 0.7,
-          "ar1_b": 0.9539,
+          "ar1_b": 0.954,
           "is_high_elasticity": false
         },
         {
@@ -6392,7 +6392,7 @@
           "y": 1.16,
           "half_life_days": 13.3,
           "spread_zscore": 1.16,
-          "ar1_b": 0.9492,
+          "ar1_b": 0.9493,
           "is_high_elasticity": false
         },
         {
@@ -6536,7 +6536,7 @@
           "y": 1.58,
           "half_life_days": 15.8,
           "spread_zscore": 1.58,
-          "ar1_b": 0.957,
+          "ar1_b": 0.9571,
           "is_high_elasticity": false
         },
         {
@@ -6548,7 +6548,7 @@
           "y": 1.58,
           "half_life_days": 6.2,
           "spread_zscore": 1.58,
-          "ar1_b": 0.894,
+          "ar1_b": 0.8941,
           "is_high_elasticity": false
         },
         {
@@ -6568,9 +6568,9 @@
           "name": "Acutaas Chemicals",
           "sector": "Chemicals & Materials",
           "price": 4253.6,
-          "x": 57.6,
+          "x": 57.7,
           "y": 1.71,
-          "half_life_days": 57.6,
+          "half_life_days": 57.7,
           "spread_zscore": 1.71,
           "ar1_b": 0.988,
           "is_high_elasticity": false
@@ -6604,9 +6604,9 @@
           "name": "Indegene",
           "sector": "IT & Tech Services",
           "price": 701.55,
-          "x": 101.1,
+          "x": 101.2,
           "y": 1.78,
-          "half_life_days": 101.1,
+          "half_life_days": 101.2,
           "spread_zscore": 1.78,
           "ar1_b": 0.9932,
           "is_high_elasticity": false
@@ -6620,7 +6620,7 @@
           "y": 1.83,
           "half_life_days": 52.8,
           "spread_zscore": 1.83,
-          "ar1_b": 0.9869,
+          "ar1_b": 0.987,
           "is_high_elasticity": false
         },
         {
@@ -6664,9 +6664,9 @@
           "name": "Aurobindo Pharma",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 1929.4,
-          "x": 74.9,
+          "x": 75.0,
           "y": 2.08,
-          "half_life_days": 74.9,
+          "half_life_days": 75.0,
           "spread_zscore": 2.08,
           "ar1_b": 0.9908,
           "is_high_elasticity": false
@@ -6688,9 +6688,9 @@
           "name": "Sharda Motor Industries",
           "sector": "Auto & Ancillaries",
           "price": 1113.6,
-          "x": 192.5,
+          "x": 193.1,
           "y": 2.14,
-          "half_life_days": 192.5,
+          "half_life_days": 193.1,
           "spread_zscore": 2.14,
           "ar1_b": 0.9964,
           "is_high_elasticity": false
@@ -6700,9 +6700,9 @@
           "name": "Safari Industries (India)",
           "sector": "Consumer Goods & Retail",
           "price": 1742.4,
-          "x": 68.8,
+          "x": 68.9,
           "y": 2.2,
-          "half_life_days": 68.8,
+          "half_life_days": 68.9,
           "spread_zscore": 2.2,
           "ar1_b": 0.99,
           "is_high_elasticity": false
@@ -6736,9 +6736,9 @@
           "name": "Honasa Consumer",
           "sector": "Consumer Goods & Retail",
           "price": 572.3,
-          "x": 74.7,
+          "x": 74.8,
           "y": 2.73,
-          "half_life_days": 74.7,
+          "half_life_days": 74.8,
           "spread_zscore": 2.73,
           "ar1_b": 0.9908,
           "is_high_elasticity": false
@@ -6772,9 +6772,9 @@
           "name": "BLS International Services",
           "sector": "Logistics & Services",
           "price": 290.2,
-          "x": 48.3,
+          "x": 48.4,
           "y": 3.79,
-          "half_life_days": 48.3,
+          "half_life_days": 48.4,
           "spread_zscore": 3.79,
           "ar1_b": 0.9858,
           "is_high_elasticity": false
@@ -6788,7 +6788,7 @@
           "y": 6.36,
           "half_life_days": 4.4,
           "spread_zscore": 6.36,
-          "ar1_b": 0.8558,
+          "ar1_b": 0.8557,
           "is_high_elasticity": false
         }
       ]
@@ -7769,11 +7769,11 @@
           "ticker": "KPGEL",
           "name": "KP Green Engineering",
           "sector": "Capital Goods & Engineering",
-          "price": 215.0,
+          "price": 213.7,
           "x": 0.576,
-          "y": -15.5,
+          "y": -16.0,
           "hurst_exponent": 0.576,
-          "dist_50_sma": -15.5,
+          "dist_50_sma": -16.0,
           "regime": "trending",
           "is_anti_fade": false,
           "is_persist_breakout": false
