@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:01:19.847203Z",
+  "updated_at": "2026-12-18T10:03:50.998445Z",
   "total_stocks": 132,
   "models": {
     "ema": {
@@ -6760,9 +6760,9 @@
           "name": "Minda Corporation",
           "sector": "Auto & Ancillaries",
           "price": 828.0,
-          "x": 195.4,
+          "x": 195.3,
           "y": 3.47,
-          "half_life_days": 195.4,
+          "half_life_days": 195.3,
           "spread_zscore": 3.47,
           "ar1_b": 0.9965,
           "is_high_elasticity": false

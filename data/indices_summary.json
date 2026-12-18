@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:01:19.618956Z",
+  "updated_at": "2026-12-18T10:03:50.738036Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -4618,12 +4618,12 @@
       "name": "Pharmaceuticals & Healthcare",
       "type": "sector",
       "file": "data/sector_pharmaceuticals_healthcare.json",
-      "current_value": 2498.29,
+      "current_value": 2498.3,
       "prev_close": 2451.97,
-      "change_pts": 46.32,
+      "change_pts": 46.33,
       "change_pct": 1.89,
       "day_open": 2457.01,
-      "day_high": 2522.37,
+      "day_high": 2522.38,
       "day_low": 2430.57,
       "high_52w": 2539.61,
       "low_52w": 1420.97,
