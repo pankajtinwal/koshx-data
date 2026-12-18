@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:30:20.321621Z",
+  "updated_at": "2026-12-18T16:44:50.266194Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -3027,8 +3027,8 @@
       "type": "sector",
       "file": "data/sector_chemicals_materials.json",
       "current_value": 2449.94,
-      "prev_close": 2443.54,
-      "change_pts": 6.4,
+      "prev_close": 2443.53,
+      "change_pts": 6.41,
       "change_pct": 0.26,
       "day_open": 2450.66,
       "day_high": 2508.2,
