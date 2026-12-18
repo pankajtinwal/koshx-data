@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:11:51.330196Z",
+  "updated_at": "2026-12-18T03:31:35.411894Z",
   "timeframes": [
     "1D",
     "1W",
@@ -324,7 +324,7 @@
       "constituents_count": 15,
       "returns": {
         "1d": -0.86,
-        "1w": 0.18,
+        "1w": 0.19,
         "1m": 1.77,
         "3m": 0.32,
         "6m": 12.86,
@@ -983,7 +983,7 @@
           "name": "Choice International",
           "exchange": "NSE",
           "sector": "Financial Services",
-          "latest_close": 773.25,
+          "latest_close": 386.62,
           "change_pct": -2.1,
           "weight_pct": 7.69,
           "returns": {
@@ -993,7 +993,7 @@
             "3m": 4.78,
             "6m": 9.29,
             "1y": 0.38,
-            "3y": 248.67
+            "3y": 248.65
           }
         },
         {
@@ -1618,7 +1618,7 @@
         "1w": -2.25,
         "1m": -2.04,
         "3m": -3.47,
-        "6m": 0.95,
+        "6m": 0.96,
         "1y": 26.43,
         "3y": 144.35
       },

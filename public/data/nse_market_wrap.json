@@ -1,43 +1,43 @@
 {
-  "updated_at": "2026-12-17T17:12:40.324355Z",
-  "market_date": "17 Dec 2026, 10:42 PM IST",
+  "updated_at": "2026-12-18T03:32:25.022703Z",
+  "market_date": "18 Dec 2026, 09:02 AM IST",
   "macro_regime": {
     "name": "CONSOLIDATION",
     "description": "Selective stock-picking regime with sideways sector rotation.",
-    "cap_vs_equal_weight_divergence": 0.27,
+    "cap_vs_equal_weight_divergence": 0.26,
     "nifty_cap_weighted_1w": -0.23,
-    "nifty_equal_weighted_1w": -0.5,
+    "nifty_equal_weighted_1w": -0.49,
     "timeframes": {
       "1d": {
         "name": "CONSOLIDATION",
         "description": "Selective stock-picking regime with sideways sector rotation.",
-        "cap_vs_equal_weight_divergence": 0.24,
+        "cap_vs_equal_weight_divergence": 0.05,
         "nifty_cap_weighted": 0.04,
-        "nifty_equal_weighted": -0.2,
+        "nifty_equal_weighted": -0.01,
         "quant_bullets": [
-          "Nifty 50 closed +0.04% with 19 advances vs 28 declines.",
-          "Cap-weighted divergence stands at +0.24%, indicating broad participation.",
+          "Nifty 50 closed +0.04% with 15 advances vs 17 declines.",
+          "Cap-weighted divergence stands at +0.05%, indicating broad participation.",
           "Constituent breadth: 74% of stocks trade above 50 DMA, indicating defensive regime."
         ]
       },
       "1w": {
         "name": "CONSOLIDATION",
         "description": "Selective stock-picking regime with sideways sector rotation.",
-        "cap_vs_equal_weight_divergence": 0.27,
+        "cap_vs_equal_weight_divergence": 0.26,
         "nifty_cap_weighted": -0.23,
-        "nifty_equal_weighted": -0.5,
+        "nifty_equal_weighted": -0.49,
         "quant_bullets": [
           "Nifty 50 delivered -0.23% over the past 5 sessions under CONSOLIDATION.",
           "Index sits +4.97% below 50 DMA (24445) and +6.87% below 200 DMA (24011).",
-          "Top sector rotation led by Nifty Pharma (+4.14%), lagging sector Nifty PSU Bank (-5.13%)."
+          "Top sector rotation led by Nifty Pharma (+4.00%), lagging sector Nifty PSU Bank (-5.13%)."
         ]
       },
       "1m": {
         "name": "CONSOLIDATION",
         "description": "Selective stock-picking regime with sideways sector rotation.",
-        "cap_vs_equal_weight_divergence": 0.31,
+        "cap_vs_equal_weight_divergence": 0.02,
         "nifty_cap_weighted": 1.07,
-        "nifty_equal_weighted": 0.76,
+        "nifty_equal_weighted": 1.05,
         "quant_bullets": [
           "Month-to-date Nifty 50 return stands at +1.07%.",
           "Current drawdown from 52W ATH (26373) is -2.70% over 234 sessions.",
@@ -59,9 +59,9 @@
     "volatility": {
       "realized_vol_20d_pct": 16.0,
       "realized_vol_percentile_1y": 78.0,
-      "india_vix": 14.16,
-      "india_vix_percentile_1y": 50.6,
-      "vix_minus_rv_spread": -1.86,
+      "india_vix": 14.58,
+      "india_vix_percentile_1y": 55.3,
+      "vix_minus_rv_spread": -1.44,
       "vol_environment": "CONTAINED VOLATILITY (NORMAL RISK PREMIUM)"
     },
     "conditional_stats": {
@@ -77,7 +77,7 @@
     }
   },
   "breadth_suite": {
-    "pct_above_20_dma": 40.0,
+    "pct_above_20_dma": 50.0,
     "pct_above_50_dma": 74.0,
     "pct_above_200_dma": 68.0,
     "highs_52w": 5,
@@ -89,7 +89,7 @@
       "description": "Index trajectory and constituent moving averages in alignment."
     },
     "dispersion": {
-      "cross_sectional_dispersion_pct": 1.07,
+      "cross_sectional_dispersion_pct": 0.98,
       "pairwise_correlation": 0.68,
       "regime_classification": "MACRO BETA TIDE (HIGH CORRELATION)",
       "description": "Low pairwise correlation indicates single-stock idiosyncratic alpha is outperforming index beta."
@@ -99,8 +99,8 @@
     "ath_level": 26373.2,
     "drawdown_pct": -2.7,
     "days_in_drawdown": 234,
-    "pct_stocks_in_10pct_drawdown": 56.0,
-    "pct_stocks_in_20pct_drawdown": 30.0,
+    "pct_stocks_in_10pct_drawdown": 52.0,
+    "pct_stocks_in_20pct_drawdown": 28.0,
     "historical_severity_rank": "Cyclical Correction (-2.7% pullback from ATH 26373)"
   },
   "koshx_model_consensus": {
@@ -199,18 +199,18 @@
     },
     "nifty_pharma": {
       "symbol": "^CNXPHARMA",
-      "close": 31231.5,
-      "change_pts": 449.55,
-      "return_1d": 1.46,
-      "return_1w": 3.21,
-      "return_1m": 10.92,
-      "high_1w": 31306.75,
+      "close": 30808.05,
+      "change_pts": 26.1,
+      "return_1d": 0.08,
+      "return_1w": 1.37,
+      "return_1m": 9.64,
+      "high_1w": 31188.35,
       "low_1w": 30040.15,
-      "candles_count": 62
+      "candles_count": 61
     },
     "india_vix_meta": {
-      "level": 14.16,
-      "percentile_1y": 50.6
+      "level": 14.58,
+      "percentile_1y": 55.3
     }
   },
   "nifty_50_summary": {
@@ -226,9 +226,9 @@
     "breadth_pct": 46.0,
     "breadth": {
       "1d": {
-        "advances": 19,
-        "declines": 28,
-        "breadth_pct": 38.0
+        "advances": 15,
+        "declines": 17,
+        "breadth_pct": 30.0
       },
       "1w": {
         "advances": 23,
@@ -236,9 +236,9 @@
         "breadth_pct": 46.0
       },
       "1m": {
-        "advances": 26,
-        "declines": 24,
-        "breadth_pct": 52.0
+        "advances": 29,
+        "declines": 21,
+        "breadth_pct": 58.0
       }
     },
     "top_gainers": [
@@ -273,34 +273,19 @@
         "point_impact_1m": 31.59
       },
       {
-        "ticker": "JSWENERGY",
-        "name": "JSW Energy Ltd",
-        "sector": "Power & Energy",
-        "weight": 0.6,
-        "close": 495.0,
-        "change_pts": 1.95,
-        "return_1d": 0.4,
-        "return_1w": 3.49,
-        "return_1m": -3.86,
-        "point_impact": 5.37,
-        "point_impact_1d": 0.62,
-        "point_impact_1w": 5.37,
-        "point_impact_1m": -5.94
-      },
-      {
-        "ticker": "APOLLOHOSP",
-        "name": "Apollo Hospitals Enterprise",
-        "sector": "Pharma & Healthcare",
-        "weight": 0.7,
-        "close": 9575.5,
-        "change_pts": 9.5,
-        "return_1d": 0.1,
-        "return_1w": 3.24,
-        "return_1m": 9.91,
-        "point_impact": 5.82,
-        "point_impact_1d": 0.18,
-        "point_impact_1w": 5.82,
-        "point_impact_1m": 17.8
+        "ticker": "M&M",
+        "name": "Mahindra & Mahindra",
+        "sector": "Automobile",
+        "weight": 2.6,
+        "close": 3489.2,
+        "change_pts": -0.0,
+        "return_1d": -0.0,
+        "return_1w": 3.66,
+        "return_1m": 4.5,
+        "point_impact": 24.42,
+        "point_impact_1d": -0.0,
+        "point_impact_1w": 24.42,
+        "point_impact_1m": 30.02
       },
       {
         "ticker": "HDFCBANK",
@@ -318,19 +303,49 @@
         "point_impact_1m": 226.63
       },
       {
-        "ticker": "M&M",
-        "name": "Mahindra & Mahindra",
+        "ticker": "EICHERMOT",
+        "name": "Eicher Motors Ltd",
         "sector": "Automobile",
-        "weight": 2.6,
-        "close": 3492.4,
-        "change_pts": 3.2,
-        "return_1d": 0.09,
-        "return_1w": 2.54,
-        "return_1m": 2.75,
-        "point_impact": 16.95,
-        "point_impact_1d": 0.6,
-        "point_impact_1w": 16.95,
-        "point_impact_1m": 18.35
+        "weight": 1.0,
+        "close": 8430.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": 2.44,
+        "return_1m": 10.94,
+        "point_impact": 6.26,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": 6.26,
+        "point_impact_1m": 28.07
+      },
+      {
+        "ticker": "BAJAJFINSV",
+        "name": "Bajaj Finserv Ltd",
+        "sector": "Banking & Financials",
+        "weight": 1.1,
+        "close": 1872.4,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": 2.26,
+        "return_1m": 1.31,
+        "point_impact": 6.38,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": 6.38,
+        "point_impact_1m": 3.7
+      },
+      {
+        "ticker": "APOLLOHOSP",
+        "name": "Apollo Hospitals Enterprise",
+        "sector": "Pharma & Healthcare",
+        "weight": 0.7,
+        "close": 9566.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": 2.2,
+        "return_1m": 9.06,
+        "point_impact": 3.95,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": 3.95,
+        "point_impact_1m": 16.27
       },
       {
         "ticker": "CIPLA",
@@ -361,21 +376,6 @@
         "point_impact_1d": 7.85,
         "point_impact_1w": 17.55,
         "point_impact_1m": -43.32
-      },
-      {
-        "ticker": "KOTAKBANK",
-        "name": "Kotak Mahindra Bank",
-        "sector": "Banking & Financials",
-        "weight": 2.7,
-        "close": 518.9,
-        "change_pts": 1.9,
-        "return_1d": 0.37,
-        "return_1w": 1.75,
-        "return_1m": 4.35,
-        "point_impact": 12.12,
-        "point_impact_1d": 2.56,
-        "point_impact_1w": 12.12,
-        "point_impact_1m": 30.14
       },
       {
         "ticker": "INDUSINDBK",
@@ -414,15 +414,15 @@
         "name": "HCL Technologies Ltd",
         "sector": "Information Technology",
         "weight": 1.9,
-        "close": 1433.5,
-        "change_pts": -28.5,
-        "return_1d": -1.95,
-        "return_1w": -7.9,
-        "return_1m": 5.74,
-        "point_impact": -38.52,
-        "point_impact_1d": -9.51,
-        "point_impact_1w": -38.52,
-        "point_impact_1m": 27.99
+        "close": 1462.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": -8.89,
+        "return_1m": 5.59,
+        "point_impact": -43.34,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": -43.34,
+        "point_impact_1m": 27.25
       },
       {
         "ticker": "TCS",
@@ -592,6 +592,21 @@
         "point_impact_1m": 31.59
       },
       {
+        "ticker": "M&M",
+        "name": "Mahindra & Mahindra",
+        "sector": "Automobile",
+        "weight": 2.6,
+        "close": 3489.2,
+        "change_pts": -0.0,
+        "return_1d": -0.0,
+        "return_1w": 3.66,
+        "return_1m": 4.5,
+        "point_impact": 24.42,
+        "point_impact_1d": -0.0,
+        "point_impact_1w": 24.42,
+        "point_impact_1m": 30.02
+      },
+      {
         "ticker": "BHARTIARTL",
         "name": "Bharti Airtel Ltd",
         "sector": "Telecommunications",
@@ -605,21 +620,6 @@
         "point_impact_1d": 7.85,
         "point_impact_1w": 17.55,
         "point_impact_1m": -43.32
-      },
-      {
-        "ticker": "M&M",
-        "name": "Mahindra & Mahindra",
-        "sector": "Automobile",
-        "weight": 2.6,
-        "close": 3492.4,
-        "change_pts": 3.2,
-        "return_1d": 0.09,
-        "return_1w": 2.54,
-        "return_1m": 2.75,
-        "point_impact": 16.95,
-        "point_impact_1d": 0.6,
-        "point_impact_1w": 16.95,
-        "point_impact_1m": 18.35
       }
     ],
     "top_draggers": [
@@ -673,15 +673,15 @@
         "name": "HCL Technologies Ltd",
         "sector": "Information Technology",
         "weight": 1.9,
-        "close": 1433.5,
-        "change_pts": -28.5,
-        "return_1d": -1.95,
-        "return_1w": -7.9,
-        "return_1m": 5.74,
-        "point_impact": -38.52,
-        "point_impact_1d": -9.51,
-        "point_impact_1w": -38.52,
-        "point_impact_1m": 27.99
+        "close": 1462.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": -8.89,
+        "return_1m": 5.59,
+        "point_impact": -43.34,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": -43.34,
+        "point_impact_1m": 27.25
       },
       {
         "ticker": "SBIN",
@@ -810,21 +810,6 @@
             "point_impact_1m": 36.73
           },
           {
-            "ticker": "HCLTECH",
-            "name": "HCL Technologies Ltd",
-            "sector": "Information Technology",
-            "weight": 1.9,
-            "close": 1433.5,
-            "change_pts": -28.5,
-            "return_1d": -1.95,
-            "return_1w": -7.9,
-            "return_1m": 5.74,
-            "point_impact": -38.52,
-            "point_impact_1d": -9.51,
-            "point_impact_1w": -38.52,
-            "point_impact_1m": 27.99
-          },
-          {
             "ticker": "AXISBANK",
             "name": "Axis Bank Ltd",
             "sector": "Banking & Financials",
@@ -853,6 +838,21 @@
             "point_impact_1d": -5.02,
             "point_impact_1w": 81.15,
             "point_impact_1m": 226.63
+          },
+          {
+            "ticker": "SHRIRAMFIN",
+            "name": "Shriram Finance Ltd",
+            "sector": "Banking & Financials",
+            "weight": 1.0,
+            "close": 871.6,
+            "change_pts": -16.3,
+            "return_1d": -1.84,
+            "return_1w": -3.16,
+            "return_1m": -11.32,
+            "point_impact": -8.11,
+            "point_impact_1d": -4.72,
+            "point_impact_1w": -8.11,
+            "point_impact_1m": -29.05
           }
         ]
       },
@@ -904,6 +904,21 @@
             "point_impact_1m": 31.59
           },
           {
+            "ticker": "M&M",
+            "name": "Mahindra & Mahindra",
+            "sector": "Automobile",
+            "weight": 2.6,
+            "close": 3489.2,
+            "change_pts": -0.0,
+            "return_1d": -0.0,
+            "return_1w": 3.66,
+            "return_1m": 4.5,
+            "point_impact": 24.42,
+            "point_impact_1d": -0.0,
+            "point_impact_1w": 24.42,
+            "point_impact_1m": 30.02
+          },
+          {
             "ticker": "BHARTIARTL",
             "name": "Bharti Airtel Ltd",
             "sector": "Telecommunications",
@@ -917,21 +932,6 @@
             "point_impact_1d": 7.85,
             "point_impact_1w": 17.55,
             "point_impact_1m": -43.32
-          },
-          {
-            "ticker": "M&M",
-            "name": "Mahindra & Mahindra",
-            "sector": "Automobile",
-            "weight": 2.6,
-            "close": 3492.4,
-            "change_pts": 3.2,
-            "return_1d": 0.09,
-            "return_1w": 2.54,
-            "return_1m": 2.75,
-            "point_impact": 16.95,
-            "point_impact_1d": 0.6,
-            "point_impact_1w": 16.95,
-            "point_impact_1m": 18.35
           }
         ],
         "top_draggers": [
@@ -985,15 +985,15 @@
             "name": "HCL Technologies Ltd",
             "sector": "Information Technology",
             "weight": 1.9,
-            "close": 1433.5,
-            "change_pts": -28.5,
-            "return_1d": -1.95,
-            "return_1w": -7.9,
-            "return_1m": 5.74,
-            "point_impact": -38.52,
-            "point_impact_1d": -9.51,
-            "point_impact_1w": -38.52,
-            "point_impact_1m": 27.99
+            "close": 1462.0,
+            "change_pts": 0.0,
+            "return_1d": 0.0,
+            "return_1w": -8.89,
+            "return_1m": 5.59,
+            "point_impact": -43.34,
+            "point_impact_1d": 0.0,
+            "point_impact_1w": -43.34,
+            "point_impact_1m": 27.25
           },
           {
             "ticker": "SBIN",
@@ -1064,30 +1064,30 @@
             "name": "Hindustan Unilever Ltd",
             "sector": "FMCG & Consumer",
             "weight": 2.5,
-            "close": 2167.0,
-            "change_pts": -8.0,
-            "return_1d": -0.37,
-            "return_1w": -2.39,
-            "return_1m": 7.82,
-            "point_impact": -15.33,
-            "point_impact_1d": -2.37,
-            "point_impact_1w": -15.33,
-            "point_impact_1m": 50.17
+            "close": 2175.0,
+            "change_pts": 0.0,
+            "return_1d": 0.0,
+            "return_1w": -2.62,
+            "return_1m": 8.73,
+            "point_impact": -16.81,
+            "point_impact_1d": 0.0,
+            "point_impact_1w": -16.81,
+            "point_impact_1m": 56.0
           },
           {
-            "ticker": "ITC",
-            "name": "ITC Ltd",
-            "sector": "FMCG & Consumer",
-            "weight": 4.1,
-            "close": 304.4,
-            "change_pts": 5.7,
-            "return_1d": 1.91,
-            "return_1w": 1.1,
-            "return_1m": 3.78,
-            "point_impact": 11.57,
-            "point_impact_1d": 20.09,
-            "point_impact_1w": 11.57,
-            "point_impact_1m": 39.77
+            "ticker": "MARUTI",
+            "name": "Maruti Suzuki India",
+            "sector": "Automobile",
+            "weight": 2.0,
+            "close": 13600.0,
+            "change_pts": 0.0,
+            "return_1d": 0.0,
+            "return_1w": 0.74,
+            "return_1m": 8.19,
+            "point_impact": 3.8,
+            "point_impact_1d": 0.0,
+            "point_impact_1w": 3.8,
+            "point_impact_1m": 42.03
           }
         ],
         "top_draggers": [
@@ -1201,34 +1201,19 @@
         "point_impact_1m": 31.59
       },
       {
-        "ticker": "JSWENERGY",
-        "name": "JSW Energy Ltd",
-        "sector": "Power & Energy",
-        "weight": 0.6,
-        "close": 495.0,
-        "change_pts": 1.95,
-        "return_1d": 0.4,
-        "return_1w": 3.49,
-        "return_1m": -3.86,
-        "point_impact": 5.37,
-        "point_impact_1d": 0.62,
-        "point_impact_1w": 5.37,
-        "point_impact_1m": -5.94
-      },
-      {
-        "ticker": "APOLLOHOSP",
-        "name": "Apollo Hospitals Enterprise",
-        "sector": "Pharma & Healthcare",
-        "weight": 0.7,
-        "close": 9575.5,
-        "change_pts": 9.5,
-        "return_1d": 0.1,
-        "return_1w": 3.24,
-        "return_1m": 9.91,
-        "point_impact": 5.82,
-        "point_impact_1d": 0.18,
-        "point_impact_1w": 5.82,
-        "point_impact_1m": 17.8
+        "ticker": "M&M",
+        "name": "Mahindra & Mahindra",
+        "sector": "Automobile",
+        "weight": 2.6,
+        "close": 3489.2,
+        "change_pts": -0.0,
+        "return_1d": -0.0,
+        "return_1w": 3.66,
+        "return_1m": 4.5,
+        "point_impact": 24.42,
+        "point_impact_1d": -0.0,
+        "point_impact_1w": 24.42,
+        "point_impact_1m": 30.02
       },
       {
         "ticker": "HDFCBANK",
@@ -1246,19 +1231,49 @@
         "point_impact_1m": 226.63
       },
       {
-        "ticker": "M&M",
-        "name": "Mahindra & Mahindra",
+        "ticker": "EICHERMOT",
+        "name": "Eicher Motors Ltd",
         "sector": "Automobile",
-        "weight": 2.6,
-        "close": 3492.4,
-        "change_pts": 3.2,
-        "return_1d": 0.09,
-        "return_1w": 2.54,
-        "return_1m": 2.75,
-        "point_impact": 16.95,
-        "point_impact_1d": 0.6,
-        "point_impact_1w": 16.95,
-        "point_impact_1m": 18.35
+        "weight": 1.0,
+        "close": 8430.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": 2.44,
+        "return_1m": 10.94,
+        "point_impact": 6.26,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": 6.26,
+        "point_impact_1m": 28.07
+      },
+      {
+        "ticker": "BAJAJFINSV",
+        "name": "Bajaj Finserv Ltd",
+        "sector": "Banking & Financials",
+        "weight": 1.1,
+        "close": 1872.4,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": 2.26,
+        "return_1m": 1.31,
+        "point_impact": 6.38,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": 6.38,
+        "point_impact_1m": 3.7
+      },
+      {
+        "ticker": "APOLLOHOSP",
+        "name": "Apollo Hospitals Enterprise",
+        "sector": "Pharma & Healthcare",
+        "weight": 0.7,
+        "close": 9566.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": 2.2,
+        "return_1m": 9.06,
+        "point_impact": 3.95,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": 3.95,
+        "point_impact_1m": 16.27
       },
       {
         "ticker": "CIPLA",
@@ -1291,21 +1306,6 @@
         "point_impact_1m": -43.32
       },
       {
-        "ticker": "KOTAKBANK",
-        "name": "Kotak Mahindra Bank",
-        "sector": "Banking & Financials",
-        "weight": 2.7,
-        "close": 518.9,
-        "change_pts": 1.9,
-        "return_1d": 0.37,
-        "return_1w": 1.75,
-        "return_1m": 4.35,
-        "point_impact": 12.12,
-        "point_impact_1d": 2.56,
-        "point_impact_1w": 12.12,
-        "point_impact_1m": 30.14
-      },
-      {
         "ticker": "INDUSINDBK",
         "name": "IndusInd Bank Ltd",
         "sector": "Banking & Financials",
@@ -1321,34 +1321,19 @@
         "point_impact_1m": 12.07
       },
       {
-        "ticker": "TATACONSUM",
-        "name": "Tata Consumer Products",
-        "sector": "FMCG & Consumer",
-        "weight": 0.8,
-        "close": 1149.0,
-        "change_pts": -3.9,
-        "return_1d": -0.34,
-        "return_1w": 1.5,
-        "return_1m": 3.29,
-        "point_impact": 3.08,
-        "point_impact_1d": -0.7,
-        "point_impact_1w": 3.08,
-        "point_impact_1m": 6.75
-      },
-      {
-        "ticker": "NESTLEIND",
-        "name": "Nestle India Ltd",
-        "sector": "FMCG & Consumer",
-        "weight": 0.9,
-        "close": 1302.0,
-        "change_pts": -13.0,
-        "return_1d": -0.99,
-        "return_1w": 1.5,
-        "return_1m": 0.59,
-        "point_impact": 3.46,
-        "point_impact_1d": -2.29,
-        "point_impact_1w": 3.46,
-        "point_impact_1m": 1.36
+        "ticker": "JSWENERGY",
+        "name": "JSW Energy Ltd",
+        "sector": "Power & Energy",
+        "weight": 0.6,
+        "close": 493.05,
+        "change_pts": -0.0,
+        "return_1d": -0.0,
+        "return_1w": 1.59,
+        "return_1m": -3.94,
+        "point_impact": 2.45,
+        "point_impact_1d": -0.0,
+        "point_impact_1w": 2.45,
+        "point_impact_1m": -6.07
       },
       {
         "ticker": "NTPC",
@@ -1366,19 +1351,19 @@
         "point_impact_1m": -4.84
       },
       {
-        "ticker": "EICHERMOT",
-        "name": "Eicher Motors Ltd",
-        "sector": "Automobile",
-        "weight": 1.0,
-        "close": 8356.0,
-        "change_pts": -74.0,
-        "return_1d": -0.88,
-        "return_1w": 1.26,
-        "return_1m": 6.75,
-        "point_impact": 3.23,
-        "point_impact_1d": -2.26,
-        "point_impact_1w": 3.23,
-        "point_impact_1m": 17.32
+        "ticker": "NESTLEIND",
+        "name": "Nestle India Ltd",
+        "sector": "FMCG & Consumer",
+        "weight": 0.9,
+        "close": 1315.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": 1.39,
+        "return_1m": 1.39,
+        "point_impact": 3.21,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": 3.21,
+        "point_impact_1m": 3.21
       },
       {
         "ticker": "POWERGRID",
@@ -1411,21 +1396,6 @@
         "point_impact_1m": 39.77
       },
       {
-        "ticker": "BAJAJFINSV",
-        "name": "Bajaj Finserv Ltd",
-        "sector": "Banking & Financials",
-        "weight": 1.1,
-        "close": 1855.0,
-        "change_pts": -17.4,
-        "return_1d": -0.93,
-        "return_1w": 1.06,
-        "return_1m": -0.84,
-        "point_impact": 2.99,
-        "point_impact_1d": -2.63,
-        "point_impact_1w": 2.99,
-        "point_impact_1m": -2.37
-      },
-      {
         "ticker": "BEL",
         "name": "Bharat Electronics Ltd",
         "sector": "Defense & Aerospace",
@@ -1456,19 +1426,34 @@
         "point_impact_1m": -7.65
       },
       {
-        "ticker": "HINDALCO",
-        "name": "Hindalco Industries Ltd",
-        "sector": "Metals & Mining",
-        "weight": 1.1,
-        "close": 914.15,
-        "change_pts": -10.85,
-        "return_1d": -1.17,
-        "return_1w": 0.41,
-        "return_1m": -1.47,
-        "point_impact": 1.16,
-        "point_impact_1d": -3.3,
-        "point_impact_1w": 1.16,
-        "point_impact_1m": -4.15
+        "ticker": "MARUTI",
+        "name": "Maruti Suzuki India",
+        "sector": "Automobile",
+        "weight": 2.0,
+        "close": 13600.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": 0.74,
+        "return_1m": 8.19,
+        "point_impact": 3.8,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": 3.8,
+        "point_impact_1m": 42.03
+      },
+      {
+        "ticker": "TATACONSUM",
+        "name": "Tata Consumer Products",
+        "sector": "FMCG & Consumer",
+        "weight": 0.8,
+        "close": 1152.9,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": 0.65,
+        "return_1m": 3.17,
+        "point_impact": 1.33,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": 1.33,
+        "point_impact_1m": 6.51
       },
       {
         "ticker": "AXISBANK",
@@ -1514,6 +1499,21 @@
         "point_impact_1d": 4.1,
         "point_impact_1w": 1.11,
         "point_impact_1m": -3.36
+      },
+      {
+        "ticker": "ASIANPAINT",
+        "name": "Asian Paints Ltd",
+        "sector": "Consumer Goods",
+        "weight": 1.2,
+        "close": 2583.3,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": 0.29,
+        "return_1m": 0.4,
+        "point_impact": 0.89,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": 0.89,
+        "point_impact_1m": 1.23
       },
       {
         "ticker": "DIVISLAB",
@@ -1576,6 +1576,21 @@
         "point_impact_1m": -23.33
       },
       {
+        "ticker": "GRASIM",
+        "name": "Grasim Industries Ltd",
+        "sector": "Materials",
+        "weight": 0.9,
+        "close": 3137.1,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": -0.07,
+        "return_1m": 1.71,
+        "point_impact": -0.16,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": -0.16,
+        "point_impact_1m": 3.95
+      },
+      {
         "ticker": "BPCL",
         "name": "Bharat Petroleum Corp",
         "sector": "Energy & Oil/Gas",
@@ -1589,6 +1604,21 @@
         "point_impact_1d": -1.36,
         "point_impact_1w": -0.39,
         "point_impact_1m": -7.92
+      },
+      {
+        "ticker": "BRITANNIA",
+        "name": "Britannia Industries",
+        "sector": "FMCG & Consumer",
+        "weight": 0.8,
+        "close": 4935.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": -0.18,
+        "return_1m": 3.81,
+        "point_impact": -0.37,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": -0.37,
+        "point_impact_1m": 7.82
       },
       {
         "ticker": "JSWSTEEL",
@@ -1606,34 +1636,34 @@
         "point_impact_1m": -3.02
       },
       {
-        "ticker": "BRITANNIA",
-        "name": "Britannia Industries",
-        "sector": "FMCG & Consumer",
-        "weight": 0.8,
-        "close": 4880.0,
-        "change_pts": -55.0,
-        "return_1d": -1.11,
-        "return_1w": -0.31,
-        "return_1m": 3.83,
-        "point_impact": -0.64,
-        "point_impact_1d": -2.28,
-        "point_impact_1w": -0.64,
-        "point_impact_1m": 7.86
+        "ticker": "KOTAKBANK",
+        "name": "Kotak Mahindra Bank",
+        "sector": "Banking & Financials",
+        "weight": 2.7,
+        "close": 517.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": -0.33,
+        "return_1m": 4.61,
+        "point_impact": -2.29,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": -2.29,
+        "point_impact_1m": 31.94
       },
       {
-        "ticker": "ASIANPAINT",
-        "name": "Asian Paints Ltd",
-        "sector": "Consumer Goods",
-        "weight": 1.2,
-        "close": 2559.4,
-        "change_pts": -23.9,
-        "return_1d": -0.93,
-        "return_1w": -0.52,
-        "return_1m": -2.5,
-        "point_impact": -1.6,
-        "point_impact_1d": -2.86,
-        "point_impact_1w": -1.6,
-        "point_impact_1m": -7.7
+        "ticker": "HINDALCO",
+        "name": "Hindalco Industries Ltd",
+        "sector": "Metals & Mining",
+        "weight": 1.1,
+        "close": 925.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": -0.35,
+        "return_1m": 0.18,
+        "point_impact": -0.99,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": -0.99,
+        "point_impact_1m": 0.51
       },
       {
         "ticker": "TRENT",
@@ -1649,21 +1679,6 @@
         "point_impact_1d": 8.01,
         "point_impact_1w": -2.93,
         "point_impact_1m": 5.43
-      },
-      {
-        "ticker": "MARUTI",
-        "name": "Maruti Suzuki India",
-        "sector": "Automobile",
-        "weight": 2.0,
-        "close": 13507.0,
-        "change_pts": -93.0,
-        "return_1d": -0.68,
-        "return_1w": -1.11,
-        "return_1m": 6.99,
-        "point_impact": -5.7,
-        "point_impact_1d": -3.49,
-        "point_impact_1w": -5.7,
-        "point_impact_1m": 35.87
       },
       {
         "ticker": "ULTRACEMCO",
@@ -1711,36 +1726,6 @@
         "point_impact_1m": 14.7
       },
       {
-        "ticker": "GRASIM",
-        "name": "Grasim Industries Ltd",
-        "sector": "Materials",
-        "weight": 0.9,
-        "close": 3107.8,
-        "change_pts": -29.3,
-        "return_1d": -0.93,
-        "return_1w": -2.0,
-        "return_1m": 1.73,
-        "point_impact": -4.62,
-        "point_impact_1d": -2.15,
-        "point_impact_1w": -4.62,
-        "point_impact_1m": 4.0
-      },
-      {
-        "ticker": "HINDUNILVR",
-        "name": "Hindustan Unilever Ltd",
-        "sector": "FMCG & Consumer",
-        "weight": 2.5,
-        "close": 2167.0,
-        "change_pts": -8.0,
-        "return_1d": -0.37,
-        "return_1w": -2.39,
-        "return_1m": 7.82,
-        "point_impact": -15.33,
-        "point_impact_1d": -2.37,
-        "point_impact_1w": -15.33,
-        "point_impact_1m": 50.17
-      },
-      {
         "ticker": "TITAN",
         "name": "Titan Company Ltd",
         "sector": "Consumer Durables",
@@ -1754,6 +1739,21 @@
         "point_impact_1d": -3.62,
         "point_impact_1w": -10.77,
         "point_impact_1m": -18.98
+      },
+      {
+        "ticker": "HINDUNILVR",
+        "name": "Hindustan Unilever Ltd",
+        "sector": "FMCG & Consumer",
+        "weight": 2.5,
+        "close": 2175.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": -2.62,
+        "return_1m": 8.73,
+        "point_impact": -16.81,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": -16.81,
+        "point_impact_1m": 56.0
       },
       {
         "ticker": "ONGC",
@@ -1895,15 +1895,15 @@
         "name": "HCL Technologies Ltd",
         "sector": "Information Technology",
         "weight": 1.9,
-        "close": 1433.5,
-        "change_pts": -28.5,
-        "return_1d": -1.95,
-        "return_1w": -7.9,
-        "return_1m": 5.74,
-        "point_impact": -38.52,
-        "point_impact_1d": -9.51,
-        "point_impact_1w": -38.52,
-        "point_impact_1m": 27.99
+        "close": 1462.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": -8.89,
+        "return_1m": 5.59,
+        "point_impact": -43.34,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": -43.34,
+        "point_impact_1m": 27.25
       },
       {
         "ticker": "INFY",
@@ -1929,17 +1929,17 @@
     "return_1m": 2.1,
     "high_1w": 64843.45,
     "low_1w": 62860.15,
-    "advances": 5,
-    "declines": 5,
-    "breadth_pct": 45.5,
+    "advances": 3,
+    "declines": 7,
+    "breadth_pct": 27.3,
     "breadth": {
       "1d": {
-        "advances": 8,
+        "advances": 7,
         "declines": 2
       },
       "1w": {
-        "advances": 5,
-        "declines": 5
+        "advances": 3,
+        "declines": 7
       },
       "1m": {
         "advances": 6,
@@ -1957,15 +1957,6 @@
         "return_1m": 7.68
       },
       {
-        "ticker": "KOTAKBANK",
-        "name": "Kotak Mahindra Bank",
-        "weight": 8.7,
-        "close": 518.9,
-        "return_1d": 0.37,
-        "return_1w": 1.75,
-        "return_1m": 4.35
-      },
-      {
         "ticker": "INDUSINDBK",
         "name": "IndusInd Bank Ltd",
         "weight": 5.4,
@@ -1973,15 +1964,6 @@
         "return_1d": 0.39,
         "return_1w": 1.63,
         "return_1m": 5.88
-      },
-      {
-        "ticker": "AUBANK",
-        "name": "AU Small Finance Bank",
-        "weight": 1.8,
-        "close": 957.0,
-        "return_1d": 0.05,
-        "return_1w": 0.63,
-        "return_1m": -3.64
       },
       {
         "ticker": "AXISBANK",
@@ -2002,6 +1984,15 @@
         "return_1m": 3.8
       },
       {
+        "ticker": "KOTAKBANK",
+        "name": "Kotak Mahindra Bank",
+        "weight": 8.7,
+        "close": 517.0,
+        "return_1d": 0.0,
+        "return_1w": -0.33,
+        "return_1m": 4.61
+      },
+      {
         "ticker": "IDFCFIRSTB",
         "name": "IDFC First Bank",
         "weight": 2.0,
@@ -2009,6 +2000,15 @@
         "return_1d": 2.92,
         "return_1w": -0.95,
         "return_1m": -1.06
+      },
+      {
+        "ticker": "AUBANK",
+        "name": "AU Small Finance Bank",
+        "weight": 1.8,
+        "close": 956.5,
+        "return_1d": 0.0,
+        "return_1w": -1.19,
+        "return_1m": -1.53
       },
       {
         "ticker": "BANKBARODA",
@@ -2053,23 +2053,23 @@
       "name": "Nifty Pharma",
       "slug": "nifty_pharma",
       "description": "Generic formulations, APIs, CDMO & domestic healthcare players",
-      "return_1d": 1.76,
-      "return_1w": 4.14,
-      "return_1m": 10.88,
-      "official_return_1d": 1.46,
-      "official_return_1w": 3.21,
-      "official_return_1m": 10.92,
+      "return_1d": 1.74,
+      "return_1w": 4.0,
+      "return_1m": 10.83,
+      "official_return_1d": 0.08,
+      "official_return_1w": 1.37,
+      "official_return_1m": 9.64,
       "advances": 10,
       "declines": 1,
-      "advances_1d": 10,
-      "declines_1d": 2,
+      "advances_1d": 8,
+      "declines_1d": 1,
       "advances_1w": 10,
       "declines_1w": 1,
       "advances_1m": 12,
       "declines_1m": 0,
       "total_constituents": 12,
       "breadth_pct": 83.3,
-      "breadth_pct_1d": 83.3,
+      "breadth_pct_1d": 66.7,
       "breadth_pct_1w": 83.3,
       "breadth_pct_1m": 100.0,
       "status": "STRONG INFLOW",
@@ -2133,18 +2133,18 @@
         {
           "ticker": "TORNTPHARM",
           "name": "Torrent Pharmaceuticals",
-          "close": 5176.5,
-          "return_1d": -0.15,
-          "return_1w": 4.28,
-          "return_1m": 10.87
+          "close": 5184.5,
+          "return_1d": 0.0,
+          "return_1w": 3.07,
+          "return_1m": 10.52
         },
         {
-          "ticker": "MANKIND",
-          "name": "Mankind Pharma",
-          "close": 2810.7,
-          "return_1d": 0.17,
-          "return_1w": 2.81,
-          "return_1m": 7.69
+          "ticker": "ALKEM",
+          "name": "Alkem Laboratories",
+          "close": 5210.0,
+          "return_1d": 0.0,
+          "return_1w": 3.01,
+          "return_1m": 1.44
         },
         {
           "ticker": "AUROPHARMA",
@@ -2155,20 +2155,20 @@
           "return_1m": 6.8
         },
         {
-          "ticker": "ALKEM",
-          "name": "Alkem Laboratories",
-          "close": 5219.5,
-          "return_1d": 0.18,
-          "return_1w": 2.37,
-          "return_1m": 0.86
-        },
-        {
           "ticker": "CIPLA",
           "name": "Cipla Ltd",
           "close": 1520.5,
           "return_1d": 0.8,
           "return_1w": 1.91,
           "return_1m": 9.55
+        },
+        {
+          "ticker": "MANKIND",
+          "name": "Mankind Pharma",
+          "close": 2806.0,
+          "return_1d": 0.0,
+          "return_1w": 1.74,
+          "return_1m": 6.83
         },
         {
           "ticker": "DIVISLAB",
@@ -2189,65 +2189,73 @@
       ],
       "rank": 1,
       "rank_change_1w": 1,
-      "return_3m": 22.85,
+      "return_3m": 22.74,
       "rrg_quadrant": "LEADING"
     },
     {
       "name": "Nifty Auto",
       "slug": "nifty_auto",
       "description": "4-wheelers, 2-wheelers, commercial vehicles & tier-1 auto ancillaries",
-      "return_1d": -0.51,
-      "return_1w": 1.24,
-      "return_1m": 3.75,
+      "return_1d": -0.26,
+      "return_1w": 1.48,
+      "return_1m": 4.77,
       "official_return_1d": null,
       "official_return_1w": null,
       "official_return_1m": null,
       "advances": 8,
       "declines": 2,
-      "advances_1d": 3,
-      "declines_1d": 6,
+      "advances_1d": 1,
+      "declines_1d": 3,
       "advances_1w": 8,
       "declines_1w": 2,
       "advances_1m": 7,
       "declines_1m": 3,
       "total_constituents": 10,
       "breadth_pct": 80.0,
-      "breadth_pct_1d": 30.0,
+      "breadth_pct_1d": 10.0,
       "breadth_pct_1w": 80.0,
       "breadth_pct_1m": 70.0,
       "status": "IMPROVING",
       "top_stock": {
-        "ticker": "BALKRISIND",
-        "name": "Balkrishna Industries",
-        "close": 2369.4,
-        "return_1d": -1.13,
-        "return_1w": 2.63,
-        "return_1m": 1.85
+        "ticker": "M&M",
+        "name": "Mahindra & Mahindra",
+        "close": 3489.2,
+        "return_1d": -0.0,
+        "return_1w": 3.66,
+        "return_1m": 4.5
       },
       "bottom_stock": {
-        "ticker": "MARUTI",
-        "name": "Maruti Suzuki India",
-        "close": 13507.0,
-        "return_1d": -0.68,
-        "return_1w": -1.11,
-        "return_1m": 6.99
+        "ticker": "TVSMOTOR",
+        "name": "TVS Motor Company",
+        "close": 4340.0,
+        "return_1d": 0.0,
+        "return_1w": -1.46,
+        "return_1m": -2.54
       },
       "stocks": [
         {
-          "ticker": "BALKRISIND",
-          "name": "Balkrishna Industries",
-          "close": 2369.4,
-          "return_1d": -1.13,
-          "return_1w": 2.63,
-          "return_1m": 1.85
-        },
-        {
           "ticker": "M&M",
           "name": "Mahindra & Mahindra",
-          "close": 3492.4,
-          "return_1d": 0.09,
-          "return_1w": 2.54,
-          "return_1m": 2.75
+          "close": 3489.2,
+          "return_1d": -0.0,
+          "return_1w": 3.66,
+          "return_1m": 4.5
+        },
+        {
+          "ticker": "BALKRISIND",
+          "name": "Balkrishna Industries",
+          "close": 2396.6,
+          "return_1d": 0.0,
+          "return_1w": 2.66,
+          "return_1m": 4.74
+        },
+        {
+          "ticker": "EICHERMOT",
+          "name": "Eicher Motors Ltd",
+          "close": 8430.0,
+          "return_1d": 0.0,
+          "return_1w": 2.44,
+          "return_1m": 10.94
         },
         {
           "ticker": "MOTHERSON",
@@ -2260,10 +2268,10 @@
         {
           "ticker": "BHARATFORG",
           "name": "Bharat Forge Ltd",
-          "close": 1932.8,
-          "return_1d": 0.03,
-          "return_1w": 2.02,
-          "return_1m": 12.72
+          "close": 1932.2,
+          "return_1d": -0.0,
+          "return_1w": 2.31,
+          "return_1m": 12.66
         },
         {
           "ticker": "BOSCHLTD",
@@ -2274,14 +2282,6 @@
           "return_1m": 18.06
         },
         {
-          "ticker": "EICHERMOT",
-          "name": "Eicher Motors Ltd",
-          "close": 8356.0,
-          "return_1d": -0.88,
-          "return_1w": 1.26,
-          "return_1m": 6.75
-        },
-        {
           "ticker": "BAJAJ-AUTO",
           "name": "Bajaj Auto Ltd",
           "close": 10311.0,
@@ -2290,12 +2290,12 @@
           "return_1m": -4.26
         },
         {
-          "ticker": "TVSMOTOR",
-          "name": "TVS Motor Company",
-          "close": 4345.0,
-          "return_1d": 0.12,
-          "return_1w": 0.58,
-          "return_1m": -2.71
+          "ticker": "MARUTI",
+          "name": "Maruti Suzuki India",
+          "close": 13600.0,
+          "return_1d": 0.0,
+          "return_1w": 0.74,
+          "return_1m": 8.19
         },
         {
           "ticker": "ASHOKLEY",
@@ -2306,83 +2306,67 @@
           "return_1m": -7.43
         },
         {
-          "ticker": "MARUTI",
-          "name": "Maruti Suzuki India",
-          "close": 13507.0,
-          "return_1d": -0.68,
-          "return_1w": -1.11,
-          "return_1m": 6.99
+          "ticker": "TVSMOTOR",
+          "name": "TVS Motor Company",
+          "close": 4340.0,
+          "return_1d": 0.0,
+          "return_1w": -1.46,
+          "return_1m": -2.54
         }
       ],
       "rank": 2,
       "rank_change_1w": 0,
-      "return_3m": 7.88,
+      "return_3m": 10.02,
       "rrg_quadrant": "WEAKENING"
     },
     {
       "name": "Nifty Realty",
       "slug": "nifty_realty",
       "description": "Residential developers, commercial REITs & urban infrastructure",
-      "return_1d": -0.2,
-      "return_1w": 1.08,
-      "return_1m": 2.65,
+      "return_1d": -0.23,
+      "return_1w": 0.53,
+      "return_1m": 4.22,
       "official_return_1d": null,
       "official_return_1w": null,
       "official_return_1m": null,
-      "advances": 5,
-      "declines": 3,
-      "advances_1d": 4,
-      "declines_1d": 4,
-      "advances_1w": 5,
-      "declines_1w": 3,
+      "advances": 4,
+      "declines": 4,
+      "advances_1d": 1,
+      "declines_1d": 1,
+      "advances_1w": 4,
+      "declines_1w": 4,
       "advances_1m": 7,
       "declines_1m": 1,
       "total_constituents": 8,
-      "breadth_pct": 62.5,
-      "breadth_pct_1d": 50.0,
-      "breadth_pct_1w": 62.5,
+      "breadth_pct": 50.0,
+      "breadth_pct_1d": 12.5,
+      "breadth_pct_1w": 50.0,
       "breadth_pct_1m": 87.5,
       "status": "IMPROVING",
       "top_stock": {
         "ticker": "LODHA",
         "name": "Macrotech Developers",
-        "close": 1235.0,
-        "return_1d": -1.12,
-        "return_1w": 5.2,
-        "return_1m": 2.65
+        "close": 1249.0,
+        "return_1d": 0.0,
+        "return_1w": 5.18,
+        "return_1m": 4.71
       },
       "bottom_stock": {
         "ticker": "PRESTIGE",
         "name": "Prestige Estates",
-        "close": 1698.9,
-        "return_1d": -2.18,
-        "return_1w": -3.47,
-        "return_1m": 0.44
+        "close": 1736.7,
+        "return_1d": -0.0,
+        "return_1w": -2.1,
+        "return_1m": 5.97
       },
       "stocks": [
         {
           "ticker": "LODHA",
           "name": "Macrotech Developers",
-          "close": 1235.0,
-          "return_1d": -1.12,
-          "return_1w": 5.2,
-          "return_1m": 2.65
-        },
-        {
-          "ticker": "DLF",
-          "name": "DLF Ltd",
-          "close": 807.05,
-          "return_1d": 1.26,
-          "return_1w": 2.35,
-          "return_1m": 5.37
-        },
-        {
-          "ticker": "PHOENIXLTD",
-          "name": "Phoenix Mills",
-          "close": 2306.0,
-          "return_1d": 0.56,
-          "return_1w": 2.04,
-          "return_1m": 3.45
+          "close": 1249.0,
+          "return_1d": 0.0,
+          "return_1w": 5.18,
+          "return_1m": 4.71
         },
         {
           "ticker": "GODREJPROP",
@@ -2393,12 +2377,20 @@
           "return_1m": -1.71
         },
         {
-          "ticker": "SOBHA",
-          "name": "Sobha Ltd",
-          "close": 1315.1,
-          "return_1d": 1.9,
-          "return_1w": 1.62,
-          "return_1m": 1.91
+          "ticker": "PHOENIXLTD",
+          "name": "Phoenix Mills",
+          "close": 2293.2,
+          "return_1d": -0.0,
+          "return_1w": 1.57,
+          "return_1m": 4.14
+        },
+        {
+          "ticker": "DLF",
+          "name": "DLF Ltd",
+          "close": 797.0,
+          "return_1d": 0.0,
+          "return_1w": 1.14,
+          "return_1m": 5.6
         },
         {
           "ticker": "BRIGADE",
@@ -2409,50 +2401,58 @@
           "return_1m": 7.3
         },
         {
+          "ticker": "SOBHA",
+          "name": "Sobha Ltd",
+          "close": 1290.6,
+          "return_1d": -0.0,
+          "return_1w": -1.22,
+          "return_1m": 3.13
+        },
+        {
           "ticker": "OBEROIRLTY",
           "name": "Oberoi Realty",
-          "close": 1852.0,
-          "return_1d": -0.18,
-          "return_1w": -0.8,
-          "return_1m": 1.78
+          "close": 1855.3,
+          "return_1d": 0.0,
+          "return_1w": -2.04,
+          "return_1m": 4.61
         },
         {
           "ticker": "PRESTIGE",
           "name": "Prestige Estates",
-          "close": 1698.9,
-          "return_1d": -2.18,
-          "return_1w": -3.47,
-          "return_1m": 0.44
+          "close": 1736.7,
+          "return_1d": -0.0,
+          "return_1w": -2.1,
+          "return_1m": 5.97
         }
       ],
       "rank": 3,
       "rank_change_1w": 0,
-      "return_3m": 5.57,
+      "return_3m": 8.86,
       "rrg_quadrant": "WEAKENING"
     },
     {
       "name": "Nifty FMCG",
       "slug": "nifty_fmcg",
       "description": "Fast-moving consumer goods, foods, packaged beverages & personal care",
-      "return_1d": -0.08,
-      "return_1w": 0.48,
-      "return_1m": 2.51,
+      "return_1d": 0.35,
+      "return_1w": 0.43,
+      "return_1m": 2.92,
       "official_return_1d": null,
       "official_return_1w": null,
       "official_return_1m": null,
       "advances": 6,
       "declines": 4,
       "advances_1d": 3,
-      "declines_1d": 7,
+      "declines_1d": 2,
       "advances_1w": 6,
       "declines_1w": 4,
-      "advances_1m": 9,
-      "declines_1m": 1,
+      "advances_1m": 10,
+      "declines_1m": 0,
       "total_constituents": 10,
       "breadth_pct": 60.0,
       "breadth_pct_1d": 30.0,
       "breadth_pct_1w": 60.0,
-      "breadth_pct_1m": 90.0,
+      "breadth_pct_1m": 100.0,
       "status": "IMPROVING",
       "top_stock": {
         "ticker": "VBL",
@@ -2465,10 +2465,10 @@
       "bottom_stock": {
         "ticker": "HINDUNILVR",
         "name": "Hindustan Unilever Ltd",
-        "close": 2167.0,
-        "return_1d": -0.37,
-        "return_1w": -2.39,
-        "return_1m": 7.82
+        "close": 2175.0,
+        "return_1d": 0.0,
+        "return_1w": -2.62,
+        "return_1m": 8.73
       },
       "stocks": [
         {
@@ -2490,18 +2490,10 @@
         {
           "ticker": "NESTLEIND",
           "name": "Nestle India Ltd",
-          "close": 1302.0,
-          "return_1d": -0.99,
-          "return_1w": 1.5,
-          "return_1m": 0.59
-        },
-        {
-          "ticker": "TATACONSUM",
-          "name": "Tata Consumer Products",
-          "close": 1149.0,
-          "return_1d": -0.34,
-          "return_1w": 1.5,
-          "return_1m": 3.29
+          "close": 1315.0,
+          "return_1d": 0.0,
+          "return_1w": 1.39,
+          "return_1m": 1.39
         },
         {
           "ticker": "ITC",
@@ -2510,6 +2502,14 @@
           "return_1d": 1.91,
           "return_1w": 1.1,
           "return_1m": 3.78
+        },
+        {
+          "ticker": "TATACONSUM",
+          "name": "Tata Consumer Products",
+          "close": 1152.9,
+          "return_1d": 0.0,
+          "return_1w": 0.65,
+          "return_1m": 3.17
         },
         {
           "ticker": "GODREJCP",
@@ -2522,10 +2522,18 @@
         {
           "ticker": "BRITANNIA",
           "name": "Britannia Industries",
-          "close": 4880.0,
-          "return_1d": -1.11,
-          "return_1w": -0.31,
-          "return_1m": 3.83
+          "close": 4935.0,
+          "return_1d": 0.0,
+          "return_1w": -0.18,
+          "return_1m": 3.81
+        },
+        {
+          "ticker": "COLPAL",
+          "name": "Colgate-Palmolive",
+          "close": 1724.4,
+          "return_1d": 0.0,
+          "return_1w": -0.32,
+          "return_1m": 1.21
         },
         {
           "ticker": "DABUR",
@@ -2536,41 +2544,33 @@
           "return_1m": 2.62
         },
         {
-          "ticker": "COLPAL",
-          "name": "Colgate-Palmolive",
-          "close": 1698.0,
-          "return_1d": -1.53,
-          "return_1w": -0.86,
-          "return_1m": -1.26
-        },
-        {
           "ticker": "HINDUNILVR",
           "name": "Hindustan Unilever Ltd",
-          "close": 2167.0,
-          "return_1d": -0.37,
-          "return_1w": -2.39,
-          "return_1m": 7.82
+          "close": 2175.0,
+          "return_1d": 0.0,
+          "return_1w": -2.62,
+          "return_1m": 8.73
         }
       ],
       "rank": 4,
       "rank_change_1w": 0,
-      "return_3m": 5.27,
-      "rrg_quadrant": "WEAKENING"
+      "return_3m": 6.13,
+      "rrg_quadrant": "LEADING"
     },
     {
       "name": "Nifty Infra",
       "slug": "nifty_infra",
       "description": "Heavy engineering EPC, telecom, cement, ports & logistics",
-      "return_1d": -0.25,
-      "return_1w": -0.18,
-      "return_1m": -1.51,
+      "return_1d": -0.15,
+      "return_1w": 0.03,
+      "return_1m": -1.52,
       "official_return_1d": null,
       "official_return_1w": null,
       "official_return_1m": null,
       "advances": 5,
       "declines": 4,
       "advances_1d": 3,
-      "declines_1d": 5,
+      "declines_1d": 4,
       "advances_1w": 5,
       "declines_1w": 4,
       "advances_1m": 4,
@@ -2580,7 +2580,7 @@
       "breadth_pct_1d": 33.3,
       "breadth_pct_1w": 55.6,
       "breadth_pct_1m": 44.4,
-      "status": "CONSOLIDATION",
+      "status": "IMPROVING",
       "top_stock": {
         "ticker": "LT",
         "name": "Larsen & Toubro Ltd",
@@ -2639,20 +2639,20 @@
           "return_1m": 1.76
         },
         {
+          "ticker": "GRASIM",
+          "name": "Grasim Industries Ltd",
+          "close": 3137.1,
+          "return_1d": 0.0,
+          "return_1w": -0.07,
+          "return_1m": 1.71
+        },
+        {
           "ticker": "ULTRACEMCO",
           "name": "UltraTech Cement Ltd",
           "close": 12050.0,
           "return_1d": 0.5,
           "return_1w": -1.35,
           "return_1m": -1.95
-        },
-        {
-          "ticker": "GRASIM",
-          "name": "Grasim Industries Ltd",
-          "close": 3107.8,
-          "return_1d": -0.93,
-          "return_1w": -2.0,
-          "return_1m": 1.73
         },
         {
           "ticker": "ADANIPORTS",
@@ -2673,33 +2673,33 @@
       ],
       "rank": 5,
       "rank_change_1w": 0,
-      "return_3m": -3.17,
-      "rrg_quadrant": "LAGGING"
+      "return_3m": -3.19,
+      "rrg_quadrant": "WEAKENING"
     },
     {
       "name": "Nifty Bank",
       "slug": "nifty_bank",
       "description": "12 largest private & PSU commercial lenders",
-      "return_1d": 0.72,
-      "return_1w": -0.7,
-      "return_1m": 0.25,
+      "return_1d": 0.69,
+      "return_1w": -1.03,
+      "return_1m": 0.44,
       "official_return_1d": 0.53,
       "official_return_1w": -0.45,
       "official_return_1m": 2.1,
-      "advances": 5,
-      "declines": 6,
-      "advances_1d": 9,
+      "advances": 3,
+      "declines": 8,
+      "advances_1d": 8,
       "declines_1d": 2,
-      "advances_1w": 5,
-      "declines_1w": 6,
+      "advances_1w": 3,
+      "declines_1w": 8,
       "advances_1m": 6,
       "declines_1m": 6,
       "total_constituents": 12,
-      "breadth_pct": 41.7,
-      "breadth_pct_1d": 75.0,
-      "breadth_pct_1w": 41.7,
+      "breadth_pct": 25.0,
+      "breadth_pct_1d": 66.7,
+      "breadth_pct_1w": 25.0,
       "breadth_pct_1m": 50.0,
-      "status": "CONSOLIDATION",
+      "status": "DISTRIBUTION",
       "top_stock": {
         "ticker": "HDFCBANK",
         "name": "HDFC Bank Ltd",
@@ -2726,28 +2726,12 @@
           "return_1m": 7.68
         },
         {
-          "ticker": "KOTAKBANK",
-          "name": "Kotak Mahindra Bank",
-          "close": 518.9,
-          "return_1d": 0.37,
-          "return_1w": 1.75,
-          "return_1m": 4.35
-        },
-        {
           "ticker": "INDUSINDBK",
           "name": "IndusInd Bank Ltd",
           "close": 985.7,
           "return_1d": 0.39,
           "return_1w": 1.63,
           "return_1m": 5.88
-        },
-        {
-          "ticker": "AUBANK",
-          "name": "AU Small Finance Bank",
-          "close": 957.0,
-          "return_1d": 0.05,
-          "return_1w": 0.63,
-          "return_1m": -3.64
         },
         {
           "ticker": "AXISBANK",
@@ -2766,12 +2750,28 @@
           "return_1m": 3.8
         },
         {
+          "ticker": "KOTAKBANK",
+          "name": "Kotak Mahindra Bank",
+          "close": 517.0,
+          "return_1d": 0.0,
+          "return_1w": -0.33,
+          "return_1m": 4.61
+        },
+        {
           "ticker": "IDFCFIRSTB",
           "name": "IDFC First Bank",
           "close": 82.7,
           "return_1d": 2.92,
           "return_1w": -0.95,
           "return_1m": -1.06
+        },
+        {
+          "ticker": "AUBANK",
+          "name": "AU Small Finance Bank",
+          "close": 956.5,
+          "return_1d": 0.0,
+          "return_1w": -1.19,
+          "return_1m": -1.53
         },
         {
           "ticker": "BANKBARODA",
@@ -2816,141 +2816,22 @@
       ],
       "rank": 6,
       "rank_change_1w": -1,
-      "return_3m": 0.53,
-      "rrg_quadrant": "IMPROVING"
-    },
-    {
-      "name": "Nifty Metal",
-      "slug": "nifty_metal",
-      "description": "Ferrous & non-ferrous producers, steel, aluminium, zinc & mining",
-      "return_1d": 0.05,
-      "return_1w": -1.34,
-      "return_1m": -5.79,
-      "official_return_1d": null,
-      "official_return_1w": null,
-      "official_return_1m": null,
-      "advances": 2,
-      "declines": 6,
-      "advances_1d": 3,
-      "declines_1d": 5,
-      "advances_1w": 2,
-      "declines_1w": 6,
-      "advances_1m": 0,
-      "declines_1m": 9,
-      "total_constituents": 9,
-      "breadth_pct": 22.2,
-      "breadth_pct_1d": 33.3,
-      "breadth_pct_1w": 22.2,
-      "breadth_pct_1m": 0.0,
-      "status": "DISTRIBUTION",
-      "top_stock": {
-        "ticker": "HINDALCO",
-        "name": "Hindalco Industries Ltd",
-        "close": 914.15,
-        "return_1d": -1.17,
-        "return_1w": 0.41,
-        "return_1m": -1.47
-      },
-      "bottom_stock": {
-        "ticker": "VEDL",
-        "name": "Vedanta Ltd",
-        "close": 226.36,
-        "return_1d": -0.19,
-        "return_1w": -4.6,
-        "return_1m": -11.24
-      },
-      "stocks": [
-        {
-          "ticker": "HINDALCO",
-          "name": "Hindalco Industries Ltd",
-          "close": 914.15,
-          "return_1d": -1.17,
-          "return_1w": 0.41,
-          "return_1m": -1.47
-        },
-        {
-          "ticker": "COALINDIA",
-          "name": "Coal India Ltd",
-          "close": 387.3,
-          "return_1d": 1.33,
-          "return_1w": 0.36,
-          "return_1m": -1.09
-        },
-        {
-          "ticker": "TATASTEEL",
-          "name": "Tata Steel Ltd",
-          "close": 162.11,
-          "return_1d": -0.09,
-          "return_1w": -0.03,
-          "return_1m": -10.68
-        },
-        {
-          "ticker": "JSWSTEEL",
-          "name": "JSW Steel Ltd",
-          "close": 1312.4,
-          "return_1d": -0.01,
-          "return_1w": -0.2,
-          "return_1m": -1.47
-        },
-        {
-          "ticker": "NMDC",
-          "name": "NMDC Ltd",
-          "close": 65.81,
-          "return_1d": -0.06,
-          "return_1w": -1.35,
-          "return_1m": -5.04
-        },
-        {
-          "ticker": "JINDALSTEL",
-          "name": "Jindal Steel & Power",
-          "close": 1104.0,
-          "return_1d": 0.27,
-          "return_1w": -1.63,
-          "return_1m": -2.95
-        },
-        {
-          "ticker": "NATIONALUM",
-          "name": "National Aluminium",
-          "close": 295.05,
-          "return_1d": 0.73,
-          "return_1w": -2.01,
-          "return_1m": -8.06
-        },
-        {
-          "ticker": "SAIL",
-          "name": "Steel Authority of India",
-          "close": 153.95,
-          "return_1d": -0.35,
-          "return_1w": -3.02,
-          "return_1m": -10.13
-        },
-        {
-          "ticker": "VEDL",
-          "name": "Vedanta Ltd",
-          "close": 226.36,
-          "return_1d": -0.19,
-          "return_1w": -4.6,
-          "return_1m": -11.24
-        }
-      ],
-      "rank": 7,
-      "rank_change_1w": 0,
-      "return_3m": -12.16,
+      "return_3m": 0.92,
       "rrg_quadrant": "IMPROVING"
     },
     {
       "name": "Nifty Energy",
       "slug": "nifty_energy",
       "description": "Integrated refining, power generation, solar/green utilities & gas transmission",
-      "return_1d": -0.0,
-      "return_1w": -1.47,
+      "return_1d": -0.04,
+      "return_1w": -1.66,
       "return_1m": -4.7,
       "official_return_1d": null,
       "official_return_1w": null,
       "official_return_1m": null,
       "advances": 4,
       "declines": 6,
-      "advances_1d": 5,
+      "advances_1d": 4,
       "declines_1d": 5,
       "advances_1w": 4,
       "declines_1w": 6,
@@ -2958,17 +2839,17 @@
       "declines_1m": 8,
       "total_constituents": 10,
       "breadth_pct": 40.0,
-      "breadth_pct_1d": 50.0,
+      "breadth_pct_1d": 40.0,
       "breadth_pct_1w": 40.0,
       "breadth_pct_1m": 10.0,
-      "status": "CONSOLIDATION",
+      "status": "DISTRIBUTION",
       "top_stock": {
         "ticker": "JSWENERGY",
         "name": "JSW Energy Ltd",
-        "close": 495.0,
-        "return_1d": 0.4,
-        "return_1w": 3.49,
-        "return_1m": -3.86
+        "close": 493.05,
+        "return_1d": -0.0,
+        "return_1w": 1.59,
+        "return_1m": -3.94
       },
       "bottom_stock": {
         "ticker": "GAIL",
@@ -2982,10 +2863,10 @@
         {
           "ticker": "JSWENERGY",
           "name": "JSW Energy Ltd",
-          "close": 495.0,
-          "return_1d": 0.4,
-          "return_1w": 3.49,
-          "return_1m": -3.86
+          "close": 493.05,
+          "return_1d": -0.0,
+          "return_1w": 1.59,
+          "return_1m": -3.94
         },
         {
           "ticker": "NTPC",
@@ -3060,34 +2941,153 @@
           "return_1m": 0.01
         }
       ],
-      "rank": 8,
+      "rank": 7,
       "rank_change_1w": 0,
       "return_3m": -9.87,
       "rrg_quadrant": "LAGGING"
     },
     {
+      "name": "Nifty Metal",
+      "slug": "nifty_metal",
+      "description": "Ferrous & non-ferrous producers, steel, aluminium, zinc & mining",
+      "return_1d": 0.15,
+      "return_1w": -1.7,
+      "return_1m": -5.65,
+      "official_return_1d": null,
+      "official_return_1w": null,
+      "official_return_1m": null,
+      "advances": 1,
+      "declines": 7,
+      "advances_1d": 2,
+      "declines_1d": 4,
+      "advances_1w": 1,
+      "declines_1w": 7,
+      "advances_1m": 1,
+      "declines_1m": 8,
+      "total_constituents": 9,
+      "breadth_pct": 11.1,
+      "breadth_pct_1d": 22.2,
+      "breadth_pct_1w": 11.1,
+      "breadth_pct_1m": 11.1,
+      "status": "DISTRIBUTION",
+      "top_stock": {
+        "ticker": "COALINDIA",
+        "name": "Coal India Ltd",
+        "close": 387.3,
+        "return_1d": 1.33,
+        "return_1w": 0.36,
+        "return_1m": -1.09
+      },
+      "bottom_stock": {
+        "ticker": "VEDL",
+        "name": "Vedanta Ltd",
+        "close": 226.36,
+        "return_1d": -0.19,
+        "return_1w": -4.6,
+        "return_1m": -11.24
+      },
+      "stocks": [
+        {
+          "ticker": "COALINDIA",
+          "name": "Coal India Ltd",
+          "close": 387.3,
+          "return_1d": 1.33,
+          "return_1w": 0.36,
+          "return_1m": -1.09
+        },
+        {
+          "ticker": "TATASTEEL",
+          "name": "Tata Steel Ltd",
+          "close": 162.11,
+          "return_1d": -0.09,
+          "return_1w": -0.03,
+          "return_1m": -10.68
+        },
+        {
+          "ticker": "JSWSTEEL",
+          "name": "JSW Steel Ltd",
+          "close": 1312.4,
+          "return_1d": -0.01,
+          "return_1w": -0.2,
+          "return_1m": -1.47
+        },
+        {
+          "ticker": "HINDALCO",
+          "name": "Hindalco Industries Ltd",
+          "close": 925.0,
+          "return_1d": 0.0,
+          "return_1w": -0.35,
+          "return_1m": 0.18
+        },
+        {
+          "ticker": "NMDC",
+          "name": "NMDC Ltd",
+          "close": 65.81,
+          "return_1d": -0.06,
+          "return_1w": -1.35,
+          "return_1m": -5.04
+        },
+        {
+          "ticker": "NATIONALUM",
+          "name": "National Aluminium",
+          "close": 295.05,
+          "return_1d": 0.73,
+          "return_1w": -2.01,
+          "return_1m": -8.06
+        },
+        {
+          "ticker": "SAIL",
+          "name": "Steel Authority of India",
+          "close": 153.95,
+          "return_1d": -0.35,
+          "return_1w": -3.02,
+          "return_1m": -10.13
+        },
+        {
+          "ticker": "JINDALSTEL",
+          "name": "Jindal Steel & Power",
+          "close": 1101.0,
+          "return_1d": 0.0,
+          "return_1w": -4.14,
+          "return_1m": -3.34
+        },
+        {
+          "ticker": "VEDL",
+          "name": "Vedanta Ltd",
+          "close": 226.36,
+          "return_1d": -0.19,
+          "return_1w": -4.6,
+          "return_1m": -11.24
+        }
+      ],
+      "rank": 8,
+      "rank_change_1w": 0,
+      "return_3m": -11.87,
+      "rrg_quadrant": "IMPROVING"
+    },
+    {
       "name": "Nifty IT",
       "slug": "nifty_it",
       "description": "Information Technology leaders driving export services & software",
-      "return_1d": -1.52,
-      "return_1w": -4.14,
-      "return_1m": 3.46,
+      "return_1d": -1.09,
+      "return_1w": -4.32,
+      "return_1m": 3.71,
       "official_return_1d": -2.0,
       "official_return_1w": -6.48,
       "official_return_1m": 1.91,
       "advances": 1,
       "declines": 8,
       "advances_1d": 0,
-      "declines_1d": 8,
+      "declines_1d": 6,
       "advances_1w": 1,
       "declines_1w": 8,
-      "advances_1m": 6,
-      "declines_1m": 3,
+      "advances_1m": 7,
+      "declines_1m": 2,
       "total_constituents": 9,
       "breadth_pct": 11.1,
       "breadth_pct_1d": 0.0,
       "breadth_pct_1w": 11.1,
-      "breadth_pct_1m": 66.7,
+      "breadth_pct_1m": 77.8,
       "status": "DISTRIBUTION",
       "top_stock": {
         "ticker": "COFORGE",
@@ -3131,20 +3131,20 @@
           "return_1m": 5.73
         },
         {
-          "ticker": "MPHASIS",
-          "name": "Mphasis Ltd",
-          "close": 2415.0,
-          "return_1d": -1.91,
-          "return_1w": -1.79,
-          "return_1m": -1.23
-        },
-        {
           "ticker": "LTTS",
           "name": "L&T Technology Services",
           "close": 4461.9,
           "return_1d": -0.79,
           "return_1w": -1.8,
           "return_1m": 6.03
+        },
+        {
+          "ticker": "MPHASIS",
+          "name": "Mphasis Ltd",
+          "close": 2462.0,
+          "return_1d": 0.0,
+          "return_1w": -2.45,
+          "return_1m": 1.2
         },
         {
           "ticker": "WIPRO",
@@ -3165,10 +3165,10 @@
         {
           "ticker": "HCLTECH",
           "name": "HCL Technologies Ltd",
-          "close": 1433.5,
-          "return_1d": -1.95,
-          "return_1w": -7.9,
-          "return_1m": 5.74
+          "close": 1462.0,
+          "return_1d": 0.0,
+          "return_1w": -8.89,
+          "return_1m": 5.59
         },
         {
           "ticker": "INFY",
@@ -3181,7 +3181,7 @@
       ],
       "rank": 9,
       "rank_change_1w": -2,
-      "return_3m": 7.27,
+      "return_3m": 7.79,
       "rrg_quadrant": "LAGGING"
     },
     {

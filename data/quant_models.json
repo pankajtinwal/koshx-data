@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:11:51.558177Z",
+  "updated_at": "2026-12-18T03:31:35.580893Z",
   "total_stocks": 132,
   "models": {
     "ema": {
@@ -618,12 +618,12 @@
           "ticker": "CHOICEIN",
           "name": "Choice International",
           "sector": "Financial Services",
-          "price": 773.25,
+          "price": 386.62,
           "x": 2.5,
           "y": 1.13,
-          "ema_20": 764.61,
-          "ema_50": 754.41,
-          "ema_200": 744.61,
+          "ema_20": 382.3,
+          "ema_50": 377.21,
+          "ema_200": 372.3,
           "is_bull": true,
           "quadrant": 1,
           "is_pullback_buy": false
@@ -1875,7 +1875,7 @@
         "x_min": -0.4708,
         "x_max": 0.2934,
         "x_mean": -0.0678,
-        "ss_xx": 3.514291
+        "ss_xx": 3.514288
       },
       "stats": {
         "outlier_count": 5
@@ -2521,7 +2521,7 @@
           "ticker": "CHOICEIN",
           "name": "Choice International",
           "sector": "Financial Services",
-          "price": 773.25,
+          "price": 386.62,
           "x": 1.61,
           "y": 0.91,
           "expected_y": 0.69,
@@ -4121,7 +4121,7 @@
           "ticker": "CHOICEIN",
           "name": "Choice International",
           "sector": "Financial Services",
-          "price": 773.25,
+          "price": 386.62,
           "x": 0.52,
           "y": -0.3,
           "raw_v": 1.41,
@@ -6279,7 +6279,7 @@
           "ticker": "CHOICEIN",
           "name": "Choice International",
           "sector": "Financial Services",
-          "price": 773.25,
+          "price": 386.62,
           "x": 14.3,
           "y": 0.51,
           "half_life_days": 14.3,
@@ -8445,7 +8445,7 @@
           "ticker": "CHOICEIN",
           "name": "Choice International",
           "sector": "Financial Services",
-          "price": 773.25,
+          "price": 386.62,
           "x": 0.394,
           "y": 4.05,
           "hurst_exponent": 0.394,
