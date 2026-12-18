@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T10:30:14.017351Z",
-  "market_date": "18 Dec 2026, 04:00 PM IST",
+  "updated_at": "2026-12-18T16:11:56.489290Z",
+  "market_date": "18 Dec 2026, 09:41 PM IST",
   "macro_regime": {
     "name": "CORRECTIVE DISTRIBUTION",
     "description": "Selling pressure dominant across index constituents.",
@@ -59,9 +59,9 @@
     "volatility": {
       "realized_vol_20d_pct": 15.6,
       "realized_vol_percentile_1y": 73.2,
-      "india_vix": 13.39,
-      "india_vix_percentile_1y": 40.8,
-      "vix_minus_rv_spread": -2.17,
+      "india_vix": 14.16,
+      "india_vix_percentile_1y": 50.4,
+      "vix_minus_rv_spread": -1.4,
       "vol_environment": "CONTAINED VOLATILITY (NORMAL RISK PREMIUM)"
     },
     "conditional_stats": {
@@ -199,18 +199,18 @@
     },
     "nifty_pharma": {
       "symbol": "^CNXPHARMA",
-      "close": 31693.9,
-      "change_pts": 422.75,
-      "return_1d": 1.35,
-      "return_1w": 4.86,
-      "return_1m": 12.39,
-      "high_1w": 31769.55,
+      "close": 31231.5,
+      "change_pts": -39.65,
+      "return_1d": -0.13,
+      "return_1w": 3.21,
+      "return_1m": 10.92,
+      "high_1w": 31306.75,
       "low_1w": 30040.15,
-      "candles_count": 62
+      "candles_count": 61
     },
     "india_vix_meta": {
-      "level": 13.39,
-      "percentile_1y": 40.8
+      "level": 14.16,
+      "percentile_1y": 50.4
     }
   },
   "nifty_50_summary": {
@@ -2056,9 +2056,9 @@
       "return_1d": 1.53,
       "return_1w": 5.52,
       "return_1m": 12.06,
-      "official_return_1d": 1.35,
-      "official_return_1w": 4.86,
-      "official_return_1m": 12.39,
+      "official_return_1d": -0.13,
+      "official_return_1w": 3.21,
+      "official_return_1m": 10.92,
       "advances": 11,
       "declines": 1,
       "advances_1d": 9,
