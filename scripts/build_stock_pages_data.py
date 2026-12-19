@@ -11,6 +11,7 @@ Exports to:
 import os
 import sys
 import json
+import math
 import re
 from datetime import datetime
 
@@ -152,6 +153,100 @@ def compute_rsi_14(closes: list, period: int = 14) -> float:
     rs = avg_gain / avg_loss
     return round(100.0 - (100.0 / (1.0 + rs)), 1)
 
+def compute_volatility_metrics(candles: list, nifty_close_by_date: dict, current_price: float) -> dict:
+    """Compute 1Y Beta vs Nifty 50, Wilder 14D ATR (₹ & %), 20D Realized Volatility, and 1Y Vol Percentile."""
+    n = len(candles)
+    if n < 2 or current_price <= 0:
+        return {
+            "beta_1y": None,
+            "beta_window_days": 0,
+            "atr_14": 0.0,
+            "atr_14_pct": 0.0,
+            "realized_vol_20d_pct": 0.0,
+            "vol_percentile_1y": 50.0,
+        }
+
+    # 1. Wilder 14D Average True Range (ATR)
+    trs = []
+    for i in range(1, n):
+        h = float(candles[i].get("high", candles[i]["close"]))
+        l = float(candles[i].get("low", candles[i]["close"]))
+        prev_c = float(candles[i - 1]["close"])
+        tr = max(h - l, abs(h - prev_c), abs(l - prev_c))
+        trs.append(tr)
+    if len(trs) >= 14:
+        atr = sum(trs[:14]) / 14.0
+        for tr in trs[14:]:
+            atr = (atr * 13.0 + tr) / 14.0
+    else:
+        atr = sum(trs) / max(1, len(trs))
+    atr_14 = round(atr, 2)
+    atr_14_pct = round((atr / current_price) * 100.0, 2) if current_price > 0 else 0.0
+
+    # 2. 20D Annualized Realized Volatility & 1Y Percentile
+    daily_rets = []
+    for i in range(1, n):
+        prev_c = float(candles[i - 1]["close"])
+        curr_c = float(candles[i]["close"])
+        if prev_c > 0:
+            daily_rets.append((curr_c - prev_c) / prev_c)
+        else:
+            daily_rets.append(0.0)
+
+    def sample_ann_vol(window: list):
+        m = len(window)
+        if m < 2:
+            return 0.0
+        mean = sum(window) / m
+        var = sum((x - mean) ** 2 for x in window) / (m - 1)
+        return math.sqrt(var) * math.sqrt(252.0) * 100.0
+
+    rv_series = []
+    for i in range(20, len(daily_rets) + 1):
+        rv_series.append(sample_ann_vol(daily_rets[i - 20 : i]))
+
+    if rv_series:
+        rv_20d = rv_series[-1]
+        lookback_rv = rv_series[-252:]
+        below_or_eq = sum(1 for v in lookback_rv if v <= rv_20d)
+        vol_pctile = round((below_or_eq / len(lookback_rv)) * 100.0, 1)
+    else:
+        rv_20d = sample_ann_vol(daily_rets)
+        vol_pctile = 50.0
+
+    # 3. 1Y Beta vs Nifty 50 (aligned strictly by consecutive trading dates)
+    aligned_pairs = []
+    for i in range(1, n):
+        d_prev = candles[i - 1].get("date")
+        d_curr = candles[i].get("date")
+        if d_prev in nifty_close_by_date and d_curr in nifty_close_by_date:
+            s_prev = float(candles[i - 1]["close"])
+            s_curr = float(candles[i]["close"])
+            m_prev = float(nifty_close_by_date[d_prev])
+            m_curr = float(nifty_close_by_date[d_curr])
+            if s_prev > 0 and m_prev > 0:
+                aligned_pairs.append(((s_curr - s_prev) / s_prev, (m_curr - m_prev) / m_prev))
+
+    recent_pairs = aligned_pairs[-252:]
+    beta_1y = None
+    beta_window = len(recent_pairs)
+    if beta_window >= 20:
+        mean_s = sum(p[0] for p in recent_pairs) / beta_window
+        mean_m = sum(p[1] for p in recent_pairs) / beta_window
+        cov = sum((p[0] - mean_s) * (p[1] - mean_m) for p in recent_pairs) / (beta_window - 1)
+        var_m = sum((p[1] - mean_m) ** 2 for p in recent_pairs) / (beta_window - 1)
+        if var_m > 0:
+            beta_1y = round(cov / var_m, 2)
+
+    return {
+        "beta_1y": beta_1y,
+        "beta_window_days": beta_window,
+        "atr_14": atr_14,
+        "atr_14_pct": atr_14_pct,
+        "realized_vol_20d_pct": round(rv_20d, 1),
+        "vol_percentile_1y": vol_pctile,
+    }
+
 def compute_returns(closes: list) -> dict:
     """Compute standard multi-timeframe percentage returns."""
     n = len(closes)
@@ -201,7 +296,26 @@ def main():
     with open(HISTORY_FILE, "r") as f:
         history = json.load(f)
 
-    print(f"Loaded {len(mtf_stocks)} MTF stocks. Building data pipeline...")
+    nifty_close_by_date = {}
+    for candidate_path in (
+        os.path.join(PUBLIC_DATA_DIR, "fii_dii_data.json"),
+        os.path.join(DATA_DIR, "fii_dii_data.json"),
+    ):
+        if os.path.exists(candidate_path):
+            try:
+                with open(candidate_path, "r") as f:
+                    fd = json.load(f)
+                for row in fd.get("daily_history_3y", []):
+                    dt = row.get("date")
+                    nc = row.get("nifty_close")
+                    if dt and isinstance(nc, (int, float)) and nc > 0:
+                        nifty_close_by_date[dt] = float(nc)
+                if nifty_close_by_date:
+                    break
+            except Exception as e:
+                print(f"[Warn] Could not load Nifty benchmark from {candidate_path}: {e}")
+
+    print(f"Loaded {len(mtf_stocks)} MTF stocks and {len(nifty_close_by_date)} Nifty 50 sessions. Building data pipeline...")
 
     # Group stocks by sector for peer selection
     sector_map = {}
@@ -264,6 +378,7 @@ def main():
         ema_200 = ema_200_arr[-1] if ema_200_arr[-1] is not None else current_price
 
         rsi_14 = compute_rsi_14(closes, 14)
+        vol_metrics = compute_volatility_metrics(candles, nifty_close_by_date, current_price)
         returns = compute_returns(closes)
 
         # Volume stats
@@ -496,6 +611,12 @@ def main():
                 "ema_50": ema_50,
                 "ema_200": ema_200,
                 "rsi_14": rsi_14,
+                "beta_1y": vol_metrics["beta_1y"],
+                "beta_window_days": vol_metrics["beta_window_days"],
+                "atr_14": vol_metrics["atr_14"],
+                "atr_14_pct": vol_metrics["atr_14_pct"],
+                "realized_vol_20d_pct": vol_metrics["realized_vol_20d_pct"],
+                "vol_percentile_1y": vol_metrics["vol_percentile_1y"],
                 "trend_regime": trend_regime,
                 "returns": returns,
             },
@@ -554,6 +675,12 @@ def main():
             "mtf_leverage": f"{mtf_leverage_multiplier}x",
             "trend_regime": trend_regime,
             "rsi_14": rsi_14,
+            "beta_1y": vol_metrics["beta_1y"],
+            "beta_window_days": vol_metrics["beta_window_days"],
+            "atr_14": vol_metrics["atr_14"],
+            "atr_14_pct": vol_metrics["atr_14_pct"],
+            "realized_vol_20d_pct": vol_metrics["realized_vol_20d_pct"],
+            "vol_percentile_1y": vol_metrics["vol_percentile_1y"],
             "candles_count": len(candles),
         })
 
