@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:52:06.665840Z",
+  "updated_at": "2026-12-21T03:31:11.857245Z",
   "timeframes": [
     "1D",
     "1W",
@@ -1811,13 +1811,13 @@
       "index_id": "sector_infrastructure_construction",
       "constituents_count": 9,
       "returns": {
-        "1d": 5.84,
-        "1w": 4.39,
-        "1m": 3.37,
-        "3m": -7.42,
-        "6m": -11.61,
-        "1y": -9.04,
-        "3y": 28.33
+        "1d": -1.24,
+        "1w": -2.59,
+        "1m": -3.54,
+        "3m": -13.61,
+        "6m": -17.52,
+        "1y": -15.12,
+        "3y": 19.75
       },
       "stocks": [
         {
@@ -1897,17 +1897,17 @@
           "name": "Felix Industries",
           "exchange": "NSE",
           "sector": "Infrastructure & Construction",
-          "latest_close": 280.8,
-          "change_pct": 62.55,
+          "latest_close": 170.8,
+          "change_pct": -1.13,
           "weight_pct": 11.11,
           "returns": {
-            "1d": 62.55,
-            "1w": 65.66,
-            "1m": 57.62,
-            "3m": 36.21,
-            "6m": 55.96,
-            "1y": 84.98,
-            "3y": 58.42
+            "1d": -1.13,
+            "1w": 0.77,
+            "1m": -4.13,
+            "3m": -17.15,
+            "6m": -5.14,
+            "1y": 12.52,
+            "3y": -3.64
           }
         },
         {
