@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:44:08.755788Z",
+  "updated_at": "2026-12-21T19:48:41.204257Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -8548,9 +8548,9 @@
           "name": "Jio Financial Services Ltd",
           "sector": "Financial Services",
           "price": 204.5,
-          "x": 231.4,
+          "x": 231.3,
           "y": -2.63,
-          "half_life_days": 231.4,
+          "half_life_days": 231.3,
           "spread_zscore": -2.63,
           "ar1_b": 0.997,
           "is_high_elasticity": false
@@ -11021,9 +11021,9 @@
           "sector": "Chemicals & Materials",
           "price": 1440.7,
           "x": 93.5,
-          "y": 2.72,
+          "y": 2.71,
           "half_life_days": 93.5,
-          "spread_zscore": 2.72,
+          "spread_zscore": 2.71,
           "ar1_b": 0.9926,
           "is_high_elasticity": false
         },
