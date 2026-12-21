@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:13:53.400699Z",
+  "updated_at": "2026-12-21T11:44:08.755788Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -10436,7 +10436,7 @@
           "y": 1.26,
           "half_life_days": 13.9,
           "spread_zscore": 1.26,
-          "ar1_b": 0.9513,
+          "ar1_b": 0.9512,
           "is_high_elasticity": false
         },
         {
@@ -10892,7 +10892,7 @@
           "y": 2.03,
           "half_life_days": 21.5,
           "spread_zscore": 2.03,
-          "ar1_b": 0.9682,
+          "ar1_b": 0.9683,
           "is_high_elasticity": false
         },
         {
@@ -11021,9 +11021,9 @@
           "sector": "Chemicals & Materials",
           "price": 1440.7,
           "x": 93.5,
-          "y": 2.71,
+          "y": 2.72,
           "half_life_days": 93.5,
-          "spread_zscore": 2.71,
+          "spread_zscore": 2.72,
           "ar1_b": 0.9926,
           "is_high_elasticity": false
         },

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T11:14:01.480163Z",
-  "market_date": "21 Dec 2026, 04:44 PM IST",
+  "updated_at": "2026-12-21T11:44:13.064641Z",
+  "market_date": "21 Dec 2026, 05:14 PM IST",
   "macro_regime": {
     "name": "CORRECTIVE DISTRIBUTION",
     "description": "Selling pressure dominant across index constituents.",
@@ -11,12 +11,12 @@
       "1d": {
         "name": "CORRECTIVE DISTRIBUTION",
         "description": "Selling pressure dominant across index constituents.",
-        "cap_vs_equal_weight_divergence": -0.3,
-        "nifty_cap_weighted": -0.95,
+        "cap_vs_equal_weight_divergence": -0.31,
+        "nifty_cap_weighted": -0.96,
         "nifty_equal_weighted": -0.65,
         "quant_bullets": [
-          "Nifty 50 closed -0.95% with 14 advances vs 36 declines.",
-          "Cap-weighted divergence stands at -0.30%, indicating broad participation.",
+          "Nifty 50 closed -0.96% with 14 advances vs 36 declines.",
+          "Cap-weighted divergence stands at -0.31%, indicating broad participation.",
           "Constituent breadth: 70% of stocks trade above 50 DMA, indicating defensive regime."
         ]
       },
@@ -144,8 +144,8 @@
     "nifty_50": {
       "symbol": "^NSEI",
       "close": 25562.55,
-      "change_pts": -245.55,
-      "return_1d": -0.95,
+      "change_pts": -246.5,
+      "return_1d": -0.96,
       "return_1w": -1.42,
       "return_1m": -0.92,
       "high_1w": 26050.2,
@@ -215,7 +215,7 @@
   },
   "nifty_50_summary": {
     "close": 25562.55,
-    "return_1d": -0.95,
+    "return_1d": -0.96,
     "return_1w": -1.42,
     "return_1m": -0.92,
     "high_1w": 26050.2,
