@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-22T11:28:25.535721Z",
-  "market_date": "21-Dec-2026",
+  "updated_at": "2026-12-22T17:31:28.328129Z",
+  "market_date": "22-Dec-2026",
   "today": {
-    "date": "21-Dec-2026",
+    "date": "22-Dec-2026",
     "fii": {
-      "buy": 13769.35,
-      "sell": 23199.02,
-      "net": -9429.67
+      "buy": 11542.58,
+      "sell": 14076.89,
+      "net": -2534.31
     },
     "dii": {
-      "buy": 21493.93,
-      "sell": 13839.29,
-      "net": 7654.64
+      "buy": 15436.64,
+      "sell": 12105.2,
+      "net": 3331.44
     },
-    "combined_net_cr": -1775.03,
-    "absorption_ratio_pct": 81.18,
+    "combined_net_cr": 797.13,
+    "absorption_ratio_pct": 131.45,
     "active_regime": "Domestic Absorption (The Tug of War)",
-    "regime_description": "FIIs are liquidating while domestic mutual funds absorb supply through systematic SIP inflows (Absorption: 81.18%).",
-    "fii_index_futures_long_pct": 23.7,
-    "fii_index_futures_short_pct": 76.3,
+    "regime_description": "FIIs are liquidating while domestic mutual funds absorb supply through systematic SIP inflows (Absorption: 131.45%).",
+    "fii_index_futures_long_pct": 23.4,
+    "fii_index_futures_short_pct": 76.6,
     "fii_fno_sentiment": "Bearish Leaning / Moderate Short Bias",
-    "client_retail_long_pct": 72.0,
-    "pro_desk_long_pct": 34.2,
-    "dii_fno_long_pct": 59.3,
-    "z_score_fii": -3.43,
-    "flow_classification": "STATISTICAL OUTLIER (-3.4\u03c3)"
+    "client_retail_long_pct": 74.3,
+    "pro_desk_long_pct": 36.3,
+    "dii_fno_long_pct": 56.4,
+    "z_score_fii": -0.56,
+    "flow_classification": "ELEVATED FLOW"
   },
   "summary_stats_3y": {
-    "total_fii_net_cr": -201802.11,
-    "total_dii_net_cr": 825537.48,
-    "cumulative_absorption_ratio": 409.1,
-    "nifty_3y_return_pct": 20.0,
-    "avg_daily_fii_flow": -273.4,
-    "avg_daily_dii_flow": 1118.6
+    "total_fii_net_cr": -204336.42,
+    "total_dii_net_cr": 828868.92,
+    "cumulative_absorption_ratio": 405.6,
+    "nifty_3y_return_pct": 19.6,
+    "avg_daily_fii_flow": -276.5,
+    "avg_daily_dii_flow": 1121.6
   },
   "daily_history_3y": [
     {
@@ -11842,6 +11842,22 @@
       "cum_dii": 1210937.48,
       "fii_long_ratio": 23.7,
       "absorption_ratio": 81.2
+    },
+    {
+      "date": "2026-12-22",
+      "nifty_open": 25570.9,
+      "nifty_high": 25609.55,
+      "nifty_low": 25247.85,
+      "nifty_close": 25465.2,
+      "nifty_change": -97.35,
+      "nifty_change_pct": -0.38,
+      "fii_net": -2534.31,
+      "dii_net": 3331.44,
+      "combined_net": 797.13,
+      "cum_fii": -388536.42,
+      "cum_dii": 1214268.92,
+      "fii_long_ratio": 23.4,
+      "absorption_ratio": 131.5
     }
   ],
   "regimes_matrix": [
@@ -12262,9 +12278,9 @@
         "nifty_ret": 12.61
       },
       "Dec": {
-        "fii": 97,
-        "dii": 33400,
-        "nifty_ret": -1.81
+        "fii": -2437,
+        "dii": 36732,
+        "nifty_ret": -2.18
       }
     }
   }
