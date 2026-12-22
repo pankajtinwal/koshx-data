@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T17:42:15.239343Z",
-  "market_date": "22 Dec 2026, 11:12 PM IST",
+  "updated_at": "2026-12-22T17:58:02.862715Z",
+  "market_date": "22 Dec 2026, 11:28 PM IST",
   "macro_regime": {
     "name": "CORRECTIVE DISTRIBUTION",
     "description": "Selling pressure dominant across index constituents.",
@@ -144,7 +144,7 @@
     "nifty_50": {
       "symbol": "^NSEI",
       "close": 25465.2,
-      "change_pts": -88.5,
+      "change_pts": -88.2,
       "return_1d": -0.35,
       "return_1w": -1.68,
       "return_1m": -1.3,
