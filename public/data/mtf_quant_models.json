@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:12:53.538866Z",
+  "updated_at": "2026-12-22T03:32:09.880596Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -1472,12 +1472,12 @@
           "ticker": "GAIL",
           "name": "GAIL (India) Ltd",
           "sector": "Oil, Gas & Energy",
-          "price": 186.5,
+          "price": 181.5,
           "x": 0.5,
           "y": -2.24,
-          "ema_20": 190.77,
-          "ema_50": 185.57,
-          "ema_200": 175.05,
+          "ema_20": 185.66,
+          "ema_50": 180.6,
+          "ema_200": 170.35,
           "is_bull": true,
           "quadrant": 4,
           "is_pullback_buy": true
@@ -5581,11 +5581,11 @@
           "ticker": "GAIL",
           "name": "GAIL (India) Ltd",
           "sector": "Oil, Gas & Energy",
-          "price": 186.5,
+          "price": 181.5,
           "x": 7.02,
           "y": -7.43,
           "expected_y": -1.03,
-          "residual": -6.4,
+          "residual": -6.39,
           "studentized_residual": -1.96,
           "is_outlier": false
         },
@@ -6123,8 +6123,8 @@
           "ticker": "GAIL",
           "name": "GAIL (India) Ltd",
           "sector": "Oil, Gas & Energy",
-          "price": 186.5,
-          "x": -1.98,
+          "price": 181.5,
+          "x": -1.97,
           "y": -0.26,
           "raw_v": -6.44,
           "raw_a": -0.71,
@@ -8728,9 +8728,9 @@
           "name": "Tata Power Company Ltd",
           "sector": "Renewable Energy & Utilities",
           "price": 324.4,
-          "x": 85.4,
+          "x": 85.5,
           "y": -1.9,
-          "half_life_days": 85.4,
+          "half_life_days": 85.5,
           "spread_zscore": -1.9,
           "ar1_b": 0.9919,
           "is_high_elasticity": false
@@ -10335,7 +10335,7 @@
           "ticker": "GAIL",
           "name": "GAIL (India) Ltd",
           "sector": "Oil, Gas & Energy",
-          "price": 186.5,
+          "price": 181.5,
           "x": 13.0,
           "y": 0.93,
           "half_life_days": 13.0,
@@ -10436,7 +10436,7 @@
           "y": 1.26,
           "half_life_days": 13.9,
           "spread_zscore": 1.26,
-          "ar1_b": 0.9513,
+          "ar1_b": 0.9512,
           "is_high_elasticity": false
         },
         {
@@ -10892,7 +10892,7 @@
           "y": 2.03,
           "half_life_days": 21.5,
           "spread_zscore": 2.03,
-          "ar1_b": 0.9682,
+          "ar1_b": 0.9683,
           "is_high_elasticity": false
         },
         {
@@ -11021,9 +11021,9 @@
           "sector": "Chemicals & Materials",
           "price": 1440.7,
           "x": 93.5,
-          "y": 2.71,
+          "y": 2.72,
           "half_life_days": 93.5,
-          "spread_zscore": 2.71,
+          "spread_zscore": 2.72,
           "ar1_b": 0.9926,
           "is_high_elasticity": false
         },
@@ -13535,7 +13535,7 @@
           "ticker": "GAIL",
           "name": "GAIL (India) Ltd",
           "sector": "Oil, Gas & Energy",
-          "price": 186.5,
+          "price": 181.5,
           "x": 0.458,
           "y": 1.97,
           "hurst_exponent": 0.458,
