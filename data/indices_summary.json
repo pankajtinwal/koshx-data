@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:16:17.109380Z",
+  "updated_at": "2026-12-22T10:48:15.958302Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -8,9 +8,9 @@
       "name": "Master Composite Index",
       "type": "master",
       "file": "data/master_index.json",
-      "current_value": 1823.4,
+      "current_value": 1823.45,
       "prev_close": 1831.66,
-      "change_pts": -8.26,
+      "change_pts": -8.21,
       "change_pct": -0.45,
       "day_open": 1840.22,
       "day_high": 1861.89,
@@ -20,11 +20,11 @@
       "all_time_return_pct": 82.34,
       "returns": {
         "1d": -0.45,
-        "1w": -1.01,
+        "1w": -1.0,
         "1m": -0.76,
         "3m": -6.13,
-        "6m": -1.32,
-        "1y": 11.68,
+        "6m": -1.31,
+        "1y": 11.69,
         "3y": 82.34
       },
       "constituents_count": 132,
@@ -1596,6 +1596,24 @@
           }
         },
         {
+          "ticker": "KPGEL",
+          "name": "KP Green Engineering",
+          "exchange": "BSE",
+          "sector": "Capital Goods & Engineering",
+          "latest_close": 205.7,
+          "change_pct": -1.79,
+          "weight_pct": 0.76,
+          "returns": {
+            "1d": -1.79,
+            "1w": -1.46,
+            "1m": -12.21,
+            "3m": -30.74,
+            "6m": -46.14,
+            "1y": -52.13,
+            "3y": -1.83
+          }
+        },
+        {
           "ticker": "KEI",
           "name": "KEI Industries",
           "exchange": "NSE",
@@ -1719,24 +1737,6 @@
             "6m": -41.71,
             "1y": 28.9,
             "3y": 60.15
-          }
-        },
-        {
-          "ticker": "KPGEL",
-          "name": "KP Green Engineering",
-          "exchange": "BSE",
-          "sector": "Capital Goods & Engineering",
-          "latest_close": 205.0,
-          "change_pct": -2.12,
-          "weight_pct": 0.76,
-          "returns": {
-            "1d": -2.12,
-            "1w": -1.8,
-            "1m": -12.51,
-            "3m": -30.98,
-            "6m": -46.32,
-            "1y": -52.29,
-            "3y": -2.16
           }
         },
         {
@@ -2710,24 +2710,24 @@
       "name": "Capital Goods & Engineering",
       "type": "sector",
       "file": "data/sector_capital_goods_engineering.json",
-      "current_value": 2280.03,
+      "current_value": 2280.51,
       "prev_close": 2311.12,
-      "change_pts": -31.09,
-      "change_pct": -1.35,
+      "change_pts": -30.61,
+      "change_pct": -1.32,
       "day_open": 2309.0,
       "day_high": 2325.2,
       "day_low": 2242.5,
       "high_52w": 2597.16,
       "low_52w": 1597.96,
-      "all_time_return_pct": 128.0,
+      "all_time_return_pct": 128.05,
       "returns": {
-        "1d": -1.35,
-        "1w": -1.45,
-        "1m": -1.88,
-        "3m": -8.19,
-        "6m": -5.52,
-        "1y": 19.65,
-        "3y": 128.0
+        "1d": -1.32,
+        "1w": -1.43,
+        "1m": -1.86,
+        "3m": -8.17,
+        "6m": -5.5,
+        "1y": 19.68,
+        "3y": 128.05
       },
       "constituents_count": 16,
       "constituents": [
@@ -2894,6 +2894,24 @@
           }
         },
         {
+          "ticker": "KPGEL",
+          "name": "KP Green Engineering",
+          "exchange": "BSE",
+          "sector": "Capital Goods & Engineering",
+          "latest_close": 205.7,
+          "change_pct": -1.79,
+          "weight_pct": 6.25,
+          "returns": {
+            "1d": -1.79,
+            "1w": -1.46,
+            "1m": -12.21,
+            "3m": -30.74,
+            "6m": -46.14,
+            "1y": -52.13,
+            "3y": -1.83
+          }
+        },
+        {
           "ticker": "KEI",
           "name": "KEI Industries",
           "exchange": "NSE",
@@ -2909,24 +2927,6 @@
             "6m": -34.9,
             "1y": -18.18,
             "3y": 19.14
-          }
-        },
-        {
-          "ticker": "KPGEL",
-          "name": "KP Green Engineering",
-          "exchange": "BSE",
-          "sector": "Capital Goods & Engineering",
-          "latest_close": 205.0,
-          "change_pct": -2.12,
-          "weight_pct": 6.25,
-          "returns": {
-            "1d": -2.12,
-            "1w": -1.8,
-            "1m": -12.51,
-            "3m": -30.98,
-            "6m": -46.32,
-            "1y": -52.29,
-            "3y": -2.16
           }
         },
         {
@@ -3030,8 +3030,8 @@
       "prev_close": 2420.6,
       "change_pts": -17.13,
       "change_pct": -0.71,
-      "day_open": 2424.34,
-      "day_high": 2457.66,
+      "day_open": 2424.33,
+      "day_high": 2457.65,
       "day_low": 2358.88,
       "high_52w": 2792.17,
       "low_52w": 1677.31,
