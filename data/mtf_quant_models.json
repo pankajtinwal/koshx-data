@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:35:25.448749Z",
+  "updated_at": "2026-12-23T17:53:25.865354Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -10148,7 +10148,7 @@
           "y": 0.51,
           "half_life_days": 13.7,
           "spread_zscore": 0.51,
-          "ar1_b": 0.9505,
+          "ar1_b": 0.9506,
           "is_high_elasticity": false
         },
         {
@@ -10456,9 +10456,9 @@
           "name": "The Indian Hotels Company Ltd",
           "sector": "Consumer Goods & Retail",
           "price": 885.0,
-          "x": 197.4,
+          "x": 197.5,
           "y": 1.23,
-          "half_life_days": 197.4,
+          "half_life_days": 197.5,
           "spread_zscore": 1.23,
           "ar1_b": 0.9965,
           "is_high_elasticity": false

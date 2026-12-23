@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:34:41.894004Z",
+  "updated_at": "2026-12-23T17:52:35.325060Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -3027,8 +3027,8 @@
       "type": "sector",
       "file": "data/sector_chemicals_materials.json",
       "current_value": 2382.81,
-      "prev_close": 2371.94,
-      "change_pts": 10.87,
+      "prev_close": 2371.95,
+      "change_pts": 10.86,
       "change_pct": 0.46,
       "day_open": 2366.02,
       "day_high": 2421.32,
@@ -3669,8 +3669,8 @@
       "type": "sector",
       "file": "data/sector_electronics_consumer_durables.json",
       "current_value": 2241.66,
-      "prev_close": 2232.03,
-      "change_pts": 9.63,
+      "prev_close": 2232.02,
+      "change_pts": 9.64,
       "change_pct": 0.43,
       "day_open": 2238.35,
       "day_high": 2287.36,
