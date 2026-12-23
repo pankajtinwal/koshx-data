@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T10:55:58.827760Z",
-  "market_date": "23 Dec 2026, 04:25 PM IST",
+  "updated_at": "2026-12-23T11:25:24.301506Z",
+  "market_date": "23 Dec 2026, 04:55 PM IST",
   "macro_regime": {
     "name": "CORRECTIVE DISTRIBUTION",
     "description": "Selling pressure dominant across index constituents.",
@@ -11,12 +11,12 @@
       "1d": {
         "name": "CONSOLIDATION",
         "description": "Selective stock-picking regime with sideways sector rotation.",
-        "cap_vs_equal_weight_divergence": 0.25,
-        "nifty_cap_weighted": 0.31,
+        "cap_vs_equal_weight_divergence": 0.26,
+        "nifty_cap_weighted": 0.32,
         "nifty_equal_weighted": 0.06,
         "quant_bullets": [
-          "Nifty 50 closed +0.31% with 24 advances vs 23 declines.",
-          "Cap-weighted divergence stands at +0.25%, indicating broad participation.",
+          "Nifty 50 closed +0.32% with 24 advances vs 23 declines.",
+          "Cap-weighted divergence stands at +0.26%, indicating broad participation.",
           "Constituent breadth: 66% of stocks trade above 50 DMA, indicating defensive regime."
         ]
       },
@@ -144,8 +144,8 @@
     "nifty_50": {
       "symbol": "^NSEI",
       "close": 25526.0,
-      "change_pts": 79.85,
-      "return_1d": 0.31,
+      "change_pts": 80.5,
+      "return_1d": 0.32,
       "return_1w": -0.55,
       "return_1m": 0.7,
       "high_1w": 25880.4,
@@ -167,8 +167,8 @@
     "bank_nifty": {
       "symbol": "^NSEBANK",
       "close": 62990.5,
-      "change_pts": 284.0,
-      "return_1d": 0.45,
+      "change_pts": 293.45,
+      "return_1d": 0.47,
       "return_1w": -0.41,
       "return_1m": 0.65,
       "high_1w": 64037.0,
@@ -215,7 +215,7 @@
   },
   "nifty_50_summary": {
     "close": 25526.0,
-    "return_1d": 0.31,
+    "return_1d": 0.32,
     "return_1w": -0.55,
     "return_1m": 0.7,
     "high_1w": 25880.4,
@@ -1924,7 +1924,7 @@
   },
   "bank_nifty_summary": {
     "close": 62990.5,
-    "return_1d": 0.45,
+    "return_1d": 0.47,
     "return_1w": -0.41,
     "return_1m": 0.65,
     "high_1w": 64037.0,
@@ -2302,7 +2302,7 @@
       "return_1d": 0.6,
       "return_1w": -0.02,
       "return_1m": -1.02,
-      "official_return_1d": 0.45,
+      "official_return_1d": 0.47,
       "official_return_1w": -0.41,
       "official_return_1m": 0.65,
       "advances": 5,
