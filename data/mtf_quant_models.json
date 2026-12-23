@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:57:56.786336Z",
+  "updated_at": "2026-12-23T03:32:23.314957Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -391,6 +391,20 @@
           "is_pullback_buy": false
         },
         {
+          "ticker": "BOSCHLTD",
+          "name": "Bosch Ltd",
+          "sector": "Auto & Ancillaries",
+          "price": 2736.75,
+          "x": 5.49,
+          "y": -0.86,
+          "ema_20": 2760.6,
+          "ema_50": 2594.42,
+          "ema_200": 2150.73,
+          "is_bull": true,
+          "quadrant": 4,
+          "is_pullback_buy": true
+        },
+        {
           "ticker": "EICHERMOT",
           "name": "Eicher Motors Ltd",
           "sector": "Auto & Ancillaries",
@@ -431,20 +445,6 @@
           "is_bull": true,
           "quadrant": 1,
           "is_pullback_buy": false
-        },
-        {
-          "ticker": "BOSCHLTD",
-          "name": "Bosch Ltd",
-          "sector": "Auto & Ancillaries",
-          "price": 54735.0,
-          "x": 5.29,
-          "y": -0.86,
-          "ema_20": 55212.22,
-          "ema_50": 51983.17,
-          "ema_200": 44950.5,
-          "is_bull": true,
-          "quadrant": 4,
-          "is_pullback_buy": true
         },
         {
           "ticker": "MARICO",
@@ -5509,7 +5509,7 @@
           "ticker": "BOSCHLTD",
           "name": "Bosch Ltd",
           "sector": "Auto & Ancillaries",
-          "price": 54735.0,
+          "price": 2736.75,
           "x": 12.61,
           "y": -5.79,
           "expected_y": -1.08,
@@ -5902,7 +5902,7 @@
           "ticker": "BOSCHLTD",
           "name": "Bosch Ltd",
           "sector": "Auto & Ancillaries",
-          "price": 54735.0,
+          "price": 2736.75,
           "x": -0.41,
           "y": -2.36,
           "raw_v": -2.51,
@@ -8489,10 +8489,10 @@
           "sector": "Infrastructure & Construction",
           "price": 1029.5,
           "x": 250.0,
-          "y": -3.49,
+          "y": -3.48,
           "half_life_days": 250.0,
-          "spread_zscore": -3.49,
-          "ar1_b": 1.0245,
+          "spread_zscore": -3.48,
+          "ar1_b": 1.0242,
           "is_high_elasticity": false
         },
         {
@@ -8501,10 +8501,10 @@
           "sector": "Infrastructure & Construction",
           "price": 323.7,
           "x": 250.0,
-          "y": -3.05,
+          "y": -3.04,
           "half_life_days": 250.0,
-          "spread_zscore": -3.05,
-          "ar1_b": 1.0068,
+          "spread_zscore": -3.04,
+          "ar1_b": 1.0067,
           "is_high_elasticity": false
         },
         {
@@ -8513,10 +8513,10 @@
           "sector": "Chemicals & Materials",
           "price": 489.0,
           "x": 15.6,
-          "y": -2.96,
+          "y": -2.95,
           "half_life_days": 15.6,
-          "spread_zscore": -2.96,
-          "ar1_b": 0.9564,
+          "spread_zscore": -2.95,
+          "ar1_b": 0.9565,
           "is_high_elasticity": false
         },
         {
@@ -8528,7 +8528,7 @@
           "y": -2.88,
           "half_life_days": 250.0,
           "spread_zscore": -2.88,
-          "ar1_b": 1.0142,
+          "ar1_b": 1.0141,
           "is_high_elasticity": false
         },
         {
@@ -8540,7 +8540,7 @@
           "y": -2.86,
           "half_life_days": 250.0,
           "spread_zscore": -2.86,
-          "ar1_b": 0.9998,
+          "ar1_b": 0.9997,
           "is_high_elasticity": false
         },
         {
@@ -8549,9 +8549,9 @@
           "sector": "Financial Services",
           "price": 201.78,
           "x": 250.0,
-          "y": -2.66,
+          "y": -2.65,
           "half_life_days": 250.0,
-          "spread_zscore": -2.66,
+          "spread_zscore": -2.65,
           "ar1_b": 0.9995,
           "is_high_elasticity": false
         },
@@ -8572,11 +8572,11 @@
           "name": "Hyundai Motor India Ltd",
           "sector": "Auto & Ancillaries",
           "price": 1833.3,
-          "x": 26.4,
+          "x": 26.5,
           "y": -2.31,
-          "half_life_days": 26.4,
+          "half_life_days": 26.5,
           "spread_zscore": -2.31,
-          "ar1_b": 0.9741,
+          "ar1_b": 0.9742,
           "is_high_elasticity": false
         },
         {
@@ -8588,7 +8588,7 @@
           "y": -2.21,
           "half_life_days": 250.0,
           "spread_zscore": -2.21,
-          "ar1_b": 0.9974,
+          "ar1_b": 0.9973,
           "is_high_elasticity": false
         },
         {
@@ -8600,7 +8600,7 @@
           "y": -2.2,
           "half_life_days": 21.1,
           "spread_zscore": -2.2,
-          "ar1_b": 0.9677,
+          "ar1_b": 0.9676,
           "is_high_elasticity": false
         },
         {
@@ -8608,11 +8608,11 @@
           "name": "Supreme Industries Ltd",
           "sector": "Chemicals & Materials",
           "price": 2950.2,
-          "x": 32.2,
+          "x": 32.3,
           "y": -2.19,
-          "half_life_days": 32.2,
+          "half_life_days": 32.3,
           "spread_zscore": -2.19,
-          "ar1_b": 0.9787,
+          "ar1_b": 0.9788,
           "is_high_elasticity": false
         },
         {
@@ -8620,9 +8620,9 @@
           "name": "Astral Ltd",
           "sector": "Chemicals & Materials",
           "price": 1170.8,
-          "x": 122.8,
+          "x": 123.8,
           "y": -2.13,
-          "half_life_days": 122.8,
+          "half_life_days": 123.8,
           "spread_zscore": -2.13,
           "ar1_b": 0.9944,
           "is_high_elasticity": false
@@ -8633,9 +8633,9 @@
           "sector": "Consumer Goods & Retail",
           "price": 82.27,
           "x": 40.0,
-          "y": -2.13,
+          "y": -2.12,
           "half_life_days": 40.0,
-          "spread_zscore": -2.13,
+          "spread_zscore": -2.12,
           "ar1_b": 0.9828,
           "is_high_elasticity": false
         },
@@ -8644,11 +8644,11 @@
           "name": "SBI Cards and Payment Services Ltd",
           "sector": "Financial Services",
           "price": 534.85,
-          "x": 47.8,
+          "x": 48.0,
           "y": -2.1,
-          "half_life_days": 47.8,
+          "half_life_days": 48.0,
           "spread_zscore": -2.1,
-          "ar1_b": 0.9856,
+          "ar1_b": 0.9857,
           "is_high_elasticity": false
         },
         {
@@ -8684,7 +8684,7 @@
           "y": -2.06,
           "half_life_days": 15.3,
           "spread_zscore": -2.06,
-          "ar1_b": 0.9556,
+          "ar1_b": 0.9557,
           "is_high_elasticity": false
         },
         {
@@ -8708,7 +8708,7 @@
           "y": -1.98,
           "half_life_days": 22.2,
           "spread_zscore": -1.98,
-          "ar1_b": 0.9692,
+          "ar1_b": 0.9693,
           "is_high_elasticity": false
         },
         {
@@ -8716,11 +8716,11 @@
           "name": "Tube Investments of India Ltd",
           "sector": "Auto & Ancillaries",
           "price": 2014.9,
-          "x": 104.0,
+          "x": 103.4,
           "y": -1.96,
-          "half_life_days": 104.0,
+          "half_life_days": 103.4,
           "spread_zscore": -1.96,
-          "ar1_b": 0.9934,
+          "ar1_b": 0.9933,
           "is_high_elasticity": false
         },
         {
@@ -8728,11 +8728,11 @@
           "name": "Havells India Ltd",
           "sector": "Capital Goods & Engineering",
           "price": 1042.9,
-          "x": 25.0,
+          "x": 25.1,
           "y": -1.93,
-          "half_life_days": 25.0,
+          "half_life_days": 25.1,
           "spread_zscore": -1.93,
-          "ar1_b": 0.9726,
+          "ar1_b": 0.9728,
           "is_high_elasticity": false
         },
         {
@@ -8748,27 +8748,27 @@
           "is_high_elasticity": false
         },
         {
+          "ticker": "CANHLIFE",
+          "name": "Canara HSBC Life Insurance Company Ltd",
+          "sector": "Financial Services",
+          "price": 121.12,
+          "x": 54.0,
+          "y": -1.88,
+          "half_life_days": 54.0,
+          "spread_zscore": -1.88,
+          "ar1_b": 0.9873,
+          "is_high_elasticity": false
+        },
+        {
           "ticker": "PAGEIND",
           "name": "Page Industries Ltd",
           "sector": "Consumer Goods & Retail",
           "price": 29900.0,
           "x": 36.8,
-          "y": -1.88,
+          "y": -1.87,
           "half_life_days": 36.8,
-          "spread_zscore": -1.88,
+          "spread_zscore": -1.87,
           "ar1_b": 0.9813,
-          "is_high_elasticity": false
-        },
-        {
-          "ticker": "CANHLIFE",
-          "name": "Canara HSBC Life Insurance Company Ltd",
-          "sector": "Financial Services",
-          "price": 121.12,
-          "x": 53.9,
-          "y": -1.88,
-          "half_life_days": 53.9,
-          "spread_zscore": -1.88,
-          "ar1_b": 0.9872,
           "is_high_elasticity": false
         },
         {
@@ -8776,9 +8776,9 @@
           "name": "Tata Motors Passenger Vehicles Ltd",
           "sector": "Auto & Ancillaries",
           "price": 250.65,
-          "x": 61.1,
+          "x": 61.0,
           "y": -1.85,
-          "half_life_days": 61.1,
+          "half_life_days": 61.0,
           "spread_zscore": -1.85,
           "ar1_b": 0.9887,
           "is_high_elasticity": false
@@ -8788,11 +8788,11 @@
           "name": "Indian Railway Finance Corporation Ltd",
           "sector": "Financial Services",
           "price": 76.37,
-          "x": 15.4,
-          "y": -1.85,
-          "half_life_days": 15.4,
-          "spread_zscore": -1.85,
-          "ar1_b": 0.956,
+          "x": 15.5,
+          "y": -1.84,
+          "half_life_days": 15.5,
+          "spread_zscore": -1.84,
+          "ar1_b": 0.9562,
           "is_high_elasticity": false
         },
         {
@@ -8800,9 +8800,9 @@
           "name": "Colgate-Palmolive (India) Ltd",
           "sector": "Consumer Goods & Retail",
           "price": 1624.0,
-          "x": 26.9,
+          "x": 27.0,
           "y": -1.83,
-          "half_life_days": 26.9,
+          "half_life_days": 27.0,
           "spread_zscore": -1.83,
           "ar1_b": 0.9746,
           "is_high_elasticity": false
@@ -8812,9 +8812,9 @@
           "name": "Tata Power Company Ltd",
           "sector": "Renewable Energy & Utilities",
           "price": 322.6,
-          "x": 76.4,
+          "x": 76.3,
           "y": -1.82,
-          "half_life_days": 76.4,
+          "half_life_days": 76.3,
           "spread_zscore": -1.82,
           "ar1_b": 0.991,
           "is_high_elasticity": false
@@ -8860,9 +8860,9 @@
           "name": "Nippon Life India Asset Management Ltd",
           "sector": "Financial Services",
           "price": 972.1,
-          "x": 20.6,
+          "x": 20.7,
           "y": -1.81,
-          "half_life_days": 20.6,
+          "half_life_days": 20.7,
           "spread_zscore": -1.81,
           "ar1_b": 0.967,
           "is_high_elasticity": false
@@ -8872,9 +8872,9 @@
           "name": "REC Ltd",
           "sector": "Financial Services",
           "price": 278.35,
-          "x": 33.0,
+          "x": 33.1,
           "y": -1.79,
-          "half_life_days": 33.0,
+          "half_life_days": 33.1,
           "spread_zscore": -1.79,
           "ar1_b": 0.9792,
           "is_high_elasticity": false
@@ -8897,22 +8897,10 @@
           "sector": "Infrastructure & Construction",
           "price": 181.6,
           "x": 37.6,
-          "y": -1.76,
+          "y": -1.75,
           "half_life_days": 37.6,
-          "spread_zscore": -1.76,
+          "spread_zscore": -1.75,
           "ar1_b": 0.9817,
-          "is_high_elasticity": false
-        },
-        {
-          "ticker": "SHREECEM",
-          "name": "Shree Cement Ltd",
-          "sector": "Infrastructure & Construction",
-          "price": 22175.0,
-          "x": 29.9,
-          "y": -1.69,
-          "half_life_days": 29.9,
-          "spread_zscore": -1.69,
-          "ar1_b": 0.9771,
           "is_high_elasticity": false
         },
         {
@@ -8920,11 +8908,23 @@
           "name": "Container Corporation of India Ltd",
           "sector": "Logistics & Services",
           "price": 405.8,
-          "x": 78.7,
+          "x": 78.8,
           "y": -1.69,
-          "half_life_days": 78.7,
+          "half_life_days": 78.8,
           "spread_zscore": -1.69,
           "ar1_b": 0.9912,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "SHREECEM",
+          "name": "Shree Cement Ltd",
+          "sector": "Infrastructure & Construction",
+          "price": 22175.0,
+          "x": 30.0,
+          "y": -1.68,
+          "half_life_days": 30.0,
+          "spread_zscore": -1.68,
+          "ar1_b": 0.9772,
           "is_high_elasticity": false
         },
         {
@@ -8936,7 +8936,7 @@
           "y": -1.68,
           "half_life_days": 13.8,
           "spread_zscore": -1.68,
-          "ar1_b": 0.9509,
+          "ar1_b": 0.9512,
           "is_high_elasticity": false
         },
         {
@@ -8945,9 +8945,9 @@
           "sector": "Infrastructure & Construction",
           "price": 113.86,
           "x": 250.0,
-          "y": -1.67,
+          "y": -1.66,
           "half_life_days": 250.0,
-          "spread_zscore": -1.67,
+          "spread_zscore": -1.66,
           "ar1_b": 0.9995,
           "is_high_elasticity": false
         },
@@ -8960,7 +8960,7 @@
           "y": -1.64,
           "half_life_days": 28.5,
           "spread_zscore": -1.64,
-          "ar1_b": 0.9759,
+          "ar1_b": 0.976,
           "is_high_elasticity": false
         },
         {
@@ -8972,7 +8972,7 @@
           "y": -1.63,
           "half_life_days": 44.5,
           "spread_zscore": -1.63,
-          "ar1_b": 0.9846,
+          "ar1_b": 0.9845,
           "is_high_elasticity": false
         },
         {
@@ -8980,9 +8980,9 @@
           "name": "KEI Industries Ltd",
           "sector": "Capital Goods & Engineering",
           "price": 3630.0,
-          "x": 119.3,
+          "x": 119.6,
           "y": -1.63,
-          "half_life_days": 119.3,
+          "half_life_days": 119.6,
           "spread_zscore": -1.63,
           "ar1_b": 0.9942,
           "is_high_elasticity": false
@@ -8996,7 +8996,7 @@
           "y": -1.62,
           "half_life_days": 11.4,
           "spread_zscore": -1.62,
-          "ar1_b": 0.9408,
+          "ar1_b": 0.9411,
           "is_high_elasticity": false
         },
         {
@@ -9008,7 +9008,7 @@
           "y": -1.6,
           "half_life_days": 49.3,
           "spread_zscore": -1.6,
-          "ar1_b": 0.9861,
+          "ar1_b": 0.986,
           "is_high_elasticity": false
         },
         {
@@ -9016,9 +9016,9 @@
           "name": "Oracle Financial Services Software Ltd",
           "sector": "IT & Tech Services",
           "price": 9499.0,
-          "x": 41.4,
+          "x": 41.5,
           "y": -1.55,
-          "half_life_days": 41.4,
+          "half_life_days": 41.5,
           "spread_zscore": -1.55,
           "ar1_b": 0.9834,
           "is_high_elasticity": false
@@ -9028,11 +9028,11 @@
           "name": "Britannia Industries Ltd",
           "sector": "Consumer Goods & Retail",
           "price": 4765.0,
-          "x": 13.2,
-          "y": -1.53,
-          "half_life_days": 13.2,
-          "spread_zscore": -1.53,
-          "ar1_b": 0.9488,
+          "x": 13.3,
+          "y": -1.52,
+          "half_life_days": 13.3,
+          "spread_zscore": -1.52,
+          "ar1_b": 0.949,
           "is_high_elasticity": false
         },
         {
@@ -9040,11 +9040,11 @@
           "name": "Pfizer Ltd",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 3642.7,
-          "x": 244.2,
+          "x": 242.7,
           "y": -1.52,
-          "half_life_days": 244.2,
+          "half_life_days": 242.7,
           "spread_zscore": -1.52,
-          "ar1_b": 0.9972,
+          "ar1_b": 0.9971,
           "is_high_elasticity": false
         },
         {
@@ -9056,7 +9056,7 @@
           "y": -1.51,
           "half_life_days": 7.2,
           "spread_zscore": -1.51,
-          "ar1_b": 0.9084,
+          "ar1_b": 0.9087,
           "is_high_elasticity": false
         },
         {
@@ -9080,7 +9080,7 @@
           "y": -1.47,
           "half_life_days": 11.4,
           "spread_zscore": -1.47,
-          "ar1_b": 0.9409,
+          "ar1_b": 0.9411,
           "is_high_elasticity": false
         },
         {
@@ -9104,7 +9104,7 @@
           "y": -1.46,
           "half_life_days": 13.3,
           "spread_zscore": -1.46,
-          "ar1_b": 0.9494,
+          "ar1_b": 0.9493,
           "is_high_elasticity": false
         },
         {
@@ -9136,11 +9136,11 @@
           "name": "Indian Energy Exchange Ltd",
           "sector": "Financial Services",
           "price": 107.56,
-          "x": 15.8,
+          "x": 15.9,
           "y": -1.39,
-          "half_life_days": 15.8,
+          "half_life_days": 15.9,
           "spread_zscore": -1.39,
-          "ar1_b": 0.9572,
+          "ar1_b": 0.9574,
           "is_high_elasticity": false
         },
         {
@@ -9149,10 +9149,10 @@
           "sector": "Oil, Gas & Energy",
           "price": 217.04,
           "x": 7.4,
-          "y": -1.38,
+          "y": -1.37,
           "half_life_days": 7.4,
-          "spread_zscore": -1.38,
-          "ar1_b": 0.91,
+          "spread_zscore": -1.37,
+          "ar1_b": 0.9108,
           "is_high_elasticity": false
         },
         {
@@ -9161,10 +9161,22 @@
           "sector": "Capital Goods & Engineering",
           "price": 288.0,
           "x": 13.0,
-          "y": -1.33,
+          "y": -1.34,
           "half_life_days": 13.0,
-          "spread_zscore": -1.33,
-          "ar1_b": 0.9482,
+          "spread_zscore": -1.34,
+          "ar1_b": 0.9481,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "RELIANCE",
+          "name": "Reliance Industries Ltd",
+          "sector": "Oil, Gas & Energy",
+          "price": 1235.0,
+          "x": 6.1,
+          "y": -1.29,
+          "half_life_days": 6.1,
+          "spread_zscore": -1.29,
+          "ar1_b": 0.892,
           "is_high_elasticity": false
         },
         {
@@ -9180,27 +9192,15 @@
           "is_high_elasticity": false
         },
         {
-          "ticker": "RELIANCE",
-          "name": "Reliance Industries Ltd",
-          "sector": "Oil, Gas & Energy",
-          "price": 1235.0,
-          "x": 6.1,
-          "y": -1.28,
-          "half_life_days": 6.1,
-          "spread_zscore": -1.28,
-          "ar1_b": 0.8921,
-          "is_high_elasticity": false
-        },
-        {
           "ticker": "PNBHOUSING",
           "name": "PNB Housing Finance Ltd",
           "sector": "Financial Services",
           "price": 1070.0,
-          "x": 10.6,
-          "y": -1.28,
-          "half_life_days": 10.6,
-          "spread_zscore": -1.28,
-          "ar1_b": 0.9367,
+          "x": 10.5,
+          "y": -1.29,
+          "half_life_days": 10.5,
+          "spread_zscore": -1.29,
+          "ar1_b": 0.9364,
           "is_high_elasticity": false
         },
         {
@@ -9209,10 +9209,22 @@
           "sector": "Telecom & Media",
           "price": 364.65,
           "x": 8.5,
-          "y": -1.2,
+          "y": -1.21,
           "half_life_days": 8.5,
-          "spread_zscore": -1.2,
+          "spread_zscore": -1.21,
           "ar1_b": 0.9221,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "HINDZINC",
+          "name": "Hindustan Zinc Ltd",
+          "sector": "Metals & Mining",
+          "price": 526.0,
+          "x": 11.0,
+          "y": -1.19,
+          "half_life_days": 11.0,
+          "spread_zscore": -1.19,
+          "ar1_b": 0.9388,
           "is_high_elasticity": false
         },
         {
@@ -9224,19 +9236,19 @@
           "y": -1.18,
           "half_life_days": 7.8,
           "spread_zscore": -1.18,
-          "ar1_b": 0.9146,
+          "ar1_b": 0.9148,
           "is_high_elasticity": false
         },
         {
-          "ticker": "HINDZINC",
-          "name": "Hindustan Zinc Ltd",
-          "sector": "Metals & Mining",
-          "price": 526.0,
-          "x": 11.0,
-          "y": -1.18,
-          "half_life_days": 11.0,
-          "spread_zscore": -1.18,
-          "ar1_b": 0.9389,
+          "ticker": "DIXON",
+          "name": "Dixon Technologies (India) Ltd",
+          "sector": "Capital Goods & Engineering",
+          "price": 12605.0,
+          "x": 8.0,
+          "y": -1.15,
+          "half_life_days": 8.0,
+          "spread_zscore": -1.15,
+          "ar1_b": 0.9172,
           "is_high_elasticity": false
         },
         {
@@ -9248,19 +9260,7 @@
           "y": -1.14,
           "half_life_days": 17.1,
           "spread_zscore": -1.14,
-          "ar1_b": 0.9602,
-          "is_high_elasticity": false
-        },
-        {
-          "ticker": "DIXON",
-          "name": "Dixon Technologies (India) Ltd",
-          "sector": "Capital Goods & Engineering",
-          "price": 12605.0,
-          "x": 8.0,
-          "y": -1.14,
-          "half_life_days": 8.0,
-          "spread_zscore": -1.14,
-          "ar1_b": 0.9169,
+          "ar1_b": 0.9603,
           "is_high_elasticity": false
         },
         {
@@ -9268,11 +9268,23 @@
           "name": "Dabur India Ltd",
           "sector": "Consumer Goods & Retail",
           "price": 377.75,
-          "x": 7.8,
-          "y": -1.1,
-          "half_life_days": 7.8,
-          "spread_zscore": -1.1,
-          "ar1_b": 0.9151,
+          "x": 7.9,
+          "y": -1.09,
+          "half_life_days": 7.9,
+          "spread_zscore": -1.09,
+          "ar1_b": 0.9155,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "RADICO",
+          "name": "Radico Khaitan Ltd",
+          "sector": "Consumer Goods & Retail",
+          "price": 4240.0,
+          "x": 8.9,
+          "y": -1.09,
+          "half_life_days": 8.9,
+          "spread_zscore": -1.09,
+          "ar1_b": 0.925,
           "is_high_elasticity": false
         },
         {
@@ -9288,18 +9300,6 @@
           "is_high_elasticity": false
         },
         {
-          "ticker": "RADICO",
-          "name": "Radico Khaitan Ltd",
-          "sector": "Consumer Goods & Retail",
-          "price": 4240.0,
-          "x": 9.0,
-          "y": -1.08,
-          "half_life_days": 9.0,
-          "spread_zscore": -1.08,
-          "ar1_b": 0.9255,
-          "is_high_elasticity": false
-        },
-        {
           "ticker": "ICRA",
           "name": "ICRA Ltd",
           "sector": "Financial Services",
@@ -9308,7 +9308,7 @@
           "y": -1.04,
           "half_life_days": 14.3,
           "spread_zscore": -1.04,
-          "ar1_b": 0.9526,
+          "ar1_b": 0.9527,
           "is_high_elasticity": false
         },
         {
@@ -9320,19 +9320,7 @@
           "y": -1.03,
           "half_life_days": 13.4,
           "spread_zscore": -1.03,
-          "ar1_b": 0.9496,
-          "is_high_elasticity": false
-        },
-        {
-          "ticker": "NTPC",
-          "name": "NTPC Ltd",
-          "sector": "Renewable Energy & Utilities",
-          "price": 317.9,
-          "x": 5.2,
-          "y": -1.02,
-          "half_life_days": 5.2,
-          "spread_zscore": -1.02,
-          "ar1_b": 0.8757,
+          "ar1_b": 0.9497,
           "is_high_elasticity": false
         },
         {
@@ -9341,10 +9329,22 @@
           "sector": "Metals & Mining",
           "price": 921.5,
           "x": 13.7,
-          "y": -1.02,
+          "y": -1.03,
           "half_life_days": 13.7,
-          "spread_zscore": -1.02,
+          "spread_zscore": -1.03,
           "ar1_b": 0.9507,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "NTPC",
+          "name": "NTPC Ltd",
+          "sector": "Renewable Energy & Utilities",
+          "price": 317.9,
+          "x": 5.3,
+          "y": -1.02,
+          "half_life_days": 5.3,
+          "spread_zscore": -1.02,
+          "ar1_b": 0.8769,
           "is_high_elasticity": false
         },
         {
@@ -9356,7 +9356,7 @@
           "y": -1.01,
           "half_life_days": 6.2,
           "spread_zscore": -1.01,
-          "ar1_b": 0.8942,
+          "ar1_b": 0.8934,
           "is_high_elasticity": false
         },
         {
@@ -9365,10 +9365,10 @@
           "sector": "Real Estate & Realty",
           "price": 1762.5,
           "x": 5.0,
-          "y": -0.98,
+          "y": -0.99,
           "half_life_days": 5.0,
-          "spread_zscore": -0.98,
-          "ar1_b": 0.8697,
+          "spread_zscore": -0.99,
+          "ar1_b": 0.8698,
           "is_high_elasticity": false
         },
         {
@@ -9377,10 +9377,10 @@
           "sector": "Financial Services",
           "price": 123.85,
           "x": 3.4,
-          "y": -0.9,
+          "y": -0.91,
           "half_life_days": 3.4,
-          "spread_zscore": -0.9,
-          "ar1_b": 0.8178,
+          "spread_zscore": -0.91,
+          "ar1_b": 0.817,
           "is_high_elasticity": false
         },
         {
@@ -9392,7 +9392,7 @@
           "y": -0.9,
           "half_life_days": 20.4,
           "spread_zscore": -0.9,
-          "ar1_b": 0.9666,
+          "ar1_b": 0.9667,
           "is_high_elasticity": false
         },
         {
@@ -9404,7 +9404,7 @@
           "y": -0.86,
           "half_life_days": 5.2,
           "spread_zscore": -0.86,
-          "ar1_b": 0.8761,
+          "ar1_b": 0.8759,
           "is_high_elasticity": false
         },
         {
@@ -9416,7 +9416,7 @@
           "y": -0.85,
           "half_life_days": 8.3,
           "spread_zscore": -0.85,
-          "ar1_b": 0.9196,
+          "ar1_b": 0.9202,
           "is_high_elasticity": false
         },
         {
@@ -9424,11 +9424,11 @@
           "name": "Bajaj Finserv Ltd",
           "sector": "Financial Services",
           "price": 1817.0,
-          "x": 12.5,
-          "y": -0.84,
-          "half_life_days": 12.5,
-          "spread_zscore": -0.84,
-          "ar1_b": 0.9462,
+          "x": 12.6,
+          "y": -0.85,
+          "half_life_days": 12.6,
+          "spread_zscore": -0.85,
+          "ar1_b": 0.9464,
           "is_high_elasticity": false
         },
         {
@@ -9448,11 +9448,11 @@
           "name": "Nestle India Ltd",
           "sector": "Consumer Goods & Retail",
           "price": 1310.0,
-          "x": 16.6,
+          "x": 16.7,
           "y": -0.8,
-          "half_life_days": 16.6,
+          "half_life_days": 16.7,
           "spread_zscore": -0.8,
-          "ar1_b": 0.9592,
+          "ar1_b": 0.9593,
           "is_high_elasticity": false
         },
         {
@@ -9460,9 +9460,9 @@
           "name": "Swiggy Ltd",
           "sector": "Consumer Goods & Retail",
           "price": 206.58,
-          "x": 46.1,
+          "x": 46.2,
           "y": -0.8,
-          "half_life_days": 46.1,
+          "half_life_days": 46.2,
           "spread_zscore": -0.8,
           "ar1_b": 0.9851,
           "is_high_elasticity": false
@@ -9473,9 +9473,9 @@
           "sector": "Chemicals & Materials",
           "price": 3458.3,
           "x": 43.3,
-          "y": -0.78,
+          "y": -0.79,
           "half_life_days": 43.3,
-          "spread_zscore": -0.78,
+          "spread_zscore": -0.79,
           "ar1_b": 0.9841,
           "is_high_elasticity": false
         },
@@ -9484,11 +9484,11 @@
           "name": "Godrej Consumer Products Ltd",
           "sector": "Consumer Goods & Retail",
           "price": 873.45,
-          "x": 13.7,
+          "x": 13.8,
           "y": -0.75,
-          "half_life_days": 13.7,
+          "half_life_days": 13.8,
           "spread_zscore": -0.75,
-          "ar1_b": 0.9507,
+          "ar1_b": 0.9509,
           "is_high_elasticity": false
         },
         {
@@ -9497,10 +9497,10 @@
           "sector": "Financial Services",
           "price": 338.0,
           "x": 5.2,
-          "y": -0.73,
+          "y": -0.74,
           "half_life_days": 5.2,
-          "spread_zscore": -0.73,
-          "ar1_b": 0.8761,
+          "spread_zscore": -0.74,
+          "ar1_b": 0.8758,
           "is_high_elasticity": false
         },
         {
@@ -9524,7 +9524,7 @@
           "y": -0.71,
           "half_life_days": 5.4,
           "spread_zscore": -0.71,
-          "ar1_b": 0.8792,
+          "ar1_b": 0.8805,
           "is_high_elasticity": false
         },
         {
@@ -9532,11 +9532,11 @@
           "name": "United Breweries Ltd",
           "sector": "Consumer Goods & Retail",
           "price": 1246.9,
-          "x": 10.6,
+          "x": 10.7,
           "y": -0.68,
-          "half_life_days": 10.6,
+          "half_life_days": 10.7,
           "spread_zscore": -0.68,
-          "ar1_b": 0.9366,
+          "ar1_b": 0.9371,
           "is_high_elasticity": false
         },
         {
@@ -9544,11 +9544,11 @@
           "name": "Rainbow Childrens Medicare Ltd",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 1317.0,
-          "x": 22.1,
+          "x": 22.2,
           "y": -0.63,
-          "half_life_days": 22.1,
+          "half_life_days": 22.2,
           "spread_zscore": -0.63,
-          "ar1_b": 0.9691,
+          "ar1_b": 0.9693,
           "is_high_elasticity": false
         },
         {
@@ -9560,19 +9560,7 @@
           "y": -0.56,
           "half_life_days": 5.9,
           "spread_zscore": -0.56,
-          "ar1_b": 0.8891,
-          "is_high_elasticity": false
-        },
-        {
-          "ticker": "CAMS",
-          "name": "Computer Age Management Services Ltd",
-          "sector": "Financial Services",
-          "price": 720.3,
-          "x": 4.1,
-          "y": -0.53,
-          "half_life_days": 4.1,
-          "spread_zscore": -0.53,
-          "ar1_b": 0.8462,
+          "ar1_b": 0.89,
           "is_high_elasticity": false
         },
         {
@@ -9581,10 +9569,10 @@
           "sector": "Financial Services",
           "price": 81.0,
           "x": 8.6,
-          "y": -0.52,
+          "y": -0.53,
           "half_life_days": 8.6,
-          "spread_zscore": -0.52,
-          "ar1_b": 0.9226,
+          "spread_zscore": -0.53,
+          "ar1_b": 0.9224,
           "is_high_elasticity": false
         },
         {
@@ -9593,10 +9581,22 @@
           "sector": "Financial Services",
           "price": 1726.8,
           "x": 10.0,
-          "y": -0.52,
+          "y": -0.53,
           "half_life_days": 10.0,
-          "spread_zscore": -0.52,
-          "ar1_b": 0.9329,
+          "spread_zscore": -0.53,
+          "ar1_b": 0.9328,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "CAMS",
+          "name": "Computer Age Management Services Ltd",
+          "sector": "Financial Services",
+          "price": 720.3,
+          "x": 4.2,
+          "y": -0.53,
+          "half_life_days": 4.2,
+          "spread_zscore": -0.53,
+          "ar1_b": 0.8479,
           "is_high_elasticity": false
         },
         {
@@ -9605,10 +9605,10 @@
           "sector": "Auto & Ancillaries",
           "price": 1880.0,
           "x": 20.3,
-          "y": -0.51,
+          "y": -0.52,
           "half_life_days": 20.3,
-          "spread_zscore": -0.51,
-          "ar1_b": 0.9664,
+          "spread_zscore": -0.52,
+          "ar1_b": 0.9665,
           "is_high_elasticity": false
         },
         {
@@ -9617,10 +9617,10 @@
           "sector": "Financial Services",
           "price": 1397.9,
           "x": 14.4,
-          "y": -0.5,
+          "y": -0.51,
           "half_life_days": 14.4,
-          "spread_zscore": -0.5,
-          "ar1_b": 0.9531,
+          "spread_zscore": -0.51,
+          "ar1_b": 0.9532,
           "is_high_elasticity": false
         },
         {
@@ -9640,11 +9640,11 @@
           "name": "JSW Cement Ltd",
           "sector": "Infrastructure & Construction",
           "price": 121.99,
-          "x": 13.8,
+          "x": 13.9,
           "y": -0.48,
-          "half_life_days": 13.8,
+          "half_life_days": 13.9,
           "spread_zscore": -0.48,
-          "ar1_b": 0.9511,
+          "ar1_b": 0.9514,
           "is_high_elasticity": false
         },
         {
@@ -9656,7 +9656,7 @@
           "y": -0.45,
           "half_life_days": 4.8,
           "spread_zscore": -0.45,
-          "ar1_b": 0.8649,
+          "ar1_b": 0.8643,
           "is_high_elasticity": false
         },
         {
@@ -9692,7 +9692,7 @@
           "y": -0.4,
           "half_life_days": 7.8,
           "spread_zscore": -0.4,
-          "ar1_b": 0.9147,
+          "ar1_b": 0.9148,
           "is_high_elasticity": false
         },
         {
@@ -9704,7 +9704,7 @@
           "y": -0.38,
           "half_life_days": 20.0,
           "spread_zscore": -0.38,
-          "ar1_b": 0.966,
+          "ar1_b": 0.9659,
           "is_high_elasticity": false
         },
         {
@@ -9716,7 +9716,7 @@
           "y": -0.37,
           "half_life_days": 3.3,
           "spread_zscore": -0.37,
-          "ar1_b": 0.8116,
+          "ar1_b": 0.8109,
           "is_high_elasticity": false
         },
         {
@@ -9724,11 +9724,11 @@
           "name": "Alkem Laboratories Ltd",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 5268.5,
-          "x": 9.5,
-          "y": -0.34,
-          "half_life_days": 9.5,
-          "spread_zscore": -0.34,
-          "ar1_b": 0.93,
+          "x": 9.6,
+          "y": -0.35,
+          "half_life_days": 9.6,
+          "spread_zscore": -0.35,
+          "ar1_b": 0.9304,
           "is_high_elasticity": false
         },
         {
@@ -9736,11 +9736,11 @@
           "name": "Varun Beverages Ltd",
           "sector": "Consumer Goods & Retail",
           "price": 427.25,
-          "x": 6.6,
+          "x": 6.7,
           "y": -0.32,
-          "half_life_days": 6.6,
+          "half_life_days": 6.7,
           "spread_zscore": -0.32,
-          "ar1_b": 0.901,
+          "ar1_b": 0.9014,
           "is_high_elasticity": false
         },
         {
@@ -9749,10 +9749,10 @@
           "sector": "Pharmaceuticals & Healthcare",
           "price": 26540.0,
           "x": 6.1,
-          "y": -0.31,
+          "y": -0.32,
           "half_life_days": 6.1,
-          "spread_zscore": -0.31,
-          "ar1_b": 0.8927,
+          "spread_zscore": -0.32,
+          "ar1_b": 0.8932,
           "is_high_elasticity": false
         },
         {
@@ -9764,7 +9764,7 @@
           "y": -0.25,
           "half_life_days": 7.4,
           "spread_zscore": -0.25,
-          "ar1_b": 0.9107,
+          "ar1_b": 0.9102,
           "is_high_elasticity": false
         },
         {
@@ -9776,7 +9776,19 @@
           "y": -0.25,
           "half_life_days": 7.3,
           "spread_zscore": -0.25,
-          "ar1_b": 0.9096,
+          "ar1_b": 0.9093,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "SIEMENS",
+          "name": "Siemens Ltd",
+          "sector": "Capital Goods & Engineering",
+          "price": 3707.5,
+          "x": 9.9,
+          "y": -0.18,
+          "half_life_days": 9.9,
+          "spread_zscore": -0.18,
+          "ar1_b": 0.9327,
           "is_high_elasticity": false
         },
         {
@@ -9788,19 +9800,7 @@
           "y": -0.17,
           "half_life_days": 10.9,
           "spread_zscore": -0.17,
-          "ar1_b": 0.9386,
-          "is_high_elasticity": false
-        },
-        {
-          "ticker": "SIEMENS",
-          "name": "Siemens Ltd",
-          "sector": "Capital Goods & Engineering",
-          "price": 3707.5,
-          "x": 10.0,
-          "y": -0.17,
-          "half_life_days": 10.0,
-          "spread_zscore": -0.17,
-          "ar1_b": 0.9328,
+          "ar1_b": 0.9382,
           "is_high_elasticity": false
         },
         {
@@ -9809,10 +9809,10 @@
           "sector": "Capital Goods & Engineering",
           "price": 1659.7,
           "x": 15.7,
-          "y": -0.15,
+          "y": -0.16,
           "half_life_days": 15.7,
-          "spread_zscore": -0.15,
-          "ar1_b": 0.9569,
+          "spread_zscore": -0.16,
+          "ar1_b": 0.9568,
           "is_high_elasticity": false
         },
         {
@@ -9824,7 +9824,7 @@
           "y": -0.12,
           "half_life_days": 10.4,
           "spread_zscore": -0.12,
-          "ar1_b": 0.9356,
+          "ar1_b": 0.9357,
           "is_high_elasticity": false
         },
         {
@@ -9832,11 +9832,11 @@
           "name": "Crompton Greaves Consumer Electricals Ltd",
           "sector": "Capital Goods & Engineering",
           "price": 224.55,
-          "x": 14.2,
+          "x": 14.3,
           "y": -0.09,
-          "half_life_days": 14.2,
+          "half_life_days": 14.3,
           "spread_zscore": -0.09,
-          "ar1_b": 0.9524,
+          "ar1_b": 0.9525,
           "is_high_elasticity": false
         },
         {
@@ -9848,7 +9848,7 @@
           "y": -0.07,
           "half_life_days": 17.7,
           "spread_zscore": -0.07,
-          "ar1_b": 0.9616,
+          "ar1_b": 0.9617,
           "is_high_elasticity": false
         },
         {
@@ -9856,11 +9856,23 @@
           "name": "Procter & Gamble Health Ltd",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 5794.5,
-          "x": 15.5,
-          "y": -0.0,
-          "half_life_days": 15.5,
-          "spread_zscore": -0.0,
-          "ar1_b": 0.9563,
+          "x": 15.6,
+          "y": -0.01,
+          "half_life_days": 15.6,
+          "spread_zscore": -0.01,
+          "ar1_b": 0.9565,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "ABCAPITAL",
+          "name": "Aditya Birla Capital Ltd",
+          "sector": "Financial Services",
+          "price": 399.6,
+          "x": 2.3,
+          "y": 0.02,
+          "half_life_days": 2.3,
+          "spread_zscore": 0.02,
+          "ar1_b": 0.7431,
           "is_high_elasticity": false
         },
         {
@@ -9876,27 +9888,15 @@
           "is_high_elasticity": false
         },
         {
-          "ticker": "ABCAPITAL",
-          "name": "Aditya Birla Capital Ltd",
-          "sector": "Financial Services",
-          "price": 399.6,
-          "x": 2.3,
-          "y": 0.03,
-          "half_life_days": 2.3,
-          "spread_zscore": 0.03,
-          "ar1_b": 0.7439,
-          "is_high_elasticity": false
-        },
-        {
           "ticker": "PIDILITIND",
           "name": "Pidilite Industries Ltd",
           "sector": "Chemicals & Materials",
           "price": 1580.5,
           "x": 2.7,
-          "y": 0.04,
+          "y": 0.03,
           "half_life_days": 2.7,
-          "spread_zscore": 0.04,
-          "ar1_b": 0.7766,
+          "spread_zscore": 0.03,
+          "ar1_b": 0.776,
           "is_high_elasticity": false
         },
         {
@@ -9908,7 +9908,7 @@
           "y": 0.1,
           "half_life_days": 6.0,
           "spread_zscore": 0.1,
-          "ar1_b": 0.8908,
+          "ar1_b": 0.8913,
           "is_high_elasticity": false
         },
         {
@@ -9917,10 +9917,10 @@
           "sector": "Renewable Energy & Utilities",
           "price": 77.1,
           "x": 6.4,
-          "y": 0.12,
+          "y": 0.11,
           "half_life_days": 6.4,
-          "spread_zscore": 0.12,
-          "ar1_b": 0.8972,
+          "spread_zscore": 0.11,
+          "ar1_b": 0.8978,
           "is_high_elasticity": false
         },
         {
@@ -9932,7 +9932,7 @@
           "y": 0.13,
           "half_life_days": 6.8,
           "spread_zscore": 0.13,
-          "ar1_b": 0.9032,
+          "ar1_b": 0.9028,
           "is_high_elasticity": false
         },
         {
@@ -9940,11 +9940,11 @@
           "name": "Voltas Ltd",
           "sector": "Capital Goods & Engineering",
           "price": 1194.0,
-          "x": 15.8,
+          "x": 15.9,
           "y": 0.16,
-          "half_life_days": 15.8,
+          "half_life_days": 15.9,
           "spread_zscore": 0.16,
-          "ar1_b": 0.9571,
+          "ar1_b": 0.9573,
           "is_high_elasticity": false
         },
         {
@@ -9956,7 +9956,7 @@
           "y": 0.19,
           "half_life_days": 7.0,
           "spread_zscore": 0.19,
-          "ar1_b": 0.9055,
+          "ar1_b": 0.9057,
           "is_high_elasticity": false
         },
         {
@@ -9968,7 +9968,7 @@
           "y": 0.21,
           "half_life_days": 13.5,
           "spread_zscore": 0.21,
-          "ar1_b": 0.9501,
+          "ar1_b": 0.9499,
           "is_high_elasticity": false
         },
         {
@@ -9976,11 +9976,11 @@
           "name": "Solar Industries India Ltd",
           "sector": "Capital Goods & Engineering",
           "price": 19770.0,
-          "x": 8.6,
+          "x": 8.5,
           "y": 0.21,
-          "half_life_days": 8.6,
+          "half_life_days": 8.5,
           "spread_zscore": 0.21,
-          "ar1_b": 0.9223,
+          "ar1_b": 0.922,
           "is_high_elasticity": false
         },
         {
@@ -9992,7 +9992,7 @@
           "y": 0.21,
           "half_life_days": 16.8,
           "spread_zscore": 0.21,
-          "ar1_b": 0.9596,
+          "ar1_b": 0.9595,
           "is_high_elasticity": false
         },
         {
@@ -10000,11 +10000,11 @@
           "name": "Gillette India Ltd",
           "sector": "Consumer Goods & Retail",
           "price": 7466.5,
-          "x": 6.6,
-          "y": 0.25,
-          "half_life_days": 6.6,
-          "spread_zscore": 0.25,
-          "ar1_b": 0.9005,
+          "x": 6.7,
+          "y": 0.24,
+          "half_life_days": 6.7,
+          "spread_zscore": 0.24,
+          "ar1_b": 0.9013,
           "is_high_elasticity": false
         },
         {
@@ -10013,9 +10013,9 @@
           "sector": "Financial Services",
           "price": 1655.4,
           "x": 11.0,
-          "y": 0.27,
+          "y": 0.26,
           "half_life_days": 11.0,
-          "spread_zscore": 0.27,
+          "spread_zscore": 0.26,
           "ar1_b": 0.9391,
           "is_high_elasticity": false
         },
@@ -10025,10 +10025,10 @@
           "sector": "Pharmaceuticals & Healthcare",
           "price": 881.0,
           "x": 13.2,
-          "y": 0.29,
+          "y": 0.28,
           "half_life_days": 13.2,
-          "spread_zscore": 0.29,
-          "ar1_b": 0.9489,
+          "spread_zscore": 0.28,
+          "ar1_b": 0.949,
           "is_high_elasticity": false
         },
         {
@@ -10040,7 +10040,7 @@
           "y": 0.29,
           "half_life_days": 6.4,
           "spread_zscore": 0.29,
-          "ar1_b": 0.8975,
+          "ar1_b": 0.8976,
           "is_high_elasticity": false
         },
         {
@@ -10052,7 +10052,7 @@
           "y": 0.31,
           "half_life_days": 9.1,
           "spread_zscore": 0.31,
-          "ar1_b": 0.9266,
+          "ar1_b": 0.9265,
           "is_high_elasticity": false
         },
         {
@@ -10064,7 +10064,7 @@
           "y": 0.32,
           "half_life_days": 7.9,
           "spread_zscore": 0.32,
-          "ar1_b": 0.9162,
+          "ar1_b": 0.9159,
           "is_high_elasticity": false
         },
         {
@@ -10073,10 +10073,10 @@
           "sector": "Auto & Ancillaries",
           "price": 129590.0,
           "x": 3.7,
-          "y": 0.34,
+          "y": 0.33,
           "half_life_days": 3.7,
-          "spread_zscore": 0.34,
-          "ar1_b": 0.8277,
+          "spread_zscore": 0.33,
+          "ar1_b": 0.83,
           "is_high_elasticity": false
         },
         {
@@ -10084,11 +10084,11 @@
           "name": "Power Grid Corporation of India Ltd",
           "sector": "Renewable Energy & Utilities",
           "price": 268.45,
-          "x": 6.2,
-          "y": 0.4,
-          "half_life_days": 6.2,
-          "spread_zscore": 0.4,
-          "ar1_b": 0.8944,
+          "x": 6.3,
+          "y": 0.39,
+          "half_life_days": 6.3,
+          "spread_zscore": 0.39,
+          "ar1_b": 0.8955,
           "is_high_elasticity": false
         },
         {
@@ -10096,11 +10096,11 @@
           "name": "Samvardhana Motherson International Ltd",
           "sector": "Auto & Ancillaries",
           "price": 164.22,
-          "x": 9.7,
+          "x": 9.6,
           "y": 0.43,
-          "half_life_days": 9.7,
+          "half_life_days": 9.6,
           "spread_zscore": 0.43,
-          "ar1_b": 0.9308,
+          "ar1_b": 0.9303,
           "is_high_elasticity": false
         },
         {
@@ -10112,7 +10112,7 @@
           "y": 0.45,
           "half_life_days": 18.6,
           "spread_zscore": 0.45,
-          "ar1_b": 0.9634,
+          "ar1_b": 0.9633,
           "is_high_elasticity": false
         },
         {
@@ -10121,10 +10121,10 @@
           "sector": "Logistics & Services",
           "price": 459.6,
           "x": 10.1,
-          "y": 0.47,
+          "y": 0.46,
           "half_life_days": 10.1,
-          "spread_zscore": 0.47,
-          "ar1_b": 0.9336,
+          "spread_zscore": 0.46,
+          "ar1_b": 0.9339,
           "is_high_elasticity": false
         },
         {
@@ -10144,11 +10144,11 @@
           "name": "Dr. Reddys Laboratories Ltd",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 1321.2,
-          "x": 34.4,
+          "x": 34.2,
           "y": 0.58,
-          "half_life_days": 34.4,
+          "half_life_days": 34.2,
           "spread_zscore": 0.58,
-          "ar1_b": 0.98,
+          "ar1_b": 0.9799,
           "is_high_elasticity": false
         },
         {
@@ -10160,7 +10160,7 @@
           "y": 0.59,
           "half_life_days": 13.7,
           "spread_zscore": 0.59,
-          "ar1_b": 0.9508,
+          "ar1_b": 0.9507,
           "is_high_elasticity": false
         },
         {
@@ -10168,9 +10168,9 @@
           "name": "Union Bank of India",
           "sector": "Financial Services",
           "price": 193.7,
-          "x": 15.7,
+          "x": 15.6,
           "y": 0.59,
-          "half_life_days": 15.7,
+          "half_life_days": 15.6,
           "spread_zscore": 0.59,
           "ar1_b": 0.9567,
           "is_high_elasticity": false
@@ -10184,7 +10184,7 @@
           "y": 0.61,
           "half_life_days": 4.8,
           "spread_zscore": 0.61,
-          "ar1_b": 0.8648,
+          "ar1_b": 0.8646,
           "is_high_elasticity": false
         },
         {
@@ -10196,7 +10196,7 @@
           "y": 0.61,
           "half_life_days": 6.1,
           "spread_zscore": 0.61,
-          "ar1_b": 0.8926,
+          "ar1_b": 0.8927,
           "is_high_elasticity": false
         },
         {
@@ -10228,11 +10228,11 @@
           "name": "RBL Bank Ltd",
           "sector": "Financial Services",
           "price": 405.0,
-          "x": 12.9,
+          "x": 12.8,
           "y": 0.68,
-          "half_life_days": 12.9,
+          "half_life_days": 12.8,
           "spread_zscore": 0.68,
-          "ar1_b": 0.9476,
+          "ar1_b": 0.9475,
           "is_high_elasticity": false
         },
         {
@@ -10244,7 +10244,7 @@
           "y": 0.72,
           "half_life_days": 7.4,
           "spread_zscore": 0.72,
-          "ar1_b": 0.9107,
+          "ar1_b": 0.9101,
           "is_high_elasticity": false
         },
         {
@@ -10252,11 +10252,11 @@
           "name": "IndusInd Bank Ltd",
           "sector": "Financial Services",
           "price": 990.85,
-          "x": 8.2,
-          "y": 0.8,
-          "half_life_days": 8.2,
-          "spread_zscore": 0.8,
-          "ar1_b": 0.9194,
+          "x": 8.3,
+          "y": 0.79,
+          "half_life_days": 8.3,
+          "spread_zscore": 0.79,
+          "ar1_b": 0.9198,
           "is_high_elasticity": false
         },
         {
@@ -10264,11 +10264,11 @@
           "name": "Bajaj Holdings & Investment Ltd",
           "sector": "Financial Services",
           "price": 11533.0,
-          "x": 7.2,
+          "x": 7.1,
           "y": 0.82,
-          "half_life_days": 7.2,
+          "half_life_days": 7.1,
           "spread_zscore": 0.82,
-          "ar1_b": 0.9079,
+          "ar1_b": 0.9072,
           "is_high_elasticity": false
         },
         {
@@ -10280,7 +10280,7 @@
           "y": 0.85,
           "half_life_days": 9.0,
           "spread_zscore": 0.85,
-          "ar1_b": 0.926,
+          "ar1_b": 0.9263,
           "is_high_elasticity": false
         },
         {
@@ -10289,9 +10289,9 @@
           "sector": "Capital Goods & Engineering",
           "price": 1698.0,
           "x": 14.9,
-          "y": 0.88,
+          "y": 0.87,
           "half_life_days": 14.9,
-          "spread_zscore": 0.88,
+          "spread_zscore": 0.87,
           "ar1_b": 0.9545,
           "is_high_elasticity": false
         },
@@ -10300,11 +10300,11 @@
           "name": "Sanofi India Ltd",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 3293.5,
-          "x": 8.0,
+          "x": 8.1,
           "y": 0.96,
-          "half_life_days": 8.0,
+          "half_life_days": 8.1,
           "spread_zscore": 0.96,
-          "ar1_b": 0.9174,
+          "ar1_b": 0.9177,
           "is_high_elasticity": false
         },
         {
@@ -10337,9 +10337,9 @@
           "sector": "Auto & Ancillaries",
           "price": 13625.0,
           "x": 14.6,
-          "y": 1.03,
+          "y": 1.02,
           "half_life_days": 14.6,
-          "spread_zscore": 1.03,
+          "spread_zscore": 1.02,
           "ar1_b": 0.9536,
           "is_high_elasticity": false
         },
@@ -10352,7 +10352,7 @@
           "y": 1.03,
           "half_life_days": 14.3,
           "spread_zscore": 1.03,
-          "ar1_b": 0.9528,
+          "ar1_b": 0.9527,
           "is_high_elasticity": false
         },
         {
@@ -10364,7 +10364,7 @@
           "y": 1.12,
           "half_life_days": 13.9,
           "spread_zscore": 1.12,
-          "ar1_b": 0.9514,
+          "ar1_b": 0.9513,
           "is_high_elasticity": false
         },
         {
@@ -10372,11 +10372,11 @@
           "name": "State Bank of India",
           "sector": "Financial Services",
           "price": 1086.2,
-          "x": 18.8,
+          "x": 18.7,
           "y": 1.14,
-          "half_life_days": 18.8,
+          "half_life_days": 18.7,
           "spread_zscore": 1.14,
-          "ar1_b": 0.9637,
+          "ar1_b": 0.9636,
           "is_high_elasticity": false
         },
         {
@@ -10400,7 +10400,7 @@
           "y": 1.21,
           "half_life_days": 13.7,
           "spread_zscore": 1.21,
-          "ar1_b": 0.9507,
+          "ar1_b": 0.9505,
           "is_high_elasticity": false
         },
         {
@@ -10412,19 +10412,19 @@
           "y": 1.21,
           "half_life_days": 6.6,
           "spread_zscore": 1.21,
-          "ar1_b": 0.9007,
+          "ar1_b": 0.9003,
           "is_high_elasticity": false
         },
         {
-          "ticker": "PNB",
-          "name": "Punjab National Bank",
-          "sector": "Financial Services",
-          "price": 141.73,
-          "x": 53.6,
-          "y": 1.26,
-          "half_life_days": 53.6,
-          "spread_zscore": 1.26,
-          "ar1_b": 0.9871,
+          "ticker": "BOSCHLTD",
+          "name": "Bosch Ltd",
+          "sector": "Auto & Ancillaries",
+          "price": 2736.75,
+          "x": 36.2,
+          "y": 1.22,
+          "half_life_days": 36.2,
+          "spread_zscore": 1.22,
+          "ar1_b": 0.981,
           "is_high_elasticity": false
         },
         {
@@ -10433,10 +10433,34 @@
           "sector": "Financial Services",
           "price": 2671.7,
           "x": 8.1,
-          "y": 1.26,
+          "y": 1.25,
           "half_life_days": 8.1,
+          "spread_zscore": 1.25,
+          "ar1_b": 0.9178,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "PNB",
+          "name": "Punjab National Bank",
+          "sector": "Financial Services",
+          "price": 141.73,
+          "x": 53.7,
+          "y": 1.26,
+          "half_life_days": 53.7,
           "spread_zscore": 1.26,
-          "ar1_b": 0.9177,
+          "ar1_b": 0.9872,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "HDFCLIFE",
+          "name": "HDFC Life Insurance Company Ltd",
+          "sector": "Financial Services",
+          "price": 587.5,
+          "x": 10.3,
+          "y": 1.32,
+          "half_life_days": 10.3,
+          "spread_zscore": 1.32,
+          "ar1_b": 0.9346,
           "is_high_elasticity": false
         },
         {
@@ -10448,19 +10472,7 @@
           "y": 1.32,
           "half_life_days": 9.5,
           "spread_zscore": 1.32,
-          "ar1_b": 0.9297,
-          "is_high_elasticity": false
-        },
-        {
-          "ticker": "HDFCLIFE",
-          "name": "HDFC Life Insurance Company Ltd",
-          "sector": "Financial Services",
-          "price": 587.5,
-          "x": 10.3,
-          "y": 1.33,
-          "half_life_days": 10.3,
-          "spread_zscore": 1.33,
-          "ar1_b": 0.9348,
+          "ar1_b": 0.9294,
           "is_high_elasticity": false
         },
         {
@@ -10472,7 +10484,7 @@
           "y": 1.33,
           "half_life_days": 14.6,
           "spread_zscore": 1.33,
-          "ar1_b": 0.9536,
+          "ar1_b": 0.9535,
           "is_high_elasticity": false
         },
         {
@@ -10480,9 +10492,9 @@
           "name": "The Indian Hotels Company Ltd",
           "sector": "Consumer Goods & Retail",
           "price": 889.05,
-          "x": 228.3,
+          "x": 229.5,
           "y": 1.34,
-          "half_life_days": 228.3,
+          "half_life_days": 229.5,
           "spread_zscore": 1.34,
           "ar1_b": 0.997,
           "is_high_elasticity": false
@@ -10492,11 +10504,11 @@
           "name": "The Phoenix Mills Ltd",
           "sector": "Real Estate & Realty",
           "price": 2227.0,
-          "x": 38.8,
+          "x": 38.6,
           "y": 1.34,
-          "half_life_days": 38.8,
+          "half_life_days": 38.6,
           "spread_zscore": 1.34,
-          "ar1_b": 0.9823,
+          "ar1_b": 0.9822,
           "is_high_elasticity": false
         },
         {
@@ -10504,23 +10516,11 @@
           "name": "Indo-MIM Ltd",
           "sector": "Capital Goods & Engineering",
           "price": 1519.4,
-          "x": 29.2,
+          "x": 29.3,
           "y": 1.41,
-          "half_life_days": 29.2,
+          "half_life_days": 29.3,
           "spread_zscore": 1.41,
           "ar1_b": 0.9766,
-          "is_high_elasticity": false
-        },
-        {
-          "ticker": "KOTAKBANK",
-          "name": "Kotak Mahindra Bank Ltd",
-          "sector": "Financial Services",
-          "price": 514.25,
-          "x": 161.0,
-          "y": 1.45,
-          "half_life_days": 161.0,
-          "spread_zscore": 1.45,
-          "ar1_b": 0.9957,
           "is_high_elasticity": false
         },
         {
@@ -10529,10 +10529,22 @@
           "sector": "Consumer Goods & Retail",
           "price": 1134.1,
           "x": 13.1,
-          "y": 1.45,
+          "y": 1.44,
           "half_life_days": 13.1,
-          "spread_zscore": 1.45,
+          "spread_zscore": 1.44,
           "ar1_b": 0.9486,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "KOTAKBANK",
+          "name": "Kotak Mahindra Bank Ltd",
+          "sector": "Financial Services",
+          "price": 514.25,
+          "x": 162.2,
+          "y": 1.45,
+          "half_life_days": 162.2,
+          "spread_zscore": 1.45,
+          "ar1_b": 0.9957,
           "is_high_elasticity": false
         },
         {
@@ -10540,11 +10552,11 @@
           "name": "Axis Bank Ltd",
           "sector": "Financial Services",
           "price": 1395.0,
-          "x": 23.7,
+          "x": 23.6,
           "y": 1.46,
-          "half_life_days": 23.7,
+          "half_life_days": 23.6,
           "spread_zscore": 1.46,
-          "ar1_b": 0.9712,
+          "ar1_b": 0.9711,
           "is_high_elasticity": false
         },
         {
@@ -10556,7 +10568,7 @@
           "y": 1.47,
           "half_life_days": 4.8,
           "spread_zscore": 1.47,
-          "ar1_b": 0.8653,
+          "ar1_b": 0.8651,
           "is_high_elasticity": false
         },
         {
@@ -10572,15 +10584,15 @@
           "is_high_elasticity": false
         },
         {
-          "ticker": "BOSCHLTD",
-          "name": "Bosch Ltd",
-          "sector": "Auto & Ancillaries",
-          "price": 54735.0,
-          "x": 49.3,
-          "y": 1.5,
-          "half_life_days": 49.3,
-          "spread_zscore": 1.5,
-          "ar1_b": 0.9861,
+          "ticker": "IOC",
+          "name": "Indian Oil Corporation Ltd",
+          "sector": "Oil, Gas & Energy",
+          "price": 145.09,
+          "x": 11.5,
+          "y": 1.51,
+          "half_life_days": 11.5,
+          "spread_zscore": 1.51,
+          "ar1_b": 0.9416,
           "is_high_elasticity": false
         },
         {
@@ -10588,23 +10600,11 @@
           "name": "Tech Mahindra Ltd",
           "sector": "IT & Tech Services",
           "price": 950.75,
-          "x": 24.6,
+          "x": 24.7,
           "y": 1.51,
-          "half_life_days": 24.6,
+          "half_life_days": 24.7,
           "spread_zscore": 1.51,
           "ar1_b": 0.9723,
-          "is_high_elasticity": false
-        },
-        {
-          "ticker": "IOC",
-          "name": "Indian Oil Corporation Ltd",
-          "sector": "Oil, Gas & Energy",
-          "price": 145.09,
-          "x": 11.6,
-          "y": 1.52,
-          "half_life_days": 11.6,
-          "spread_zscore": 1.52,
-          "ar1_b": 0.9418,
           "is_high_elasticity": false
         },
         {
@@ -10612,11 +10612,35 @@
           "name": "DLF Ltd",
           "sector": "Real Estate & Realty",
           "price": 787.1,
-          "x": 90.0,
+          "x": 89.6,
           "y": 1.57,
-          "half_life_days": 90.0,
+          "half_life_days": 89.6,
           "spread_zscore": 1.57,
           "ar1_b": 0.9923,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "HINDUNILVR",
+          "name": "Hindustan Unilever Ltd",
+          "sector": "Consumer Goods & Retail",
+          "price": 2152.5,
+          "x": 12.3,
+          "y": 1.58,
+          "half_life_days": 12.3,
+          "spread_zscore": 1.58,
+          "ar1_b": 0.9451,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "MAXHEALTH",
+          "name": "Max Healthcare Institute Ltd",
+          "sector": "Pharmaceuticals & Healthcare",
+          "price": 1130.0,
+          "x": 22.5,
+          "y": 1.58,
+          "half_life_days": 22.5,
+          "spread_zscore": 1.58,
+          "ar1_b": 0.9697,
           "is_high_elasticity": false
         },
         {
@@ -10628,31 +10652,7 @@
           "y": 1.58,
           "half_life_days": 21.1,
           "spread_zscore": 1.58,
-          "ar1_b": 0.9677,
-          "is_high_elasticity": false
-        },
-        {
-          "ticker": "HINDUNILVR",
-          "name": "Hindustan Unilever Ltd",
-          "sector": "Consumer Goods & Retail",
-          "price": 2152.5,
-          "x": 12.3,
-          "y": 1.59,
-          "half_life_days": 12.3,
-          "spread_zscore": 1.59,
-          "ar1_b": 0.9451,
-          "is_high_elasticity": false
-        },
-        {
-          "ticker": "MAXHEALTH",
-          "name": "Max Healthcare Institute Ltd",
-          "sector": "Pharmaceuticals & Healthcare",
-          "price": 1130.0,
-          "x": 22.5,
-          "y": 1.59,
-          "half_life_days": 22.5,
-          "spread_zscore": 1.59,
-          "ar1_b": 0.9697,
+          "ar1_b": 0.9676,
           "is_high_elasticity": false
         },
         {
@@ -10660,11 +10660,23 @@
           "name": "ICICI Bank Ltd",
           "sector": "Financial Services",
           "price": 1620.0,
-          "x": 68.2,
+          "x": 68.1,
           "y": 1.6,
-          "half_life_days": 68.2,
+          "half_life_days": 68.1,
           "spread_zscore": 1.6,
           "ar1_b": 0.9899,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "BIOCON",
+          "name": "Biocon Ltd",
+          "sector": "Pharmaceuticals & Healthcare",
+          "price": 432.2,
+          "x": 26.7,
+          "y": 1.6,
+          "half_life_days": 26.7,
+          "spread_zscore": 1.6,
+          "ar1_b": 0.9744,
           "is_high_elasticity": false
         },
         {
@@ -10677,18 +10689,6 @@
           "half_life_days": 7.8,
           "spread_zscore": 1.6,
           "ar1_b": 0.9151,
-          "is_high_elasticity": false
-        },
-        {
-          "ticker": "BIOCON",
-          "name": "Biocon Ltd",
-          "sector": "Pharmaceuticals & Healthcare",
-          "price": 432.2,
-          "x": 26.7,
-          "y": 1.61,
-          "half_life_days": 26.7,
-          "spread_zscore": 1.61,
-          "ar1_b": 0.9744,
           "is_high_elasticity": false
         },
         {
@@ -10712,7 +10712,7 @@
           "y": 1.66,
           "half_life_days": 32.9,
           "spread_zscore": 1.66,
-          "ar1_b": 0.9792,
+          "ar1_b": 0.9791,
           "is_high_elasticity": false
         },
         {
@@ -10732,9 +10732,9 @@
           "name": "Petronet LNG Ltd",
           "sector": "Oil, Gas & Energy",
           "price": 337.5,
-          "x": 78.5,
+          "x": 78.7,
           "y": 1.69,
-          "half_life_days": 78.5,
+          "half_life_days": 78.7,
           "spread_zscore": 1.69,
           "ar1_b": 0.9912,
           "is_high_elasticity": false
@@ -10748,7 +10748,7 @@
           "y": 1.73,
           "half_life_days": 4.1,
           "spread_zscore": 1.73,
-          "ar1_b": 0.844,
+          "ar1_b": 0.8432,
           "is_high_elasticity": false
         },
         {
@@ -10757,22 +10757,10 @@
           "sector": "Real Estate & Realty",
           "price": 1263.7,
           "x": 4.7,
-          "y": 1.74,
+          "y": 1.73,
           "half_life_days": 4.7,
-          "spread_zscore": 1.74,
-          "ar1_b": 0.8628,
-          "is_high_elasticity": false
-        },
-        {
-          "ticker": "DIVISLAB",
-          "name": "Divis Laboratories Ltd",
-          "sector": "Pharmaceuticals & Healthcare",
-          "price": 12924.0,
-          "x": 86.6,
-          "y": 1.75,
-          "half_life_days": 86.6,
-          "spread_zscore": 1.75,
-          "ar1_b": 0.992,
+          "spread_zscore": 1.73,
+          "ar1_b": 0.863,
           "is_high_elasticity": false
         },
         {
@@ -10781,10 +10769,22 @@
           "sector": "Consumer Goods & Retail",
           "price": 301.9,
           "x": 20.3,
-          "y": 1.75,
+          "y": 1.74,
           "half_life_days": 20.3,
-          "spread_zscore": 1.75,
+          "spread_zscore": 1.74,
           "ar1_b": 0.9664,
+          "is_high_elasticity": false
+        },
+        {
+          "ticker": "DIVISLAB",
+          "name": "Divis Laboratories Ltd",
+          "sector": "Pharmaceuticals & Healthcare",
+          "price": 12924.0,
+          "x": 86.8,
+          "y": 1.75,
+          "half_life_days": 86.8,
+          "spread_zscore": 1.75,
+          "ar1_b": 0.992,
           "is_high_elasticity": false
         },
         {
@@ -10796,7 +10796,7 @@
           "y": 1.75,
           "half_life_days": 32.9,
           "spread_zscore": 1.75,
-          "ar1_b": 0.9792,
+          "ar1_b": 0.9791,
           "is_high_elasticity": false
         },
         {
@@ -10805,10 +10805,10 @@
           "sector": "Pharmaceuticals & Healthcare",
           "price": 5105.0,
           "x": 3.8,
-          "y": 1.77,
+          "y": 1.76,
           "half_life_days": 3.8,
-          "spread_zscore": 1.77,
-          "ar1_b": 0.8346,
+          "spread_zscore": 1.76,
+          "ar1_b": 0.835,
           "is_high_elasticity": false
         },
         {
@@ -10816,11 +10816,11 @@
           "name": "HDFC Bank Ltd",
           "sector": "Financial Services",
           "price": 864.7,
-          "x": 79.4,
+          "x": 78.4,
           "y": 1.8,
-          "half_life_days": 79.4,
+          "half_life_days": 78.4,
           "spread_zscore": 1.8,
-          "ar1_b": 0.9913,
+          "ar1_b": 0.9912,
           "is_high_elasticity": false
         },
         {
@@ -10828,9 +10828,9 @@
           "name": "Eternal Ltd",
           "sector": "Consumer Goods & Retail",
           "price": 397.95,
-          "x": 51.0,
+          "x": 51.1,
           "y": 1.8,
-          "half_life_days": 51.0,
+          "half_life_days": 51.1,
           "spread_zscore": 1.8,
           "ar1_b": 0.9865,
           "is_high_elasticity": false
@@ -10841,9 +10841,9 @@
           "sector": "Pharmaceuticals & Healthcare",
           "price": 2791.8,
           "x": 21.6,
-          "y": 1.82,
+          "y": 1.81,
           "half_life_days": 21.6,
-          "spread_zscore": 1.82,
+          "spread_zscore": 1.81,
           "ar1_b": 0.9684,
           "is_high_elasticity": false
         },
@@ -10865,9 +10865,9 @@
           "sector": "Oil, Gas & Energy",
           "price": 392.85,
           "x": 9.1,
-          "y": 1.91,
+          "y": 1.9,
           "half_life_days": 9.1,
-          "spread_zscore": 1.91,
+          "spread_zscore": 1.9,
           "ar1_b": 0.9264,
           "is_high_elasticity": false
         },
@@ -10876,11 +10876,11 @@
           "name": "Laurus Labs Ltd",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 2860.0,
-          "x": 139.5,
+          "x": 140.4,
           "y": 1.94,
-          "half_life_days": 139.5,
+          "half_life_days": 140.4,
           "spread_zscore": 1.94,
-          "ar1_b": 0.995,
+          "ar1_b": 0.9951,
           "is_high_elasticity": false
         },
         {
@@ -10901,9 +10901,9 @@
           "sector": "Consumer Goods & Retail",
           "price": 948.45,
           "x": 22.9,
-          "y": 2.09,
+          "y": 2.08,
           "half_life_days": 22.9,
-          "spread_zscore": 2.09,
+          "spread_zscore": 2.08,
           "ar1_b": 0.9702,
           "is_high_elasticity": false
         },
@@ -10912,9 +10912,9 @@
           "name": "Bank of Baroda",
           "sector": "Financial Services",
           "price": 290.3,
-          "x": 128.9,
+          "x": 128.1,
           "y": 2.09,
-          "half_life_days": 128.9,
+          "half_life_days": 128.1,
           "spread_zscore": 2.09,
           "ar1_b": 0.9946,
           "is_high_elasticity": false
@@ -10924,11 +10924,11 @@
           "name": "360 ONE WAM Ltd",
           "sector": "Financial Services",
           "price": 1249.0,
-          "x": 18.6,
+          "x": 18.5,
           "y": 2.11,
-          "half_life_days": 18.6,
+          "half_life_days": 18.5,
           "spread_zscore": 2.11,
-          "ar1_b": 0.9634,
+          "ar1_b": 0.9633,
           "is_high_elasticity": false
         },
         {
@@ -10936,11 +10936,11 @@
           "name": "Aurobindo Pharma Ltd",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 1962.1,
-          "x": 119.4,
+          "x": 120.2,
           "y": 2.13,
-          "half_life_days": 119.4,
+          "half_life_days": 120.2,
           "spread_zscore": 2.13,
-          "ar1_b": 0.9942,
+          "ar1_b": 0.9943,
           "is_high_elasticity": false
         },
         {
@@ -10960,11 +10960,11 @@
           "name": "Larsen & Toubro Ltd",
           "sector": "Capital Goods & Engineering",
           "price": 4259.0,
-          "x": 29.7,
-          "y": 2.25,
-          "half_life_days": 29.7,
-          "spread_zscore": 2.25,
-          "ar1_b": 0.977,
+          "x": 29.3,
+          "y": 2.26,
+          "half_life_days": 29.3,
+          "spread_zscore": 2.26,
+          "ar1_b": 0.9766,
           "is_high_elasticity": false
         },
         {
@@ -10972,11 +10972,11 @@
           "name": "Eicher Motors Ltd",
           "sector": "Auto & Ancillaries",
           "price": 8362.5,
-          "x": 16.2,
+          "x": 16.1,
           "y": 2.42,
-          "half_life_days": 16.2,
+          "half_life_days": 16.1,
           "spread_zscore": 2.42,
-          "ar1_b": 0.9581,
+          "ar1_b": 0.9579,
           "is_high_elasticity": false
         },
         {
@@ -10984,11 +10984,11 @@
           "name": "Zydus Lifesciences Ltd",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 1333.8,
-          "x": 19.6,
-          "y": 2.55,
-          "half_life_days": 19.6,
-          "spread_zscore": 2.55,
-          "ar1_b": 0.9652,
+          "x": 19.5,
+          "y": 2.56,
+          "half_life_days": 19.5,
+          "spread_zscore": 2.56,
+          "ar1_b": 0.9651,
           "is_high_elasticity": false
         },
         {
@@ -10997,10 +10997,10 @@
           "sector": "Pharmaceuticals & Healthcare",
           "price": 9611.5,
           "x": 9.7,
-          "y": 2.58,
+          "y": 2.57,
           "half_life_days": 9.7,
-          "spread_zscore": 2.58,
-          "ar1_b": 0.931,
+          "spread_zscore": 2.57,
+          "ar1_b": 0.9311,
           "is_high_elasticity": false
         },
         {
@@ -11008,11 +11008,11 @@
           "name": "Hindustan Aeronautics Ltd",
           "sector": "Defense & Aerospace",
           "price": 5750.0,
-          "x": 69.2,
-          "y": 2.6,
-          "half_life_days": 69.2,
-          "spread_zscore": 2.6,
-          "ar1_b": 0.99,
+          "x": 69.3,
+          "y": 2.61,
+          "half_life_days": 69.3,
+          "spread_zscore": 2.61,
+          "ar1_b": 0.9901,
           "is_high_elasticity": false
         },
         {
@@ -11021,10 +11021,10 @@
           "sector": "Pharmaceuticals & Healthcare",
           "price": 1513.4,
           "x": 7.5,
-          "y": 2.63,
+          "y": 2.62,
           "half_life_days": 7.5,
-          "spread_zscore": 2.63,
-          "ar1_b": 0.9114,
+          "spread_zscore": 2.62,
+          "ar1_b": 0.9112,
           "is_high_elasticity": false
         },
         {
@@ -11036,7 +11036,7 @@
           "y": 2.65,
           "half_life_days": 5.1,
           "spread_zscore": 2.65,
-          "ar1_b": 0.873,
+          "ar1_b": 0.8724,
           "is_high_elasticity": false
         },
         {
@@ -11045,9 +11045,9 @@
           "sector": "Pharmaceuticals & Healthcare",
           "price": 3330.8,
           "x": 250.0,
-          "y": 2.97,
+          "y": 2.98,
           "half_life_days": 250.0,
-          "spread_zscore": 2.97,
+          "spread_zscore": 2.98,
           "ar1_b": 1.0209,
           "is_high_elasticity": false
         },
@@ -11057,10 +11057,10 @@
           "sector": "Financial Services",
           "price": 636.65,
           "x": 7.4,
-          "y": 3.32,
+          "y": 3.3,
           "half_life_days": 7.4,
-          "spread_zscore": 3.32,
-          "ar1_b": 0.9102,
+          "spread_zscore": 3.3,
+          "ar1_b": 0.9106,
           "is_high_elasticity": false
         },
         {
@@ -11068,10 +11068,10 @@
           "name": "Sun Pharmaceutical Industries Ltd",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 2150.0,
-          "x": 40.3,
-          "y": 4.42,
-          "half_life_days": 40.3,
-          "spread_zscore": 4.42,
+          "x": 40.2,
+          "y": 4.4,
+          "half_life_days": 40.2,
+          "spread_zscore": 4.4,
           "ar1_b": 0.9829,
           "is_high_elasticity": false
         }
@@ -11816,6 +11816,19 @@
           "is_persist_breakout": false
         },
         {
+          "ticker": "BOSCHLTD",
+          "name": "Bosch Ltd",
+          "sector": "Auto & Ancillaries",
+          "price": 2736.75,
+          "x": 0.647,
+          "y": 8.01,
+          "hurst_exponent": 0.647,
+          "dist_50_sma": 8.01,
+          "regime": "trending",
+          "is_anti_fade": false,
+          "is_persist_breakout": true
+        },
+        {
           "ticker": "COLPAL",
           "name": "Colgate-Palmolive (India) Ltd",
           "sector": "Consumer Goods & Retail",
@@ -11850,19 +11863,6 @@
           "y": 4.75,
           "hurst_exponent": 0.642,
           "dist_50_sma": 4.75,
-          "regime": "trending",
-          "is_anti_fade": false,
-          "is_persist_breakout": true
-        },
-        {
-          "ticker": "BOSCHLTD",
-          "name": "Bosch Ltd",
-          "sector": "Auto & Ancillaries",
-          "price": 54735.0,
-          "x": 0.641,
-          "y": 8.01,
-          "hurst_exponent": 0.641,
-          "dist_50_sma": 8.01,
           "regime": "trending",
           "is_anti_fade": false,
           "is_persist_breakout": true
