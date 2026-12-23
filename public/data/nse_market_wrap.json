@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T10:17:02.858977Z",
-  "market_date": "23 Dec 2026, 03:47 PM IST",
+  "updated_at": "2026-12-23T10:55:58.827760Z",
+  "market_date": "23 Dec 2026, 04:25 PM IST",
   "macro_regime": {
     "name": "CORRECTIVE DISTRIBUTION",
     "description": "Selling pressure dominant across index constituents.",
@@ -59,9 +59,9 @@
     "volatility": {
       "realized_vol_20d_pct": 13.8,
       "realized_vol_percentile_1y": 58.8,
-      "india_vix": 13.02,
-      "india_vix_percentile_1y": 33.2,
-      "vix_minus_rv_spread": -0.78,
+      "india_vix": 13.07,
+      "india_vix_percentile_1y": 34.0,
+      "vix_minus_rv_spread": -0.73,
       "vol_environment": "CONTAINED VOLATILITY (NORMAL RISK PREMIUM)"
     },
     "conditional_stats": {
@@ -209,8 +209,8 @@
       "candles_count": 61
     },
     "india_vix_meta": {
-      "level": 13.02,
-      "percentile_1y": 33.2
+      "level": 13.07,
+      "percentile_1y": 34.0
     }
   },
   "nifty_50_summary": {
