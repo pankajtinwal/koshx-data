@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-23T17:53:31.945200Z",
-  "market_date": "23 Dec 2026, 11:23 PM IST",
+  "updated_at": "2026-12-24T03:31:55.810760Z",
+  "market_date": "24 Dec 2026, 09:01 AM IST",
   "macro_regime": {
     "name": "CORRECTIVE DISTRIBUTION",
     "description": "Selling pressure dominant across index constituents.",
-    "cap_vs_equal_weight_divergence": 0.02,
+    "cap_vs_equal_weight_divergence": 0.15,
     "nifty_cap_weighted_1w": -0.55,
-    "nifty_equal_weighted_1w": -0.57,
+    "nifty_equal_weighted_1w": -0.7,
     "timeframes": {
       "1d": {
         "name": "CONSOLIDATION",
         "description": "Selective stock-picking regime with sideways sector rotation.",
-        "cap_vs_equal_weight_divergence": 0.26,
+        "cap_vs_equal_weight_divergence": 0.31,
         "nifty_cap_weighted": 0.32,
-        "nifty_equal_weighted": 0.06,
+        "nifty_equal_weighted": 0.01,
         "quant_bullets": [
-          "Nifty 50 closed +0.32% with 24 advances vs 23 declines.",
-          "Cap-weighted divergence stands at +0.26%, indicating broad participation.",
+          "Nifty 50 closed +0.32% with 22 advances vs 21 declines.",
+          "Cap-weighted divergence stands at +0.31%, indicating broad participation.",
           "Constituent breadth: 66% of stocks trade above 50 DMA, indicating defensive regime."
         ]
       },
       "1w": {
         "name": "CORRECTIVE DISTRIBUTION",
         "description": "Selling pressure dominant across index constituents.",
-        "cap_vs_equal_weight_divergence": 0.02,
+        "cap_vs_equal_weight_divergence": 0.15,
         "nifty_cap_weighted": -0.55,
-        "nifty_equal_weighted": -0.57,
+        "nifty_equal_weighted": -0.7,
         "quant_bullets": [
           "Nifty 50 delivered -0.55% over the past 5 sessions under CORRECTIVE DISTRIBUTION.",
-          "Index sits +3.64% below 50 DMA (24629) and +6.30% below 200 DMA (24013).",
+          "Index sits +3.39% below 50 DMA (24688) and +6.29% below 200 DMA (24015).",
           "Top sector rotation led by Nifty Pharma (+2.25%), lagging sector Nifty Realty (-2.86%)."
         ]
       },
       "1m": {
         "name": "CONSOLIDATION",
         "description": "Selective stock-picking regime with sideways sector rotation.",
-        "cap_vs_equal_weight_divergence": 0.51,
+        "cap_vs_equal_weight_divergence": 0.68,
         "nifty_cap_weighted": 0.7,
-        "nifty_equal_weighted": 0.19,
+        "nifty_equal_weighted": 0.02,
         "quant_bullets": [
           "Month-to-date Nifty 50 return stands at +0.70%.",
-          "Current drawdown from 52W ATH (26373) is -3.21% over 237 sessions.",
+          "Current drawdown from 52W ATH (26373) is -3.21% over 238 sessions.",
           "Longer-term institutional structural trend characterized by CONSOLIDATION."
         ]
       }
@@ -49,19 +49,19 @@
   "quant_regime_panel": {
     "trend": {
       "nifty_close": 25526.0,
-      "dma_50": 24629.1,
-      "dma_200": 24013.2,
-      "dist_50_dma_pct": 3.64,
-      "dist_200_dma_pct": 6.3,
-      "dma_200_slope_monthly_pct": 0.07,
+      "dma_50": 24688.0,
+      "dma_200": 24014.7,
+      "dist_50_dma_pct": 3.39,
+      "dist_200_dma_pct": 6.29,
+      "dma_200_slope_monthly_pct": 0.06,
       "trend_status": "ABOVE 50 & 200 DMA (BULLISH EXPANSION)"
     },
     "volatility": {
-      "realized_vol_20d_pct": 13.8,
-      "realized_vol_percentile_1y": 58.8,
-      "india_vix": 13.07,
-      "india_vix_percentile_1y": 34.0,
-      "vix_minus_rv_spread": -0.73,
+      "realized_vol_20d_pct": 12.2,
+      "realized_vol_percentile_1y": 37.2,
+      "india_vix": 13.38,
+      "india_vix_percentile_1y": 39.3,
+      "vix_minus_rv_spread": 1.23,
       "vol_environment": "CONTAINED VOLATILITY (NORMAL RISK PREMIUM)"
     },
     "conditional_stats": {
@@ -77,7 +77,7 @@
     }
   },
   "breadth_suite": {
-    "pct_above_20_dma": 30.0,
+    "pct_above_20_dma": 28.0,
     "pct_above_50_dma": 66.0,
     "pct_above_200_dma": 66.0,
     "highs_52w": 4,
@@ -89,7 +89,7 @@
       "description": "Index trajectory and constituent moving averages in alignment."
     },
     "dispersion": {
-      "cross_sectional_dispersion_pct": 1.1,
+      "cross_sectional_dispersion_pct": 1.03,
       "pairwise_correlation": 0.68,
       "regime_classification": "MACRO BETA TIDE (HIGH CORRELATION)",
       "description": "Low pairwise correlation indicates single-stock idiosyncratic alpha is outperforming index beta."
@@ -98,8 +98,8 @@
   "drawdown_anatomy": {
     "ath_level": 26373.2,
     "drawdown_pct": -3.21,
-    "days_in_drawdown": 237,
-    "pct_stocks_in_10pct_drawdown": 52.0,
+    "days_in_drawdown": 238,
+    "pct_stocks_in_10pct_drawdown": 54.0,
     "pct_stocks_in_20pct_drawdown": 30.0,
     "historical_severity_rank": "Cyclical Correction (-3.2% pullback from ATH 26373)"
   },
@@ -149,19 +149,19 @@
       "return_1w": -0.55,
       "return_1m": 0.7,
       "high_1w": 25880.4,
-      "low_1w": 25312.4,
-      "candles_count": 494,
+      "low_1w": 25247.85,
+      "candles_count": 495,
       "quant_meta": {
-        "dma_50": 24629.09,
-        "dma_200": 24013.23,
-        "dist_50_dma_pct": 3.64,
-        "dist_200_dma_pct": 6.3,
-        "dma_200_slope_monthly_pct": 0.07,
+        "dma_50": 24687.99,
+        "dma_200": 24014.66,
+        "dist_50_dma_pct": 3.39,
+        "dist_200_dma_pct": 6.29,
+        "dma_200_slope_monthly_pct": 0.06,
         "ath_level": 26373.2,
         "drawdown_pct": -3.21,
-        "days_in_drawdown": 237,
-        "realized_vol_20d_pct": 13.8,
-        "realized_vol_percentile_1y": 58.8
+        "days_in_drawdown": 238,
+        "realized_vol_20d_pct": 12.15,
+        "realized_vol_percentile_1y": 37.2
       }
     },
     "bank_nifty": {
@@ -172,8 +172,8 @@
       "return_1w": -0.41,
       "return_1m": 0.65,
       "high_1w": 64037.0,
-      "low_1w": 62251.2,
-      "candles_count": 61
+      "low_1w": 61822.9,
+      "candles_count": 62
     },
     "nifty_midcap": {
       "symbol": "^NSMIDCP",
@@ -183,8 +183,8 @@
       "return_1w": -0.67,
       "return_1m": 0.01,
       "high_1w": 73624.85,
-      "low_1w": 71600.55,
-      "candles_count": 61
+      "low_1w": 70998.05,
+      "candles_count": 62
     },
     "nifty_it": {
       "symbol": "^CNXIT",
@@ -195,22 +195,22 @@
       "return_1m": 1.58,
       "high_1w": 33652.75,
       "low_1w": 32033.05,
-      "candles_count": 61
+      "candles_count": 62
     },
     "nifty_pharma": {
       "symbol": "^CNXPHARMA",
-      "close": 31650.4,
-      "change_pts": 250.25,
-      "return_1d": 0.8,
-      "return_1w": 2.73,
-      "return_1m": 11.88,
+      "close": 31460.85,
+      "change_pts": 60.7,
+      "return_1d": 0.19,
+      "return_1w": 1.49,
+      "return_1m": 10.83,
       "high_1w": 31769.55,
-      "low_1w": 30677.2,
+      "low_1w": 30520.45,
       "candles_count": 61
     },
     "india_vix_meta": {
-      "level": 13.07,
-      "percentile_1y": 34.0
+      "level": 13.38,
+      "percentile_1y": 39.3
     }
   },
   "nifty_50_summary": {
@@ -219,26 +219,26 @@
     "return_1w": -0.55,
     "return_1m": 0.7,
     "high_1w": 25880.4,
-    "low_1w": 25312.4,
-    "advances": 16,
-    "declines": 33,
+    "low_1w": 25247.85,
+    "advances": 15,
+    "declines": 34,
     "unchanged": 1,
-    "breadth_pct": 32.0,
+    "breadth_pct": 30.0,
     "breadth": {
       "1d": {
-        "advances": 24,
-        "declines": 23,
-        "breadth_pct": 48.0
+        "advances": 22,
+        "declines": 21,
+        "breadth_pct": 44.0
       },
       "1w": {
-        "advances": 16,
-        "declines": 33,
-        "breadth_pct": 32.0
+        "advances": 15,
+        "declines": 34,
+        "breadth_pct": 30.0
       },
       "1m": {
-        "advances": 26,
-        "declines": 24,
-        "breadth_pct": 52.0
+        "advances": 24,
+        "declines": 26,
+        "breadth_pct": 48.0
       }
     },
     "top_gainers": [
@@ -363,21 +363,6 @@
         "point_impact_1m": 4.5
       },
       {
-        "ticker": "TRENT",
-        "name": "Trent Ltd",
-        "sector": "Retail",
-        "weight": 1.5,
-        "close": 3203.5,
-        "change_pts": -21.7,
-        "return_1d": -0.67,
-        "return_1w": 1.53,
-        "return_1m": -0.14,
-        "point_impact": 5.86,
-        "point_impact_1d": -2.57,
-        "point_impact_1w": 5.86,
-        "point_impact_1m": -0.54
-      },
-      {
         "ticker": "INDUSINDBK",
         "name": "IndusInd Bank Ltd",
         "sector": "Banking & Financials",
@@ -391,6 +376,21 @@
         "point_impact_1d": 0.51,
         "point_impact_1w": 2.39,
         "point_impact_1m": 6.43
+      },
+      {
+        "ticker": "BAJFINANCE",
+        "name": "Bajaj Finance Ltd",
+        "sector": "Banking & Financials",
+        "weight": 2.1,
+        "close": 1087.0,
+        "change_pts": 19.3,
+        "return_1d": 1.81,
+        "return_1w": 0.72,
+        "return_1m": -0.78,
+        "point_impact": 3.86,
+        "point_impact_1d": 9.7,
+        "point_impact_1w": 3.86,
+        "point_impact_1m": -4.18
       }
     ],
     "top_losers": [
@@ -425,6 +425,21 @@
         "point_impact_1m": -3.61
       },
       {
+        "ticker": "BAJAJ-AUTO",
+        "name": "Bajaj Auto Ltd",
+        "sector": "Automobile",
+        "weight": 0.7,
+        "close": 10359.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": -3.75,
+        "return_1m": -3.77,
+        "point_impact": -6.7,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": -6.7,
+        "point_impact_1m": -6.74
+      },
+      {
         "ticker": "AXISBANK",
         "name": "Axis Bank Ltd",
         "sector": "Banking & Financials",
@@ -438,6 +453,21 @@
         "point_impact_1d": 3.59,
         "point_impact_1w": -22.05,
         "point_impact_1m": 7.35
+      },
+      {
+        "ticker": "GRASIM",
+        "name": "Grasim Industries Ltd",
+        "sector": "Materials",
+        "weight": 0.9,
+        "close": 3061.5,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": -2.65,
+        "return_1m": -1.36,
+        "point_impact": -6.09,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": -6.09,
+        "point_impact_1m": -3.12
       },
       {
         "ticker": "ASIANPAINT",
@@ -513,36 +543,6 @@
         "point_impact_1d": -7.15,
         "point_impact_1w": -5.64,
         "point_impact_1m": 10.16
-      },
-      {
-        "ticker": "INFY",
-        "name": "Infosys Ltd",
-        "sector": "Information Technology",
-        "weight": 5.4,
-        "close": 1106.0,
-        "change_pts": -12.1,
-        "return_1d": -1.08,
-        "return_1w": -1.93,
-        "return_1m": 0.24,
-        "point_impact": -26.6,
-        "point_impact_1d": -14.89,
-        "point_impact_1w": -26.6,
-        "point_impact_1m": 3.31
-      },
-      {
-        "ticker": "DRREDDY",
-        "name": "Dr Reddy's Laboratories",
-        "sector": "Pharma & Healthcare",
-        "weight": 0.8,
-        "close": 1345.0,
-        "change_pts": 23.8,
-        "return_1d": 1.8,
-        "return_1w": -1.9,
-        "return_1m": -2.54,
-        "point_impact": -3.88,
-        "point_impact_1d": 3.68,
-        "point_impact_1w": -3.88,
-        "point_impact_1m": -5.19
       }
     ],
     "top_pullers": [
@@ -1291,21 +1291,6 @@
         "point_impact_1m": 4.5
       },
       {
-        "ticker": "TRENT",
-        "name": "Trent Ltd",
-        "sector": "Retail",
-        "weight": 1.5,
-        "close": 3203.5,
-        "change_pts": -21.7,
-        "return_1d": -0.67,
-        "return_1w": 1.53,
-        "return_1m": -0.14,
-        "point_impact": 5.86,
-        "point_impact_1d": -2.57,
-        "point_impact_1w": 5.86,
-        "point_impact_1m": -0.54
-      },
-      {
         "ticker": "INDUSINDBK",
         "name": "IndusInd Bank Ltd",
         "sector": "Banking & Financials",
@@ -1336,6 +1321,21 @@
         "point_impact_1m": -4.18
       },
       {
+        "ticker": "TRENT",
+        "name": "Trent Ltd",
+        "sector": "Retail",
+        "weight": 1.5,
+        "close": 3225.2,
+        "change_pts": -0.0,
+        "return_1d": -0.0,
+        "return_1w": 0.66,
+        "return_1m": -0.95,
+        "point_impact": 2.53,
+        "point_impact_1d": -0.0,
+        "point_impact_1w": 2.53,
+        "point_impact_1m": -3.64
+      },
+      {
         "ticker": "HINDUNILVR",
         "name": "Hindustan Unilever Ltd",
         "sector": "FMCG & Consumer",
@@ -1349,21 +1349,6 @@
         "point_impact_1d": 10.85,
         "point_impact_1w": 4.08,
         "point_impact_1m": 53.67
-      },
-      {
-        "ticker": "TATACONSUM",
-        "name": "Tata Consumer Products",
-        "sector": "FMCG & Consumer",
-        "weight": 0.8,
-        "close": 1159.7,
-        "change_pts": 25.6,
-        "return_1d": 2.26,
-        "return_1w": 0.59,
-        "return_1m": 2.36,
-        "point_impact": 1.2,
-        "point_impact_1d": 4.62,
-        "point_impact_1w": 1.2,
-        "point_impact_1m": 4.82
       },
       {
         "ticker": "M&M",
@@ -1591,19 +1576,19 @@
         "point_impact_1m": -0.21
       },
       {
-        "ticker": "GRASIM",
-        "name": "Grasim Industries Ltd",
-        "sector": "Materials",
-        "weight": 0.9,
-        "close": 3103.0,
-        "change_pts": 41.5,
-        "return_1d": 1.36,
-        "return_1w": -1.09,
-        "return_1m": 0.9,
-        "point_impact": -2.5,
-        "point_impact_1d": 3.12,
-        "point_impact_1w": -2.5,
-        "point_impact_1m": 2.07
+        "ticker": "TATACONSUM",
+        "name": "Tata Consumer Products",
+        "sector": "FMCG & Consumer",
+        "weight": 0.8,
+        "close": 1134.1,
+        "change_pts": -0.0,
+        "return_1d": -0.0,
+        "return_1w": -0.9,
+        "return_1m": -1.89,
+        "point_impact": -1.84,
+        "point_impact_1d": -0.0,
+        "point_impact_1w": -1.84,
+        "point_impact_1m": -3.86
       },
       {
         "ticker": "MARUTI",
@@ -1649,21 +1634,6 @@
         "point_impact_1d": -4.89,
         "point_impact_1w": -8.55,
         "point_impact_1m": 10.61
-      },
-      {
-        "ticker": "BAJAJ-AUTO",
-        "name": "Bajaj Auto Ltd",
-        "sector": "Automobile",
-        "weight": 0.7,
-        "close": 10350.0,
-        "change_pts": -9.0,
-        "return_1d": -0.09,
-        "return_1w": -1.24,
-        "return_1m": -2.75,
-        "point_impact": -2.22,
-        "point_impact_1d": -0.16,
-        "point_impact_1w": -2.22,
-        "point_impact_1m": -4.91
       },
       {
         "ticker": "BHARTIARTL",
@@ -1876,6 +1846,21 @@
         "point_impact_1m": -7.75
       },
       {
+        "ticker": "GRASIM",
+        "name": "Grasim Industries Ltd",
+        "sector": "Materials",
+        "weight": 0.9,
+        "close": 3061.5,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": -2.65,
+        "return_1m": -1.36,
+        "point_impact": -6.09,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": -6.09,
+        "point_impact_1m": -3.12
+      },
+      {
         "ticker": "AXISBANK",
         "name": "Axis Bank Ltd",
         "sector": "Banking & Financials",
@@ -1889,6 +1874,21 @@
         "point_impact_1d": 3.59,
         "point_impact_1w": -22.05,
         "point_impact_1m": 7.35
+      },
+      {
+        "ticker": "BAJAJ-AUTO",
+        "name": "Bajaj Auto Ltd",
+        "sector": "Automobile",
+        "weight": 0.7,
+        "close": 10359.0,
+        "change_pts": 0.0,
+        "return_1d": 0.0,
+        "return_1w": -3.75,
+        "return_1m": -3.77,
+        "point_impact": -6.7,
+        "point_impact_1d": 0.0,
+        "point_impact_1w": -6.7,
+        "point_impact_1m": -6.74
       },
       {
         "ticker": "BRITANNIA",
@@ -1928,7 +1928,7 @@
     "return_1w": -0.41,
     "return_1m": 0.65,
     "high_1w": 64037.0,
-    "low_1w": 62251.2,
+    "low_1w": 61822.9,
     "advances": 4,
     "declines": 7,
     "breadth_pct": 36.4,
@@ -2056,9 +2056,9 @@
       "return_1d": 0.53,
       "return_1w": 2.25,
       "return_1m": 11.22,
-      "official_return_1d": 0.8,
-      "official_return_1w": 2.73,
-      "official_return_1m": 11.88,
+      "official_return_1d": 0.19,
+      "official_return_1w": 1.49,
+      "official_return_1m": 10.83,
       "advances": 10,
       "declines": 2,
       "advances_1d": 7,
@@ -2442,16 +2442,16 @@
       "name": "Nifty Auto",
       "slug": "nifty_auto",
       "description": "4-wheelers, 2-wheelers, commercial vehicles & tier-1 auto ancillaries",
-      "return_1d": 2.1,
-      "return_1w": -0.28,
-      "return_1m": 2.34,
+      "return_1d": 2.11,
+      "return_1w": -0.53,
+      "return_1m": 2.24,
       "official_return_1d": null,
       "official_return_1w": null,
       "official_return_1m": null,
       "advances": 2,
       "declines": 8,
       "advances_1d": 6,
-      "declines_1d": 3,
+      "declines_1d": 2,
       "advances_1w": 2,
       "declines_1w": 8,
       "advances_1m": 4,
@@ -2512,14 +2512,6 @@
           "return_1m": -4.0
         },
         {
-          "ticker": "BAJAJ-AUTO",
-          "name": "Bajaj Auto Ltd",
-          "close": 10350.0,
-          "return_1d": -0.09,
-          "return_1w": -1.24,
-          "return_1m": -2.75
-        },
-        {
           "ticker": "TVSMOTOR",
           "name": "TVS Motor Company",
           "close": 4282.5,
@@ -2552,6 +2544,14 @@
           "return_1m": -1.1
         },
         {
+          "ticker": "BAJAJ-AUTO",
+          "name": "Bajaj Auto Ltd",
+          "close": 10359.0,
+          "return_1d": 0.0,
+          "return_1w": -3.75,
+          "return_1m": -3.77
+        },
+        {
           "ticker": "ASHOKLEY",
           "name": "Ashok Leyland Ltd",
           "close": 142.0,
@@ -2562,7 +2562,7 @@
       ],
       "rank": 4,
       "rank_change_1w": -1,
-      "return_3m": 4.91,
+      "return_3m": 4.7,
       "rrg_quadrant": "IMPROVING"
     },
     {
@@ -2815,16 +2815,16 @@
       "name": "Nifty IT",
       "slug": "nifty_it",
       "description": "Information Technology leaders driving export services & software",
-      "return_1d": -1.28,
-      "return_1w": -1.05,
-      "return_1m": 2.54,
+      "return_1d": -1.24,
+      "return_1w": -0.96,
+      "return_1m": 3.0,
       "official_return_1d": -0.95,
       "official_return_1w": -1.81,
       "official_return_1m": 1.58,
       "advances": 2,
       "declines": 7,
       "advances_1d": 0,
-      "declines_1d": 9,
+      "declines_1d": 8,
       "advances_1w": 2,
       "declines_1w": 7,
       "advances_1m": 6,
@@ -2838,10 +2838,10 @@
       "top_stock": {
         "ticker": "LTTS",
         "name": "L&T Technology Services",
-        "close": 4694.1,
-        "return_1d": -0.33,
-        "return_1w": 4.37,
-        "return_1m": 11.17
+        "close": 4709.8,
+        "return_1d": -0.0,
+        "return_1w": 5.22,
+        "return_1m": 15.37
       },
       "bottom_stock": {
         "ticker": "MPHASIS",
@@ -2855,10 +2855,10 @@
         {
           "ticker": "LTTS",
           "name": "L&T Technology Services",
-          "close": 4694.1,
-          "return_1d": -0.33,
-          "return_1w": 4.37,
-          "return_1m": 11.17
+          "close": 4709.8,
+          "return_1d": -0.0,
+          "return_1w": 5.22,
+          "return_1m": 15.37
         },
         {
           "ticker": "COFORGE",
@@ -2927,32 +2927,32 @@
       ],
       "rank": 7,
       "rank_change_1w": -2,
-      "return_3m": 5.33,
+      "return_3m": 6.3,
       "rrg_quadrant": "LAGGING"
     },
     {
       "name": "Nifty FMCG",
       "slug": "nifty_fmcg",
       "description": "Fast-moving consumer goods, foods, packaged beverages & personal care",
-      "return_1d": 0.47,
-      "return_1w": -1.4,
-      "return_1m": -0.32,
+      "return_1d": 0.3,
+      "return_1w": -1.45,
+      "return_1m": -0.71,
       "official_return_1d": null,
       "official_return_1w": null,
       "official_return_1m": null,
-      "advances": 5,
-      "declines": 5,
-      "advances_1d": 5,
-      "declines_1d": 5,
-      "advances_1w": 5,
-      "declines_1w": 5,
-      "advances_1m": 4,
-      "declines_1m": 6,
+      "advances": 4,
+      "declines": 6,
+      "advances_1d": 4,
+      "declines_1d": 4,
+      "advances_1w": 4,
+      "declines_1w": 6,
+      "advances_1m": 3,
+      "declines_1m": 7,
       "total_constituents": 10,
-      "breadth_pct": 50.0,
-      "breadth_pct_1d": 50.0,
-      "breadth_pct_1w": 50.0,
-      "breadth_pct_1m": 40.0,
+      "breadth_pct": 40.0,
+      "breadth_pct_1d": 40.0,
+      "breadth_pct_1w": 40.0,
+      "breadth_pct_1m": 30.0,
       "status": "CONSOLIDATION",
       "top_stock": {
         "ticker": "ITC",
@@ -2965,10 +2965,10 @@
       "bottom_stock": {
         "ticker": "COLPAL",
         "name": "Colgate-Palmolive",
-        "close": 1615.0,
-        "return_1d": -0.55,
-        "return_1w": -6.34,
-        "return_1m": -8.0
+        "close": 1624.0,
+        "return_1d": 0.0,
+        "return_1w": -5.37,
+        "return_1m": -7.73
       },
       "stocks": [
         {
@@ -3006,10 +3006,10 @@
         {
           "ticker": "TATACONSUM",
           "name": "Tata Consumer Products",
-          "close": 1159.7,
-          "return_1d": 2.26,
-          "return_1w": 0.59,
-          "return_1m": 2.36
+          "close": 1134.1,
+          "return_1d": -0.0,
+          "return_1w": -0.9,
+          "return_1m": -1.89
         },
         {
           "ticker": "NESTLEIND",
@@ -3046,40 +3046,40 @@
         {
           "ticker": "COLPAL",
           "name": "Colgate-Palmolive",
-          "close": 1615.0,
-          "return_1d": -0.55,
-          "return_1w": -6.34,
-          "return_1m": -8.0
+          "close": 1624.0,
+          "return_1d": 0.0,
+          "return_1w": -5.37,
+          "return_1m": -7.73
         }
       ],
       "rank": 8,
       "rank_change_1w": -1,
-      "return_3m": -0.67,
+      "return_3m": -1.49,
       "rrg_quadrant": "IMPROVING"
     },
     {
       "name": "Nifty Infra",
       "slug": "nifty_infra",
       "description": "Heavy engineering EPC, telecom, cement, ports & logistics",
-      "return_1d": 0.47,
-      "return_1w": -1.65,
-      "return_1m": -3.0,
+      "return_1d": 0.32,
+      "return_1w": -1.82,
+      "return_1m": -3.26,
       "official_return_1d": null,
       "official_return_1w": null,
       "official_return_1m": null,
       "advances": 2,
       "declines": 7,
-      "advances_1d": 6,
+      "advances_1d": 5,
       "declines_1d": 2,
       "advances_1w": 2,
       "declines_1w": 7,
-      "advances_1m": 4,
-      "declines_1m": 5,
+      "advances_1m": 3,
+      "declines_1m": 6,
       "total_constituents": 9,
       "breadth_pct": 22.2,
-      "breadth_pct_1d": 66.7,
+      "breadth_pct_1d": 55.6,
       "breadth_pct_1w": 22.2,
-      "breadth_pct_1m": 44.4,
+      "breadth_pct_1m": 33.3,
       "status": "DISTRIBUTION",
       "top_stock": {
         "ticker": "POWERGRID",
@@ -3139,20 +3139,20 @@
           "return_1m": -4.96
         },
         {
-          "ticker": "GRASIM",
-          "name": "Grasim Industries Ltd",
-          "close": 3103.0,
-          "return_1d": 1.36,
-          "return_1w": -1.09,
-          "return_1m": 0.9
-        },
-        {
           "ticker": "BHARTIARTL",
           "name": "Bharti Airtel Ltd",
           "close": 1990.0,
           "return_1d": 0.0,
           "return_1w": -1.52,
           "return_1m": -6.51
+        },
+        {
+          "ticker": "GRASIM",
+          "name": "Grasim Industries Ltd",
+          "close": 3061.5,
+          "return_1d": 0.0,
+          "return_1w": -2.65,
+          "return_1m": -1.36
         },
         {
           "ticker": "AMBUJACEM",
@@ -3173,7 +3173,7 @@
       ],
       "rank": 9,
       "rank_change_1w": -1,
-      "return_3m": -6.3,
+      "return_3m": -6.85,
       "rrg_quadrant": "IMPROVING"
     },
     {
