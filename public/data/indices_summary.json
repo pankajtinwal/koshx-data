@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:16:09.011936Z",
+  "updated_at": "2026-12-24T10:55:54.332054Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -8,24 +8,24 @@
       "name": "Master Composite Index",
       "type": "master",
       "file": "data/master_index.json",
-      "current_value": 1806.96,
+      "current_value": 1806.9,
       "prev_close": 1806.53,
-      "change_pts": 0.43,
+      "change_pts": 0.37,
       "change_pct": 0.02,
       "day_open": 1817.66,
       "day_high": 1842.45,
       "day_low": 1782.22,
       "high_52w": 1974.4,
       "low_52w": 1340.96,
-      "all_time_return_pct": 80.7,
+      "all_time_return_pct": 80.69,
       "returns": {
         "1d": 0.02,
-        "1w": -0.84,
-        "1m": 0.13,
+        "1w": -0.85,
+        "1m": 0.12,
         "3m": -6.03,
         "6m": -0.56,
-        "1y": 11.61,
-        "3y": 80.7
+        "1y": 11.6,
+        "3y": 80.69
       },
       "constituents_count": 132,
       "constituents": [
@@ -1470,24 +1470,6 @@
           }
         },
         {
-          "ticker": "KPGEL",
-          "name": "KP Green Engineering",
-          "exchange": "BSE",
-          "sector": "Capital Goods & Engineering",
-          "latest_close": 200.0,
-          "change_pct": -1.06,
-          "weight_pct": 0.76,
-          "returns": {
-            "1d": -1.06,
-            "1w": -4.76,
-            "1m": -12.45,
-            "3m": -32.05,
-            "6m": -46.12,
-            "1y": -52.52,
-            "3y": -4.55
-          }
-        },
-        {
           "ticker": "SRM",
           "name": "SRM Contractors Limited",
           "exchange": "NSE",
@@ -1755,6 +1737,24 @@
             "6m": 0.11,
             "1y": 15.67,
             "3y": -15.29
+          }
+        },
+        {
+          "ticker": "KPGEL",
+          "name": "KP Green Engineering",
+          "exchange": "BSE",
+          "sector": "Capital Goods & Engineering",
+          "latest_close": 199.05,
+          "change_pct": -1.53,
+          "weight_pct": 0.76,
+          "returns": {
+            "1d": -1.53,
+            "1w": -5.21,
+            "1m": -12.87,
+            "3m": -32.38,
+            "6m": -46.37,
+            "1y": -52.75,
+            "3y": -5.0
           }
         },
         {
@@ -2710,24 +2710,24 @@
       "name": "Capital Goods & Engineering",
       "type": "sector",
       "file": "data/sector_capital_goods_engineering.json",
-      "current_value": 2262.46,
+      "current_value": 2261.79,
       "prev_close": 2278.8,
-      "change_pts": -16.34,
-      "change_pct": -0.72,
+      "change_pts": -17.01,
+      "change_pct": -0.75,
       "day_open": 2281.24,
       "day_high": 2309.74,
       "day_low": 2242.06,
       "high_52w": 2583.45,
       "low_52w": 1589.52,
-      "all_time_return_pct": 126.25,
+      "all_time_return_pct": 126.18,
       "returns": {
-        "1d": -0.72,
-        "1w": -2.95,
-        "1m": -0.18,
-        "3m": -9.29,
-        "6m": -2.58,
-        "1y": 18.25,
-        "3y": 126.25
+        "1d": -0.75,
+        "1w": -2.98,
+        "1m": -0.21,
+        "3m": -9.32,
+        "6m": -2.61,
+        "1y": 18.21,
+        "3y": 126.18
       },
       "constituents_count": 16,
       "constituents": [
@@ -2858,24 +2858,6 @@
           }
         },
         {
-          "ticker": "KPGEL",
-          "name": "KP Green Engineering",
-          "exchange": "BSE",
-          "sector": "Capital Goods & Engineering",
-          "latest_close": 200.0,
-          "change_pct": -1.06,
-          "weight_pct": 6.25,
-          "returns": {
-            "1d": -1.06,
-            "1w": -4.76,
-            "1m": -12.45,
-            "3m": -32.05,
-            "6m": -46.12,
-            "1y": -52.52,
-            "3y": -4.55
-          }
-        },
-        {
           "ticker": "MACPOWER",
           "name": "Macpower CNC Machines",
           "exchange": "NSE",
@@ -2927,6 +2909,24 @@
             "6m": 35.1,
             "1y": 133.01,
             "3y": 337.69
+          }
+        },
+        {
+          "ticker": "KPGEL",
+          "name": "KP Green Engineering",
+          "exchange": "BSE",
+          "sector": "Capital Goods & Engineering",
+          "latest_close": 199.05,
+          "change_pct": -1.53,
+          "weight_pct": 6.25,
+          "returns": {
+            "1d": -1.53,
+            "1w": -5.21,
+            "1m": -12.87,
+            "3m": -32.38,
+            "6m": -46.37,
+            "1y": -52.75,
+            "3y": -5.0
           }
         },
         {
@@ -3790,7 +3790,7 @@
       "prev_close": 1495.64,
       "change_pts": 17.51,
       "change_pct": 1.17,
-      "day_open": 1498.23,
+      "day_open": 1498.22,
       "day_high": 1532.83,
       "day_low": 1482.0,
       "high_52w": 1779.54,
