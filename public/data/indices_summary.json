@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:16:09.758108Z",
+  "updated_at": "2026-12-25T11:06:25.869799Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -2416,7 +2416,7 @@
       "prev_close": 2415.9,
       "change_pts": -27.91,
       "change_pct": -1.16,
-      "day_open": 2414.46,
+      "day_open": 2414.47,
       "day_high": 2437.52,
       "day_low": 2353.5,
       "high_52w": 2547.75,
@@ -3669,13 +3669,13 @@
       "type": "sector",
       "file": "data/sector_electronics_consumer_durables.json",
       "current_value": 2226.44,
-      "prev_close": 2241.65,
-      "change_pts": -15.21,
+      "prev_close": 2241.66,
+      "change_pts": -15.22,
       "change_pct": -0.68,
       "day_open": 2244.32,
       "day_high": 2265.65,
       "day_low": 2199.15,
-      "high_52w": 2556.6,
+      "high_52w": 2556.61,
       "low_52w": 1348.37,
       "all_time_return_pct": 122.64,
       "returns": {
