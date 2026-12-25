@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:13:04.589250Z",
+  "updated_at": "2026-12-25T17:24:25.413487Z",
   "total_stocks": 132,
   "models": {
     "ema": {
@@ -6604,9 +6604,9 @@
           "name": "Indegene",
           "sector": "IT & Tech Services",
           "price": 706.15,
-          "x": 101.0,
+          "x": 100.9,
           "y": 1.87,
-          "half_life_days": 101.0,
+          "half_life_days": 100.9,
           "spread_zscore": 1.87,
           "ar1_b": 0.9932,
           "is_high_elasticity": false
