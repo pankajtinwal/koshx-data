@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:47:07.841074Z",
+  "updated_at": "2026-12-25T04:02:02.531782Z",
   "total_stocks": 216,
   "total_indices": 14,
   "indices": [
@@ -6296,9 +6296,9 @@
       "name": "IT & Tech Services",
       "type": "sector",
       "file": "data/mtf_sector_it_tech_services.json",
-      "current_value": 1005.63,
+      "current_value": 1005.62,
       "prev_close": 1027.99,
-      "change_pts": -22.36,
+      "change_pts": -22.37,
       "change_pct": -2.18,
       "day_open": 1026.56,
       "day_high": 1028.91,
@@ -6310,7 +6310,7 @@
         "1d": -2.18,
         "1w": -2.54,
         "1m": -1.38,
-        "3m": 7.57,
+        "3m": 7.56,
         "6m": 8.15,
         "1y": -16.41,
         "3y": 0.56
@@ -6809,7 +6809,7 @@
       "day_open": 957.97,
       "day_high": 965.46,
       "day_low": 945.26,
-      "high_52w": 1053.93,
+      "high_52w": 1053.94,
       "low_52w": 837.42,
       "all_time_return_pct": -5.2,
       "returns": {
