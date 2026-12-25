@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:16:14.145591Z",
+  "updated_at": "2026-12-25T05:31:26.155116Z",
   "total_stocks": 132,
   "models": {
     "ema": {
@@ -5512,9 +5512,9 @@
           "name": "Denta Water And Infra Solutions",
           "sector": "Infrastructure & Construction",
           "price": 208.07,
-          "x": 53.9,
+          "x": 54.0,
           "y": -1.61,
-          "half_life_days": 53.9,
+          "half_life_days": 54.0,
           "spread_zscore": -1.61,
           "ar1_b": 0.9872,
           "is_high_elasticity": false
@@ -6736,9 +6736,9 @@
           "name": "Minda Corporation",
           "sector": "Auto & Ancillaries",
           "price": 815.9,
-          "x": 173.2,
+          "x": 173.1,
           "y": 2.85,
-          "half_life_days": 173.2,
+          "half_life_days": 173.1,
           "spread_zscore": 2.85,
           "ar1_b": 0.996,
           "is_high_elasticity": false
@@ -6764,7 +6764,7 @@
           "y": 3.91,
           "half_life_days": 120.2,
           "spread_zscore": 3.91,
-          "ar1_b": 0.9942,
+          "ar1_b": 0.9943,
           "is_high_elasticity": false
         },
         {
