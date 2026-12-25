@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:17:10.740954Z",
+  "updated_at": "2026-12-25T06:32:25.361812Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -8872,9 +8872,9 @@
           "name": "Container Corporation of India Ltd",
           "sector": "Logistics & Services",
           "price": 400.0,
-          "x": 108.8,
+          "x": 108.9,
           "y": -1.74,
-          "half_life_days": 108.8,
+          "half_life_days": 108.9,
           "spread_zscore": -1.74,
           "ar1_b": 0.9937,
           "is_high_elasticity": false
@@ -9352,9 +9352,9 @@
           "name": "Hindalco Industries Ltd",
           "sector": "Metals & Mining",
           "price": 919.55,
-          "x": 13.8,
+          "x": 13.9,
           "y": -0.93,
-          "half_life_days": 13.8,
+          "half_life_days": 13.9,
           "spread_zscore": -0.93,
           "ar1_b": 0.9512,
           "is_high_elasticity": false
@@ -10076,7 +10076,7 @@
           "y": 0.39,
           "half_life_days": 5.9,
           "spread_zscore": 0.39,
-          "ar1_b": 0.8897,
+          "ar1_b": 0.8896,
           "is_high_elasticity": false
         },
         {
@@ -10700,7 +10700,7 @@
           "y": 1.63,
           "half_life_days": 14.4,
           "spread_zscore": 1.63,
-          "ar1_b": 0.9531,
+          "ar1_b": 0.953,
           "is_high_elasticity": false
         },
         {
