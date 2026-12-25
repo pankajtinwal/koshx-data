@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:06:25.869799Z",
+  "updated_at": "2026-12-25T11:28:28.862906Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -3532,13 +3532,13 @@
       "name": "Defense & Aerospace",
       "type": "sector",
       "file": "data/sector_defense_aerospace.json",
-      "current_value": 2319.8,
+      "current_value": 2319.81,
       "prev_close": 2334.19,
-      "change_pts": -14.39,
+      "change_pts": -14.38,
       "change_pct": -0.62,
-      "day_open": 2335.89,
+      "day_open": 2335.9,
       "day_high": 2375.92,
-      "day_low": 2277.58,
+      "day_low": 2277.59,
       "high_52w": 2511.81,
       "low_52w": 1497.57,
       "all_time_return_pct": 131.98,
@@ -3547,7 +3547,7 @@
         "1w": 1.56,
         "1m": 10.81,
         "3m": 8.43,
-        "6m": -0.47,
+        "6m": -0.46,
         "1y": 32.48,
         "3y": 131.98
       },
