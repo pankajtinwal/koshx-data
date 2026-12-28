@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:59:39.776729Z",
+  "updated_at": "2026-12-28T20:46:46.148154Z",
   "market_date": "28-Dec-2026",
   "today": {
     "date": "28-Dec-2026",
@@ -17,12 +17,12 @@
     "absorption_ratio_pct": 100.0,
     "active_regime": "Foreign Momentum / DII Profit Booking",
     "regime_description": "Foreign capital driving large-caps while domestic institutions book profits to rebalance cash.",
-    "fii_index_futures_long_pct": 23.4,
-    "fii_index_futures_short_pct": 76.6,
+    "fii_index_futures_long_pct": 23.7,
+    "fii_index_futures_short_pct": 76.3,
     "fii_fno_sentiment": "Bearish Leaning / Moderate Short Bias",
-    "client_retail_long_pct": 73.8,
-    "pro_desk_long_pct": 36.9,
-    "dii_fno_long_pct": 59.9,
+    "client_retail_long_pct": 73.7,
+    "pro_desk_long_pct": 41.0,
+    "dii_fno_long_pct": 60.2,
     "z_score_fii": 1.04,
     "flow_classification": "ELEVATED FLOW"
   },
@@ -30,7 +30,7 @@
     "total_fii_net_cr": -207436.34,
     "total_dii_net_cr": 828664.82,
     "cumulative_absorption_ratio": 399.5,
-    "nifty_3y_return_pct": 16.9,
+    "nifty_3y_return_pct": 16.4,
     "avg_daily_fii_flow": -280.7,
     "avg_daily_dii_flow": 1121.3
   },
@@ -11845,18 +11845,18 @@
     },
     {
       "date": "2026-12-28",
-      "nifty_open": 25280.8,
-      "nifty_high": 25390.65,
-      "nifty_low": 25163.55,
-      "nifty_close": 25390.65,
-      "nifty_change": 110.25,
-      "nifty_change_pct": 0.44,
+      "nifty_open": 25490.45,
+      "nifty_high": 25496.25,
+      "nifty_low": 25253.0,
+      "nifty_close": 25280.4,
+      "nifty_change": -245.6,
+      "nifty_change_pct": -0.96,
       "fii_net": 1297.94,
       "dii_net": -441.85,
       "combined_net": 856.09,
       "cum_fii": -391636.34,
       "cum_dii": 1214064.82,
-      "fii_long_ratio": 23.4,
+      "fii_long_ratio": 23.7,
       "absorption_ratio": 100.0
     }
   ],
@@ -12280,7 +12280,7 @@
       "Dec": {
         "fii": -1155,
         "dii": 36288,
-        "nifty_ret": -2.47
+        "nifty_ret": -2.89
       }
     }
   }
