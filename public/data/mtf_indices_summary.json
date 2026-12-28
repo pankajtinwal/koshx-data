@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:17:07.778673Z",
+  "updated_at": "2026-12-28T12:28:26.381582Z",
   "total_stocks": 216,
   "total_indices": 14,
   "indices": [
@@ -8,9 +8,9 @@
       "name": "MTF Core 216 Index",
       "type": "master",
       "file": "data/mtf_master_index.json",
-      "current_value": 1409.04,
+      "current_value": 1409.03,
       "prev_close": 1404.64,
-      "change_pts": 4.4,
+      "change_pts": 4.39,
       "change_pct": 0.31,
       "day_open": 1403.1,
       "day_high": 1418.32,
@@ -23,7 +23,7 @@
         "1w": -0.88,
         "1m": -1.01,
         "3m": 3.06,
-        "6m": 1.09,
+        "6m": 1.08,
         "1y": 0.83,
         "3y": 40.12
       },
@@ -4247,7 +4247,7 @@
       "day_open": 1693.18,
       "day_high": 1719.9,
       "day_low": 1675.08,
-      "high_52w": 1853.16,
+      "high_52w": 1853.15,
       "low_52w": 1346.51,
       "all_time_return_pct": 70.7,
       "returns": {
