@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:29:12.828457Z",
+  "updated_at": "2026-12-29T03:32:27.014997Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -8536,9 +8536,9 @@
           "name": "Ambuja Cements Ltd",
           "sector": "Infrastructure & Construction",
           "price": 331.7,
-          "x": 211.0,
+          "x": 210.8,
           "y": -2.4,
-          "half_life_days": 211.0,
+          "half_life_days": 210.8,
           "spread_zscore": -2.4,
           "ar1_b": 0.9967,
           "is_high_elasticity": false
@@ -8552,7 +8552,7 @@
           "y": -2.38,
           "half_life_days": 33.7,
           "spread_zscore": -2.38,
-          "ar1_b": 0.9797,
+          "ar1_b": 0.9796,
           "is_high_elasticity": false
         },
         {
@@ -8596,10 +8596,10 @@
           "name": "Jio Financial Services Ltd",
           "sector": "Financial Services",
           "price": 203.8,
-          "x": 216.1,
-          "y": -2.21,
-          "half_life_days": 216.1,
-          "spread_zscore": -2.21,
+          "x": 215.9,
+          "y": -2.2,
+          "half_life_days": 215.9,
+          "spread_zscore": -2.2,
           "ar1_b": 0.9968,
           "is_high_elasticity": false
         },
@@ -8656,9 +8656,9 @@
           "name": "SBI Cards and Payment Services Ltd",
           "sector": "Financial Services",
           "price": 529.65,
-          "x": 57.4,
+          "x": 57.3,
           "y": -2.09,
-          "half_life_days": 57.4,
+          "half_life_days": 57.3,
           "spread_zscore": -2.09,
           "ar1_b": 0.988,
           "is_high_elasticity": false
@@ -8812,9 +8812,9 @@
           "name": "Suzlon Energy Ltd",
           "sector": "Renewable Energy & Utilities",
           "price": 32.2,
-          "x": 80.4,
+          "x": 80.3,
           "y": -1.82,
-          "half_life_days": 80.4,
+          "half_life_days": 80.3,
           "spread_zscore": -1.82,
           "ar1_b": 0.9914,
           "is_high_elasticity": false
@@ -8836,9 +8836,9 @@
           "name": "Container Corporation of India Ltd",
           "sector": "Logistics & Services",
           "price": 397.9,
-          "x": 147.5,
+          "x": 147.4,
           "y": -1.81,
-          "half_life_days": 147.5,
+          "half_life_days": 147.4,
           "spread_zscore": -1.81,
           "ar1_b": 0.9953,
           "is_high_elasticity": false
@@ -9413,9 +9413,9 @@
           "sector": "Consumer Goods & Retail",
           "price": 1293.4,
           "x": 16.2,
-          "y": -0.96,
+          "y": -0.95,
           "half_life_days": 16.2,
-          "spread_zscore": -0.96,
+          "spread_zscore": -0.95,
           "ar1_b": 0.9581,
           "is_high_elasticity": false
         },
@@ -9488,7 +9488,7 @@
           "y": -0.79,
           "half_life_days": 5.3,
           "spread_zscore": -0.79,
-          "ar1_b": 0.8772,
+          "ar1_b": 0.8771,
           "is_high_elasticity": false
         },
         {
@@ -9521,9 +9521,9 @@
           "sector": "Financial Services",
           "price": 1825.0,
           "x": 12.4,
-          "y": -0.66,
+          "y": -0.65,
           "half_life_days": 12.4,
-          "spread_zscore": -0.66,
+          "spread_zscore": -0.65,
           "ar1_b": 0.9456,
           "is_high_elasticity": false
         },
@@ -10016,7 +10016,7 @@
           "y": 0.33,
           "half_life_days": 13.7,
           "spread_zscore": 0.33,
-          "ar1_b": 0.9506,
+          "ar1_b": 0.9507,
           "is_high_elasticity": false
         },
         {
@@ -10589,9 +10589,9 @@
           "sector": "Defense & Aerospace",
           "price": 413.8,
           "x": 5.2,
-          "y": 1.43,
+          "y": 1.44,
           "half_life_days": 5.2,
-          "spread_zscore": 1.43,
+          "spread_zscore": 1.44,
           "ar1_b": 0.8758,
           "is_high_elasticity": false
         },
@@ -10700,7 +10700,7 @@
           "y": 1.6,
           "half_life_days": 4.5,
           "spread_zscore": 1.6,
-          "ar1_b": 0.8575,
+          "ar1_b": 0.8576,
           "is_high_elasticity": false
         },
         {
@@ -10912,9 +10912,9 @@
           "name": "Eternal Ltd",
           "sector": "Consumer Goods & Retail",
           "price": 412.15,
-          "x": 184.8,
+          "x": 184.9,
           "y": 2.04,
-          "half_life_days": 184.8,
+          "half_life_days": 184.9,
           "spread_zscore": 2.04,
           "ar1_b": 0.9963,
           "is_high_elasticity": false
@@ -10984,9 +10984,9 @@
           "name": "The Phoenix Mills Ltd",
           "sector": "Real Estate & Realty",
           "price": 2385.0,
-          "x": 204.0,
+          "x": 204.1,
           "y": 2.21,
-          "half_life_days": 204.0,
+          "half_life_days": 204.1,
           "spread_zscore": 2.21,
           "ar1_b": 0.9966,
           "is_high_elasticity": false
