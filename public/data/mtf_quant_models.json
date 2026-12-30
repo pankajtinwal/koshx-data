@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:48:41.520027Z",
+  "updated_at": "2026-12-30T17:39:05.980257Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -9124,9 +9124,9 @@
           "name": "Shree Cement Ltd",
           "sector": "Infrastructure & Construction",
           "price": 22000.0,
-          "x": 27.0,
+          "x": 27.1,
           "y": -1.46,
-          "half_life_days": 27.0,
+          "half_life_days": 27.1,
           "spread_zscore": -1.46,
           "ar1_b": 0.9747,
           "is_high_elasticity": false
@@ -9208,9 +9208,9 @@
           "name": "Pfizer Ltd",
           "sector": "Pharmaceuticals & Healthcare",
           "price": 3597.1,
-          "x": 93.2,
+          "x": 93.3,
           "y": -1.39,
-          "half_life_days": 93.2,
+          "half_life_days": 93.3,
           "spread_zscore": -1.39,
           "ar1_b": 0.9926,
           "is_high_elasticity": false
@@ -9620,7 +9620,7 @@
           "y": -0.49,
           "half_life_days": 5.1,
           "spread_zscore": -0.49,
-          "ar1_b": 0.8729,
+          "ar1_b": 0.873,
           "is_high_elasticity": false
         },
         {
@@ -10988,7 +10988,7 @@
           "y": 2.43,
           "half_life_days": 16.1,
           "spread_zscore": 2.43,
-          "ar1_b": 0.9578,
+          "ar1_b": 0.9579,
           "is_high_elasticity": false
         },
         {
