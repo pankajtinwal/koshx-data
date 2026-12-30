@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:16:41.721767Z",
+  "updated_at": "2026-12-30T11:17:07.734096Z",
   "total_stocks": 216,
   "models": {
     "ema": {
@@ -8488,9 +8488,9 @@
           "name": "UPL Ltd",
           "sector": "Chemicals & Materials",
           "price": 462.75,
-          "x": 55.6,
+          "x": 55.7,
           "y": -3.17,
-          "half_life_days": 55.6,
+          "half_life_days": 55.7,
           "spread_zscore": -3.17,
           "ar1_b": 0.9876,
           "is_high_elasticity": false
@@ -8620,9 +8620,9 @@
           "name": "Adani Enterprises Ltd",
           "sector": "Infrastructure & Construction",
           "price": 2256.5,
-          "x": 123.8,
+          "x": 123.9,
           "y": -2.32,
-          "half_life_days": 123.8,
+          "half_life_days": 123.9,
           "spread_zscore": -2.32,
           "ar1_b": 0.9944,
           "is_high_elasticity": false
@@ -9124,9 +9124,9 @@
           "name": "Shree Cement Ltd",
           "sector": "Infrastructure & Construction",
           "price": 22000.0,
-          "x": 27.1,
+          "x": 27.0,
           "y": -1.46,
-          "half_life_days": 27.1,
+          "half_life_days": 27.0,
           "spread_zscore": -1.46,
           "ar1_b": 0.9747,
           "is_high_elasticity": false
@@ -9620,7 +9620,7 @@
           "y": -0.49,
           "half_life_days": 5.1,
           "spread_zscore": -0.49,
-          "ar1_b": 0.873,
+          "ar1_b": 0.8729,
           "is_high_elasticity": false
         },
         {
@@ -10988,7 +10988,7 @@
           "y": 2.43,
           "half_life_days": 16.1,
           "spread_zscore": 2.43,
-          "ar1_b": 0.9579,
+          "ar1_b": 0.9578,
           "is_high_elasticity": false
         },
         {
@@ -11060,7 +11060,7 @@
           "y": 3.0,
           "half_life_days": 4.9,
           "spread_zscore": 3.0,
-          "ar1_b": 0.8674,
+          "ar1_b": 0.8673,
           "is_high_elasticity": false
         },
         {
