@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:46:41.733251Z",
+  "updated_at": "2026-12-30T03:32:12.998308Z",
   "timeframes": [
     "1D",
     "1W",
@@ -2898,7 +2898,7 @@
             "3m": 9.22,
             "6m": 0.91,
             "1y": 10.63,
-            "3y": 19.81
+            "3y": 19.8
           }
         },
         {
@@ -3533,7 +3533,7 @@
           "name": "Indian Oil Corporation Ltd",
           "exchange": "NSE",
           "sector": "Oil, Gas & Energy",
-          "latest_close": 147.0,
+          "latest_close": 144.0,
           "change_pct": 0.01,
           "weight_pct": 12.5,
           "returns": {
