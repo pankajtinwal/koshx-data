@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:35:36.286009Z",
+  "updated_at": "2026-12-31T12:12:12.030532Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -3532,9 +3532,9 @@
       "name": "Defense & Aerospace",
       "type": "sector",
       "file": "data/sector_defense_aerospace.json",
-      "current_value": 2199.58,
+      "current_value": 2199.57,
       "prev_close": 2167.24,
-      "change_pts": 32.34,
+      "change_pts": 32.33,
       "change_pct": 1.49,
       "day_open": 2165.64,
       "day_high": 2217.97,
