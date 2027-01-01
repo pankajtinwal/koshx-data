@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:51:24.123170Z",
+  "updated_at": "2027-01-01T12:41:44.448335Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -3031,7 +3031,7 @@
       "change_pts": 26.46,
       "change_pct": 1.17,
       "day_open": 2255.57,
-      "day_high": 2316.17,
+      "day_high": 2316.18,
       "day_low": 2235.75,
       "high_52w": 2723.45,
       "low_52w": 1636.03,
@@ -3786,9 +3786,9 @@
       "name": "Financial Services",
       "type": "sector",
       "file": "data/sector_financial_services.json",
-      "current_value": 1468.3,
+      "current_value": 1468.31,
       "prev_close": 1460.17,
-      "change_pts": 8.13,
+      "change_pts": 8.14,
       "change_pct": 0.56,
       "day_open": 1453.21,
       "day_high": 1480.71,
@@ -3798,8 +3798,8 @@
       "all_time_return_pct": 46.83,
       "returns": {
         "1d": 0.56,
-        "1w": -1.32,
-        "1m": -7.06,
+        "1w": -1.31,
+        "1m": -7.05,
         "3m": -7.73,
         "6m": -13.9,
         "1y": -9.99,

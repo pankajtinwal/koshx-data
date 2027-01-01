@@ -1,38 +1,38 @@
 {
-  "updated_at": "2027-01-01T11:52:19.422657Z",
-  "market_date": "31-Dec-2026",
+  "updated_at": "2027-01-01T12:42:33.629252Z",
+  "market_date": "01-Jan-2027",
   "today": {
-    "date": "31-Dec-2026",
+    "date": "01-Jan-2027",
     "fii": {
-      "buy": 8812.41,
-      "sell": 7319.79,
-      "net": 1492.62
+      "buy": 1312.25,
+      "sell": 1995.9,
+      "net": -683.65
     },
     "dii": {
-      "buy": 14878.33,
-      "sell": 13595.83,
-      "net": 1282.5
+      "buy": 9280.52,
+      "sell": 10496.13,
+      "net": -1215.61
     },
-    "combined_net_cr": 2775.12,
-    "absorption_ratio_pct": 200.0,
-    "active_regime": "Double Inflow (Maximum Liquidity)",
-    "regime_description": "Both foreign and domestic institutions are net buyers. Strongest historical trend continuation win rate (72.4%).",
+    "combined_net_cr": -1899.26,
+    "absorption_ratio_pct": -177.81,
+    "active_regime": "Liquidity Drain (High Risk Distribution)",
+    "regime_description": "Both institutional groups are net sellers. Extreme caution warranted across non-defensive sectors.",
     "fii_index_futures_long_pct": 21.2,
     "fii_index_futures_short_pct": 78.8,
     "fii_fno_sentiment": "Bearish Leaning / Moderate Short Bias",
     "client_retail_long_pct": 75.0,
     "pro_desk_long_pct": 31.4,
     "dii_fno_long_pct": 58.5,
-    "z_score_fii": 1.12,
+    "z_score_fii": 0.22,
     "flow_classification": "ELEVATED FLOW"
   },
   "summary_stats_3y": {
-    "total_fii_net_cr": -202614.65,
-    "total_dii_net_cr": 826300.15,
-    "cumulative_absorption_ratio": 407.8,
-    "nifty_3y_return_pct": 16.5,
-    "avg_daily_fii_flow": -273.8,
-    "avg_daily_dii_flow": 1116.6
+    "total_fii_net_cr": -203298.3,
+    "total_dii_net_cr": 825084.54,
+    "cumulative_absorption_ratio": 405.8,
+    "nifty_3y_return_pct": 16.3,
+    "avg_daily_fii_flow": -274.4,
+    "avg_daily_dii_flow": 1113.5
   },
   "daily_history_3y": [
     {
@@ -11874,6 +11874,22 @@
       "cum_dii": 1211700.15,
       "fii_long_ratio": 21.2,
       "absorption_ratio": 200.0
+    },
+    {
+      "date": "2027-01-01",
+      "nifty_open": 25206.3,
+      "nifty_high": 25339.95,
+      "nifty_low": 25138.8,
+      "nifty_close": 25275.5,
+      "nifty_change": -34.4,
+      "nifty_change_pct": -0.14,
+      "fii_net": -683.65,
+      "dii_net": -1215.61,
+      "combined_net": -1899.26,
+      "cum_fii": -387498.3,
+      "cum_dii": 1210484.54,
+      "fii_long_ratio": 21.2,
+      "absorption_ratio": -177.8
     }
   ],
   "regimes_matrix": [
@@ -11887,7 +11903,7 @@
       "win_rate_pct": 72.4,
       "badge_color": "emerald",
       "description": "Broad-based institutional liquidity expansion. Large-cap momentum trend continuation is strongest.",
-      "is_active": true
+      "is_active": false
     },
     {
       "id": "domestic_absorption",
@@ -11923,7 +11939,7 @@
       "win_rate_pct": 31.2,
       "badge_color": "rose",
       "description": "Both institutional classes de-risking simultaneously. Elevated volatility and broad market correction risk.",
-      "is_active": false
+      "is_active": true
     }
   ],
   "monthly_matrix": {
@@ -12297,6 +12313,13 @@
         "fii": 4699,
         "dii": 37956,
         "nifty_ret": -2.78
+      }
+    },
+    "2027": {
+      "Jan": {
+        "fii": -684,
+        "dii": -1216,
+        "nifty_ret": 0.27
       }
     }
   }
