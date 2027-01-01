@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:16:02.502683Z",
+  "updated_at": "2027-01-01T11:51:24.123170Z",
   "total_stocks": 132,
   "total_indices": 14,
   "indices": [
@@ -8,9 +8,9 @@
       "name": "Master Composite Index",
       "type": "master",
       "file": "data/master_index.json",
-      "current_value": 1761.51,
+      "current_value": 1761.47,
       "prev_close": 1737.66,
-      "change_pts": 23.85,
+      "change_pts": 23.81,
       "change_pct": 1.37,
       "day_open": 1743.0,
       "day_high": 1784.03,
@@ -300,24 +300,6 @@
           }
         },
         {
-          "ticker": "KPGEL",
-          "name": "KP Green Engineering",
-          "exchange": "BSE",
-          "sector": "Capital Goods & Engineering",
-          "latest_close": 188.0,
-          "change_pct": 3.44,
-          "weight_pct": 0.76,
-          "returns": {
-            "1d": 3.44,
-            "1w": -5.55,
-            "1m": -18.54,
-            "3m": -33.52,
-            "6m": -50.5,
-            "1y": -55.66,
-            "3y": -10.28
-          }
-        },
-        {
           "ticker": "EPACK",
           "name": "EPACK Durable",
           "exchange": "NSE",
@@ -423,6 +405,24 @@
             "6m": 3.28,
             "1y": 64.6,
             "3y": 12.83
+          }
+        },
+        {
+          "ticker": "KPGEL",
+          "name": "KP Green Engineering",
+          "exchange": "BSE",
+          "sector": "Capital Goods & Engineering",
+          "latest_close": 187.55,
+          "change_pct": 3.19,
+          "weight_pct": 0.76,
+          "returns": {
+            "1d": 3.19,
+            "1w": -5.78,
+            "1m": -18.74,
+            "3m": -33.68,
+            "6m": -50.61,
+            "1y": -55.76,
+            "3y": -10.49
           }
         },
         {
@@ -2710,24 +2710,24 @@
       "name": "Capital Goods & Engineering",
       "type": "sector",
       "file": "data/sector_capital_goods_engineering.json",
-      "current_value": 2327.63,
+      "current_value": 2327.27,
       "prev_close": 2295.46,
-      "change_pts": 32.17,
-      "change_pct": 1.4,
+      "change_pts": 31.81,
+      "change_pct": 1.39,
       "day_open": 2291.84,
       "day_high": 2356.3,
       "day_low": 2266.16,
       "high_52w": 2675.1,
       "low_52w": 1645.91,
-      "all_time_return_pct": 132.76,
+      "all_time_return_pct": 132.73,
       "returns": {
-        "1d": 1.4,
-        "1w": -0.62,
-        "1m": -5.37,
-        "3m": -9.22,
-        "6m": -3.41,
-        "1y": 15.32,
-        "3y": 131.01
+        "1d": 1.39,
+        "1w": -0.63,
+        "1m": -5.38,
+        "3m": -9.23,
+        "6m": -3.43,
+        "1y": 15.31,
+        "3y": 130.97
       },
       "constituents_count": 16,
       "constituents": [
@@ -2772,17 +2772,17 @@
           "name": "KP Green Engineering",
           "exchange": "BSE",
           "sector": "Capital Goods & Engineering",
-          "latest_close": 188.0,
-          "change_pct": 3.44,
+          "latest_close": 187.55,
+          "change_pct": 3.19,
           "weight_pct": 6.25,
           "returns": {
-            "1d": 3.44,
-            "1w": -5.55,
-            "1m": -18.54,
-            "3m": -33.52,
-            "6m": -50.5,
-            "1y": -55.66,
-            "3y": -10.28
+            "1d": 3.19,
+            "1w": -5.78,
+            "1m": -18.74,
+            "3m": -33.68,
+            "6m": -50.61,
+            "1y": -55.76,
+            "3y": -10.49
           }
         },
         {
@@ -3786,9 +3786,9 @@
       "name": "Financial Services",
       "type": "sector",
       "file": "data/sector_financial_services.json",
-      "current_value": 1468.31,
+      "current_value": 1468.3,
       "prev_close": 1460.17,
-      "change_pts": 8.14,
+      "change_pts": 8.13,
       "change_pct": 0.56,
       "day_open": 1453.21,
       "day_high": 1480.71,
@@ -3798,8 +3798,8 @@
       "all_time_return_pct": 46.83,
       "returns": {
         "1d": 0.56,
-        "1w": -1.31,
-        "1m": -7.05,
+        "1w": -1.32,
+        "1m": -7.06,
         "3m": -7.73,
         "6m": -13.9,
         "1y": -9.99,

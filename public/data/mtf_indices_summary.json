@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:16:46.041857Z",
+  "updated_at": "2027-01-01T11:52:08.811158Z",
   "total_stocks": 216,
   "total_indices": 14,
   "indices": [
@@ -4245,7 +4245,7 @@
       "change_pts": 0.22,
       "change_pct": 0.01,
       "day_open": 1672.42,
-      "day_high": 1697.74,
+      "day_high": 1697.73,
       "day_low": 1658.29,
       "high_52w": 1839.38,
       "low_52w": 1336.5,
